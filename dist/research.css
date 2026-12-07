@@ -1,0 +1,16 @@
+.academic{max-width:960px;padding-block:50px 70px}
+.academic h1{font-size:clamp(2rem,4.8vw,3.5rem);line-height:1.12;margin:20px 0;letter-spacing:-.035em;overflow-wrap:anywhere}
+.academic .authors{font-size:1.2rem;font-weight:600}
+.academic .publication-status{background:var(--soft);padding:18px 22px;border-left:3px solid var(--blue);margin-top:24px}
+.academic p{margin-block:16px;line-height:1.8}
+.academic section{border-top:1px solid var(--line);padding-top:30px;margin-top:38px;scroll-margin-top:25px}
+.academic h2{font-size:clamp(1.6rem,3vw,2rem);line-height:1.25;margin-bottom:22px}
+.academic h3{font-size:1.3rem;margin-top:28px}
+.academic .academic-note{font-size:.9rem;color:var(--muted)}
+.academic blockquote{margin:20px 0;padding:4px 24px;border-left:3px solid var(--blue);background:var(--soft)}
+.academic ol{padding-left:24px}.academic li{padding-left:6px;margin:18px 0;line-height:1.8}
+.academic a:not(.brand){text-decoration:underline;text-underline-offset:3px}
+.equation{overflow-x:auto;padding:8px 4px;max-width:100%}
+.bibtex{white-space:pre-wrap;overflow-wrap:anywhere;background:#101a29;color:#e2eaf4;padding:24px;border-radius:8px;font: .85rem/1.7 Consolas,monospace}
+.research-overview{background:var(--soft)}.research-categories{display:grid;gap:22px}.research-category{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px}.research-category h3{font-size:1.35rem;margin:10px 0 20px}.research-category h4{font-size:1.2rem;margin:16px 0}.research-category p{margin:12px 0;color:var(--muted)}.research-category .eyebrow{color:var(--blue)}
+@media(max-width:720px){.academic{padding-block:30px 45px}.academic blockquote{padding-inline:16px}.bibtex{padding:16px}.research-category{padding:22px}}
