@@ -1,5 +1,15 @@
 # Arquitectura y mantenimiento
 
+## Sistema visual de elementos interactivos
+
+`dist/interactions.css` centraliza los colores de controles por tema, bordes de 1 px, radios de 7 px, estados hover/focus, objetivos táctiles de 44 px en móvil y la preferencia de movimiento reducido. Se carga después de los estilos existentes en todas las páginas desde `scripts/build.py`.
+
+Las acciones agrupadas usan contornos discretos; `.ui-primary` reserva un fondo suavemente tintado para abrir plataformas. La navegación y los enlaces dentro de párrafos mantienen su propia jerarquía. Los acentos corporativos solo colorean los iconos.
+
+`dist/interactions.js` añade SVG decorativos y flechas externas, sin cambiar destinos ni comportamiento nativo de los enlaces. Sin JavaScript siguen funcionando la navegación y las descargas, con los estilos CSS básicos. Los iconos no se anuncian a lectores de pantalla ni aparecen al imprimir el CV. `site.js` evita transiciones de contraste durante el cambio de tema.
+
+Para añadir otra plataforma, ampliar el mapa de iconos y la clasificación por hostname en `interactions.js`; usar variables de tema en CSS. No añadir colores corporativos al fondo de los botones.
+
 El portafolio es un sitio estático multipágina. Conserva la identidad CSS original y añade una extensión para las nuevas páginas. No se requiere React, base de datos ni backend en GitHub Pages.
 
 ## Fuentes y salida

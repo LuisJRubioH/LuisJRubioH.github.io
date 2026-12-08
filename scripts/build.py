@@ -19,6 +19,7 @@ def footer():
 def page(name, title, description, body):
     url = BASE + ('' if name == 'index.html' else name)
     head = f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Luis Javier Rubio Hernández</title><meta name="description" content="{esc(description, quote=True)}"><link rel="canonical" href="{url}"><meta property="og:title" content="{esc(title,quote=True)}"><meta property="og:description" content="{esc(description,quote=True)}"><meta property="og:type" content="website"><meta property="og:locale" content="es_CO"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}assets/luis-rubio.webp"><meta property="og:image:alt" content="Luis Javier Rubio Hernández"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#101a29"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="research.css"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head><body>'''
+    head=head.replace('</head>','<link rel="stylesheet" href="interactions.css"><script defer src="interactions.js"></script></head>')
     (DIST/name).write_text(head+header()+'<main id="contenido">'+body+'</main>'+footer()+'</body></html>',encoding='utf-8')
     pages.append(url)
 
@@ -71,6 +72,7 @@ page('aprendizaje.html','Aprendizaje en abierto','Notebooks, programación, visu
 research=(CONTENT/'research.html').read_text(encoding='utf-8')
 research=re.sub(r'<header class="header wrap">.*?</header>',header().split('</a>',1)[1],research,count=1,flags=re.S)
 research=research.replace('</head>','<link rel="canonical" href="'+BASE+'investigacion.html"><meta property="og:url" content="'+BASE+'investigacion.html"><meta property="og:image" content="'+BASE+'assets/luis-rubio.webp"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head>')
+research=research.replace('</head>','<link rel="stylesheet" href="interactions.css"><script defer src="interactions.js"></script></head>')
 (DIST/'investigacion.html').write_text(research,encoding='utf-8');pages.append(BASE+'investigacion.html')
 
 (DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in pages)+'</urlset>',encoding='utf-8')
