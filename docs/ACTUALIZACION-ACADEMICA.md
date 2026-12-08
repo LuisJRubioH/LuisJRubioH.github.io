@@ -13,8 +13,8 @@ Base: `474a9b8`. Punto de restauración local: `codex/pre-academic-update-2026-1
 - [x] 7. Conservación de contenido existente.
 - [x] 8. Accesibilidad, responsive y rendimiento.
 - [x] 9. Preparación para compartir en LinkedIn.
-- [ ] 10. Pruebas y despliegue público verificado.
-- [ ] 11. Informe y evidencias.
+- [x] 10. Pruebas y despliegue público verificado.
+- [x] 11. Informe y evidencias.
 
 ## Diagnóstico inicial
 
@@ -51,3 +51,41 @@ Los archivos fuente y artefactos actuales no contienen la dirección histórica 
 La selección propuesta para vista parcial de LMS (página física 12) permanece solo local y pendiente de aprobación del autor y autorización de los participantes. No se ha generado ni publicado un PDF de ese fragmento. La portada y el resumen del documento actual se excluyeron por contener identificadores, contactos o resultados. La entrega de la versión sin firmas corresponde a la tesis anterior de Matemáticas y no autoriza el documento actual de Ciencia de Datos.
 
 La remediación del enlace histórico sigue pendiente de autorización expresa. No se ha reescrito Git ni se ha actuado sobre el repositorio colaborativo original.
+
+
+## Informe final por tarea
+
+| Tarea | Estado | Cambios y fuentes | Prueba y resultado | Límites o pendientes |
+|---|---|---|---|---|
+| 1. Auditoría inicial | Completada | Estructura, workflow, fuentes, duplicidades, enlaces y privacidad; tag local previo | Recorrido inicial público de 15 páginas, móvil/escritorio y enlaces | Hallazgo histórico notificado; véase tarea 5 |
+| 2. Elementos interactivos | Completada | `dist/interactions.css`; se conserva `interactions.js` | Hover, activo, foco, reducción de movimiento y áreas móviles; sin fallos | Ninguno identificado |
+| 3. Trabajos anteriores y visor | Completada | Fichas y catálogo en `content/`; `dist/reader.*`, portadas y dos PDF autorizados | Lectura y revisión de los originales; integridad SHA-256; visor público en cinco anchos y ambos temas | No se encontró un depósito institucional verificable; se indica en las fichas |
+| 4. Trayectoria investigativa | Completada | `content/investigacion-academica.html`, navegación y portada en `scripts/build.py` | Tres categorías, dos trabajos y artículo JIS; elemento principal del artículo idéntico al anterior | Ninguno identificado |
+| 5. Investigación actual y privacidad | Parcial | Ficha general colaborativa y aviso exacto en `content/plataformas.html`; CV general; comprobación de huellas restringidas | Documento completo, código, datos y resultados inéditos ausentes de la versión desplegada; sin enlace actual al repositorio | Fragmento pendiente de aprobación y autorización de participantes; dirección histórica en tres commits requiere remediación autorizada |
+| 6. Actividades RPubs | Completada | `content/projects.json`, figuras reales, sección académica y notas metodológicas | Tres enlaces HTTP 200, autorías y curso verificados, orden 1–3, ocho casos únicos | Informes observacionales/didácticos; límites y supuestos explícitos, sin claims causales |
+| 7. Contenido existente | Completada | Perfil, trayectoria, plataformas, publicaciones, canal, fotografía, CV y contactos conservados | Cinco casos previos sin cambios; Cali ampliado; JIS íntegro; metadatos YouTube verificados | LinkedIn limita la comprobación automática (HTTP 999); calendario de vídeos conserva su referencia temporal |
+| 8. Accesibilidad y rendimiento | Completada en el alcance probado | Foco de regiones matemáticas, texto alternativo, temas, visor y recursos locales | 84 combinaciones de axe sin infracciones; 42 recorridos públicos sin errores ni overflow; visor 320–1440 px | Pruebas en Chromium con viewports de dispositivos, no certificación WCAG ni ensayo de todos los navegadores; extracción PDF puede alterar fórmulas |
+| 9. Preparación para LinkedIn | Completada | Metadatos en generador, `dist/assets/portafolio-social.png`, `scripts/social-preview.cjs` | Imagen 1200 × 627 y captura horizontal; 21 páginas con canonical/OG/tarjeta social | No se publicó en LinkedIn; la actualización de caché de redes depende de cada plataforma |
+| 10. Pruebas y despliegue | Completada | Commits, build y GitHub Pages | Actions exitoso; 21 HTML públicos idénticos al build; PDFs e imagen social idénticos; pruebas públicas sin fallos | Ningún bloqueo de despliegue |
+| 11. Informe y evidencias | Completada | Este informe, arquitectura y evidencias locales | Comparaciones antes/después, capturas, resultados JSON y referencias de ejecución guardados | Autorizaciones pendientes delimitadas en tarea 5 |
+
+## Despliegue y evidencias
+
+- URL definitiva: https://luisjrubioh.github.io/
+- Repositorio: https://github.com/LuisJRubioH/LuisJRubioH.github.io
+- Commit de privacidad: `e5629e9`.
+- Commit de implementación: `8a0c99f1ba9bb47f911d126e48dd91cde61be3a2`.
+- Despliegue de implementación verificado: https://github.com/LuisJRubioH/LuisJRubioH.github.io/actions/runs/48134635607 — **success**.
+- Publicación de los dos PDF comprobada por SHA-256 frente a las copias locales autorizadas.
+- `output/auditoria/browser-results.json`: URL base pública, 42 recorridos y `issues: []`.
+- `output/auditoria/accessibility.json`: 84 combinaciones sin infracciones.
+- `output/actualizacion/reader-results.json`: diez combinaciones documento/ancho, ambos temas, sin errores.
+- `output/actualizacion/public-html.json` y `public-assets.json`: coincidencia de producción con fuentes compiladas y recursos revisados.
+- `output/auditoria/external-links.json`: 32 HTTP 200 y LinkedIn 999; incluye las tres actividades.
+- `output/actualizacion/youtube-verificado.json`: títulos, autor del canal y miniaturas públicas.
+- Capturas públicas: `output/auditoria/index-1440.png`, `index-390.png`, `investigacion-academica-1440.png`, `tesis-matematicas-390.png` y restantes páginas.
+- Visores públicos: `output/actualizacion/visor-maestria-1440.png`, `visor-maestria-390.png` y equivalentes de pregrado.
+- Comparaciones: `output/actualizacion/comparacion-escritorio.png` y `comparacion-movil.png`; originales anteriores en `antes/`.
+- Imagen lista para LinkedIn: `output/actualizacion/imagen-linkedin-1200x627.png`. Captura horizontal: `portafolio-horizontal.png`.
+
+Las imágenes y los resultados de pruebas permanecen locales e ignorados por Git. Los documentos privados de trabajo no se incorporaron al repositorio público. El punto de restauración es local y no se publicó como referencia adicional al historial.
