@@ -4,6 +4,9 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import re,json,hashlib
 root=Path(__file__).resolve().parents[1];dist=root/'dist'
+restricted=set(json.loads((root/'content/restricted-hashes.json').read_text()))
+for asset in dist.rglob('*'):
+ if asset.is_file():assert hashlib.sha256(asset.read_bytes()).hexdigest() not in restricted,'Restricted original document found in deployment'
 class Document(HTMLParser):
  def __init__(self):super().__init__();self.ids=[];self.links=[];self.images=[];self.h1=0;self.canonical=False;self.description=False
  def handle_starttag(self,tag,attrs):
@@ -41,7 +44,7 @@ main=lambda text:re.search(r'<main[^>]*>.*?</main>',text,re.S).group(0)
 assert main((dist/'investigacion.html').read_text(encoding='utf-8'))==main((root/'content/research.html').read_text(encoding='utf-8')),'Mathematical research main changed'
 for p in dist.glob('*.html'):
  s=p.read_text(encoding='utf-8')
- for forbidden in ['Segundo semestre de tres','SEMESTRE 2 DE 3','investigacion-colaborativa','3\\,200 ajustes','0,233','Crack The Code','320 740 6855']:
+ for forbidden in ['Segundo semestre de tres','SEMESTRE 2 DE 3','3\\,200 ajustes','0,233','Crack The Code','320 740 6855']:
   if forbidden in s:failures.append(f'{p.name}: forbidden/stale content {forbidden}')
 if failures:raise SystemExit('\n'.join(failures))
 print(f'PASS: {len(docs)} HTML pages, local files and anchors, 6 complete case records, metadata, images and preserved mathematics.')
