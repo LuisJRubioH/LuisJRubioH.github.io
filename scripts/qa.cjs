@@ -12,15 +12,15 @@ const {chromium}=require(bundle);
  if(process.argv.includes('--pdf')){
   await page.goto(base+'/cv.html',{waitUntil:'networkidle'});await page.emulateMedia({media:'print'});
   await page.pdf({path:'dist/docs/cv-luis-rubio.pdf',format:'A4',printBackground:true,preferCSSPageSize:true});
-  fs.writeFileSync('content/cv-pdf.sha256',crypto.createHash('sha256').update(fs.readFileSync('content/cv.html')).digest('hex')+'\n');
+  fs.writeFileSync('content/cv-pdf.sha256',crypto.createHash('sha256').update(fs.readFileSync('content/cv.html','utf8').replace(/\r\n/g,'\n')).digest('hex')+'\n');
   await page.emulateMedia({media:'screen'});console.log('Generated public CV PDF');
  }
  const filenames=fs.readdirSync('dist').filter(x=>x.endsWith('.html'));
  for(const width of [1440,390]){
   await page.setViewportSize({width,height:960});
   for(const file of filenames){
-   current=file;const response=await page.goto(base+'/'+file,{waitUntil:'load',timeout:30000});
-   if(file==='investigacion.html') {await page.waitForFunction(()=>window.MathJax?.startup?.promise,{timeout:20000});await page.evaluate(()=>MathJax.startup.promise);}
+   current=file;const response=await page.goto(base+'/'+file,{waitUntil:'load',timeout:90000});
+   if(['investigacion.html','tesis-matematicas.html','trabajo-pregrado.html'].includes(file)) {await page.waitForFunction(()=>window.MathJax?.startup?.promise,{timeout:20000});await page.evaluate(()=>MathJax.startup.promise);}
    await page.evaluate(async()=>{for(const im of document.images)im.loading='eager';await Promise.all([...document.images].map(im=>im.decode().catch(()=>{})));});
    const result=await page.evaluate(()=>({title:document.title,width:innerWidth,scroll:document.documentElement.scrollWidth,brokenImages:[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src),math:document.querySelectorAll('mjx-container').length,mathErrors:document.querySelectorAll('mjx-merror').length,domMs:Math.round(performance.getEntriesByType('navigation')[0].domContentLoadedEventEnd),bytes:performance.getEntriesByType('resource').reduce((a,r)=>a+r.transferSize,0)}));
    result.file=file;result.status=response.status();results.push(result);

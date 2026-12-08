@@ -26,6 +26,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 }
 a.ui-primary,.actions>a.button{background:var(--control-primary);border-color:var(--control-hover)}
 a.ui-primary:hover,.actions>a.button:hover{background:var(--control-tint);border-color:var(--ink)}
+a.ui-action:active,a.button:active,button:active,.header nav a:active,.mini-links a:active{background:var(--control-primary);border-color:var(--ink);color:var(--ink)}
 [data-theme=dark] a.button{background:transparent;color:var(--ink)}
 [data-theme=dark] .actions>a.button{background:var(--control-primary)}
 [data-theme=dark] a.button:hover{background:var(--control-tint)}

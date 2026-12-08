@@ -1,0 +1,88 @@
+{
+  "pregrado": {
+    "title": "Introducción a los Métodos Variacionales y Aplicaciones a Problemas con Valor en la Frontera",
+    "url": "docs/trabajo-pregrado.pdf",
+    "back": "trabajo-pregrado.html",
+    "outline": [
+      [
+        "Portada",
+        1
+      ],
+      [
+        "Resumen",
+        3
+      ],
+      [
+        "Índice",
+        9
+      ],
+      [
+        "Preliminares",
+        11
+      ],
+      [
+        "Métodos variacionales",
+        33
+      ],
+      [
+        "Problema lineal",
+        33
+      ],
+      [
+        "Problema sublineal",
+        43
+      ],
+      [
+        "Problema superlineal",
+        50
+      ],
+      [
+        "Bibliografía",
+        58
+      ]
+    ]
+  },
+  "maestria": {
+    "title": "Estudio de puntos fijos de aplicaciones no-expansivas en espacios asimétricos",
+    "url": "docs/tesis-matematicas.pdf",
+    "back": "tesis-matematicas.html",
+    "outline": [
+      [
+        "Portada",
+        1
+      ],
+      [
+        "Resumen",
+        3
+      ],
+      [
+        "Índice",
+        6
+      ],
+      [
+        "Introducción",
+        11
+      ],
+      [
+        "Espacios asimétricos",
+        13
+      ],
+      [
+        "Análisis funcional en espacios asimétricos",
+        32
+      ],
+      [
+        "Resultados de punto fijo",
+        51
+      ],
+      [
+        "Conclusiones",
+        73
+      ],
+      [
+        "Bibliografía",
+        74
+      ]
+    ]
+  }
+}

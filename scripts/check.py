@@ -35,8 +35,8 @@ for name,d in docs.items():
   if not (dist/target).is_file():failures.append(f'{name}: missing {target}')
   if u.fragment and target in docs and unquote(u.fragment) not in docs[target].ids:failures.append(f'{name}: missing anchor {link}')
 projects=json.loads((root/'content/projects.json').read_text(encoding='utf-8'))
-assert len(projects)==6
-assert hashlib.sha256((root/'content/cv.html').read_bytes()).hexdigest()==(root/'content/cv-pdf.sha256').read_text().strip(),'Regenerate CV PDF after updating its source'
+assert len(projects)==8
+assert hashlib.sha256((root/'content/cv.html').read_text(encoding='utf-8').encode('utf-8')).hexdigest()==(root/'content/cv-pdf.sha256').read_text().strip(),'Regenerate CV PDF after updating its source'
 for p in projects:
  for key in ['context','problem','objective','source','dimensions','methods','findings','limits','skills','caption']:
   assert p[key],(p['id'],key)
@@ -47,4 +47,12 @@ for p in dist.glob('*.html'):
  for forbidden in ['Segundo semestre de tres','SEMESTRE 2 DE 3','3\\,200 ajustes','0,233','Crack The Code','320 740 6855']:
   if forbidden in s:failures.append(f'{p.name}: forbidden/stale content {forbidden}')
 if failures:raise SystemExit('\n'.join(failures))
-print(f'PASS: {len(docs)} HTML pages, local files and anchors, 6 complete case records, metadata, images and preserved mathematics.')
+print(f'PASS: {len(docs)} HTML pages, local files and anchors, 8 complete case records, metadata, images and preserved mathematics.')
+
+for filename,digest in json.loads((root/"content/document-integrity.json").read_text()).items():
+ assert hashlib.sha256((dist/"docs"/filename).read_bytes()).hexdigest()==digest,"Academic document altered"
+registry=json.loads((dist/"documents.json").read_text(encoding="utf-8"))
+assert set(registry)=={"pregrado","maestria"}
+assert [p["activity"] for p in projects if p.get("activity")]==[1,2,3]
+assert len({p["id"] for p in projects})==8
+print("PASS: authorized academic PDF integrity, reader whitelist, ordered RPubs activities and unique cases.")

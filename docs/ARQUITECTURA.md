@@ -14,7 +14,7 @@ El portafolio es un sitio estático multipágina. Conserva la identidad CSS orig
 
 ## Fuentes y salida
 
-- `content/projects.json`: seis casos de datos; contenido estructurado, enlaces, hallazgos y límites.
+- `content/projects.json`: ocho casos de datos; contenido estructurado, enlaces, hallazgos y límites.
 - `content/trayectoria.html`, `plataformas.html`, `publicaciones.html`, `cv.html`, `observaciones.html`: contenido editorial.
 - `content/learning.html`: sección heredada de materiales abiertos.
 - `content/research.html`: fuente verificada de la ficha matemática; el contenido principal se conserva exactamente.
@@ -22,7 +22,7 @@ El portafolio es un sitio estático multipágina. Conserva la identidad CSS orig
 - `dist/*.html`, `sitemap.xml`, `robots.txt`, `favicon.svg`: salida generada. No editar estos HTML directamente.
 - `dist/styles.css`, `research.css`, `site.css`, `site.js`: fuentes estáticas versionadas. El generador no las modifica.
 - `dist/assets/`: fotografía, logo, capturas públicas y figuras de los documentos en WebP.
-- `dist/docs/`: PDF propios suministrados sin modificaciones y un CV público nuevo. No contiene tesis ni archivos de datos.
+- `dist/docs/`: PDF propios suministrados sin modificaciones y un CV público nuevo. Incluye únicamente los dos trabajos anteriores autorizados. No contiene el documento de la investigación actual ni archivos de datos de esa investigación.
 - `scripts/check.py`: rutas/archivos/anclas, metadatos, contenido requerido, integridad de la ficha matemática y actualización del CV.
 
 ## Generar y previsualizar
@@ -39,7 +39,7 @@ Abrir http://127.0.0.1:4173. El servidor admite HTML, CSS, JavaScript, imágenes
 
 ## Agregar proyectos
 
-Editar `content/projects.json`, adjuntar la figura y el informe en las carpetas estáticas, y ejecutar el build. El esquema exige contexto, problema, objetivo, fuente, dimensiones, metodología, resultados, limitaciones, competencias y pie de figura. Confirmar autoría, estado y acceso público de los enlaces. Si cambia el número de casos, actualizar la portada y la comprobación de seis registros en `scripts/check.py`.
+Editar `content/projects.json`, adjuntar la figura y el informe en las carpetas estáticas, y ejecutar el build. El esquema exige contexto, problema, objetivo, fuente, dimensiones, metodología, resultados, limitaciones, competencias y pie de figura. Confirmar autoría, estado y acceso público de los enlaces. Si cambia el número de casos, actualizar la portada y la comprobación de ocho registros en `scripts/check.py`.
 
 Para nuevas plataformas, editar `content/plataformas.html` y el bloque de portada de `scripts/build.py`. No atribuir a una persona aportes del equipo ni copiar métricas del README como evidencia de eficacia educativa.
 
@@ -76,3 +76,22 @@ node scripts/accessibility.cjs
 El workflow `.github/workflows/pages.yml` se activa al publicar en `master` o `main`; genera las páginas, ejecuta comprobaciones, empaqueta `dist` y despliega con GitHub Pages. En el repositorio actual el entorno `github-pages` permite `master`, la rama efectiva del proyecto. Confirmar éxito de Actions y la URL pública tras cada cambio.
 
 MathJax 3.2.2 se carga únicamente en la ficha matemática desde jsDelivr. El resto de la estructura y el contenido están disponibles sin JavaScript; el script local solo controla el tema. Las miniaturas de YouTube se sirven desde su dominio oficial, sin reproducción automática ni iframes de vídeo.
+
+
+## Biblioteca académica y privacidad
+
+Las fichas están en `content/trabajo-pregrado.html`, `tesis-matematicas.html` e `investigacion-academica.html`. `content/documents.json` es la lista cerrada de documentos consultables; `lector.html?doc=pregrado` y `lector.html?doc=maestria` son las rutas del visor. El parámetro no acepta URLs arbitrarias.
+
+`dist/reader.mjs` y `reader.css` son fuentes estáticas. PDF.js 6.5.438 se carga al pulsar «Iniciar lectura», nunca desde la portada. Se usa un worker local, canvas, capa de texto y texto extraído complementario. El índice de lectura se transcribe del documento con números de página física; no se alteran los originales. No hay controles de descarga ni impresión, sin prometer impedir recuperar un PDF público.
+
+`content/document-integrity.json` fija las huellas de los dos PDF autorizados; `restricted-hashes.json` impide desplegar los originales restringidos. Antes de añadir otro documento debe revisarse su contenido y autorización: una huella no detecta todas las transformaciones o filtraciones posibles. La investigación colaborativa actual solo tiene ficha general; cualquier fragmento requiere aprobación del autor y autorización de los participantes, seguida de un PDF físicamente reducido. No usar CSS para esconder páginas.
+
+`dist/vendor/` contiene PDF.js 6.5.438 y MathJax 3.2.2 con sus licencias, correspondientes a las versiones exactas de package-lock.json. Son recursos locales versionados; GitHub Actions no necesita descargarlos. MathJax se solicita solo desde las tres fichas matemáticas. Revisar las versiones y volver a probar los visores al actualizar proveedores.
+
+## Nuevas pruebas y vista social
+
+`node scripts/reader-qa.cjs` comprueba los dos visores a 320, 390, 768, 1024 y 1440 px. `scripts/accessibility.cjs` incluye etiquetas WCAG 2.2 AA; las comprobaciones automáticas no constituyen una certificación completa de accesibilidad.
+
+`node scripts/social-preview.cjs` genera la imagen social de 1200 × 627 con fotografía y capturas reales. Guarda una copia local para LinkedIn y una captura horizontal del sitio. No publica en redes. Open Graph y Twitter Cards se generan desde build.py para todas las páginas, incluida la ficha científica conservada.
+
+Las evidencias de esta actualización se encuentran en `output/actualizacion/` y `output/auditoria/` (ignoradas por Git). Los enlaces de RPubs de las tres actividades se abren en una pestaña nueva con `rel="noopener noreferrer"`; la actividad 1 actualiza el caso Cali existente.
