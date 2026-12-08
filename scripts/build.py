@@ -1,0 +1,80 @@
+"""Generate static pages from versioned content; never access private source documents."""
+from pathlib import Path
+from html import escape as esc
+import json, re
+
+ROOT = Path(__file__).resolve().parents[1]
+DIST = ROOT / 'dist'
+CONTENT = ROOT / 'content'
+BASE = 'https://luisjrubioh.github.io/'
+projects = json.loads((CONTENT/'projects.json').read_text(encoding='utf-8'))
+pages = []
+
+def header():
+    return '''<a class="skip" href="#contenido">Saltar al contenido</a><header class="header wrap"><a class="brand" href="index.html" aria-label="Luis Javier Rubio Hernández, inicio"><span class="monogram">L<span>R</span></span><span>Luis Javier Rubio H.</span></a><nav aria-label="Navegación principal"><a href="trayectoria.html">Trayectoria</a><a href="plataformas.html">EdTech y LMS</a><a href="datos.html">Casos de datos</a><a href="index.html#investigacion">Investigación</a><a href="publicaciones.html">Publicaciones y canal</a><a href="index.html#contacto">Contacto</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Modo oscuro</button></header>'''
+
+def footer():
+    return '''<footer class="wrap footer"><span>© 2026 Luis Javier Rubio Hernández</span><span>Matemáticas · Datos · Educación</span><a href="cv.html">Currículum</a><a href="aprendizaje.html">Aprendizaje en abierto</a><a href="https://github.com/LuisJRubioH">GitHub ↗</a></footer>'''
+
+def page(name, title, description, body):
+    url = BASE + ('' if name == 'index.html' else name)
+    head = f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Luis Javier Rubio Hernández</title><meta name="description" content="{esc(description, quote=True)}"><link rel="canonical" href="{url}"><meta property="og:title" content="{esc(title,quote=True)}"><meta property="og:description" content="{esc(description,quote=True)}"><meta property="og:type" content="website"><meta property="og:locale" content="es_CO"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}assets/luis-rubio.webp"><meta property="og:image:alt" content="Luis Javier Rubio Hernández"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#101a29"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="research.css"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head><body>'''
+    (DIST/name).write_text(head+header()+'<main id="contenido">'+body+'</main>'+footer()+'</body></html>',encoding='utf-8')
+    pages.append(url)
+
+def tags(values):
+    return '<div class="tags">'+''.join('<span>'+esc(v)+'</span>' for v in values)+'</div>'
+
+def case_card(p):
+    return f'''<article class="tile"><a href="caso-{p['id']}.html" tabindex="-1" aria-hidden="true"><img src="assets/{p['id']}.webp" width="960" height="480" loading="lazy" alt=""></a><div class="tile-body"><p class="eyebrow">{esc(p['category'])}</p><h3><a href="caso-{p['id']}.html">{esc(p['title'])}</a></h3><p>{esc(p['summary'])}</p></div><div class="card-foot"><a class="text-link" href="caso-{p['id']}.html">Leer caso de estudio →</a></div></article>'''
+
+def software_card(slug,title,kind,summary):
+    return f'''<article class="tile"><img class="screen" src="assets/{slug}.webp" width="1200" height="794" alt="Captura real de {title}" loading="lazy"><div class="tile-body"><p class="eyebrow">{kind}</p><h3><a href="plataformas.html#{slug}">{title}</a></h3><p>{summary}</p></div><div class="card-foot"><a class="text-link" href="plataformas.html#{slug}">Conocer plataforma y mi rol →</a></div></article>'''
+
+home = '''<section class="profile-hero wrap" id="inicio"><div><p class="eyebrow">MATEMÁTICAS · DATOS · EDUCACIÓN</p><h1>Luis Javier<br>Rubio Hernández</h1><p class="roles">Matemático · Docente universitario<br>Data Science · AI &amp; EdTech</p><p class="identity-line">De las matemáticas a los datos.</p><p class="intro">Soy matemático y magíster en Matemáticas Puras, docente universitario desde 2019 y estudiante de Maestría en Ciencia de Datos. Conecto investigación, análisis y desarrollo de tecnología educativa para abordar problemas reales.</p><div class="actions"><a class="button" href="cv.html">Consultar mi currículum →</a><a class="text-link" href="docs/cv-luis-rubio.pdf" download>Descargar PDF ↓</a></div></div><figure class="portrait"><img src="assets/luis-rubio.webp" width="700" height="700" fetchpriority="high" alt="Fotografía profesional de Luis Javier Rubio Hernández"><figcaption>Rigor para investigar.<br>Claridad para enseñar. Curiosidad para construir.</figcaption></figure></section>
+<div class="quick-band" id="formacion"><div class="wrap"><span><strong>Maestría en Ciencia de Datos · PUJ Cali</strong></span><span>2 de 3 semestres aprobados</span><span>Finalización prevista: julio de 2027</span><a href="trayectoria.html#formacion">Ver formación →</a></div></div>
+<section class="section slim wrap" id="proyectos"><div class="section-top"><p class="eyebrow">PROYECTOS DESTACADOS</p><h2>La teoría, puesta en práctica.</h2><p>Plataformas funcionales, investigación en desarrollo y casos de análisis. Cada ficha distingue mi participación, los resultados documentados y sus límites.</p></div><div class="grid-3">'''
+home += software_card('pycode','PyCode Platform','PERSONAL · DESARROLLO CONTINUO','Creador y desarrollador Full Stack. Una ruta desde fundamentos de programación hasta ciencia de datos e IA, con ejercicios y tutoría socrática.')
+home += software_card('levelup','LevelUp-ELO','COLABORATIVO · DESARROLLO CONTINUO','Desarrollador Full Stack y coordinador académico-pedagógico. Aprendizaje adaptativo y revisión del rigor matemático de los bancos de preguntas.')
+home += '''<article class="tile"><div class="tile-body"><p class="eyebrow">MAESTRÍA · INVESTIGACIÓN EN DESARROLLO</p><h3><a href="plataformas.html#lms">Abandono estudiantil en entornos LMS</a></h3><p>Una pregunta que nace de la docencia: cómo identificar señales tempranas de riesgo académico a partir de la participación y los datos educativos.</p><div class="learning"><span>ENFOQUE</span><p>Learning Analytics · CRISP-DM · Clasificación · Interpretabilidad</p></div><p>Proyecto colaborativo. La ficha pública no divulga resultados inéditos.</p></div><div class="card-foot"><a class="text-link" href="plataformas.html#lms">Leer enfoque de investigación →</a></div></article>'''
+home += ''.join(case_card(p) for p in projects[:3])
+home += '''</div><div class="project-links"><a href="datos.html">Ver los seis casos de análisis y ciencia de datos →</a><a href="plataformas.html#ia">Cómo utilizo Claude Code y Codex →</a></div></section>
+<section class="research-overview" id="investigacion"><div class="wrap section slim"><div class="section-top"><p class="eyebrow">INVESTIGACIÓN Y PUBLICACIONES</p><h2>Un recorrido que mantiene el rigor.</h2><p>De la investigación matemática formal a la aplicación de la estadística y la inteligencia artificial, con espacio para comunicar lo aprendido.</p></div><div class="three-lines"><article><h3>Investigación en matemáticas puras</h3><p><em>Counting Integers Representable as Images of Polynomials Modulo n.</em></p><p>Fabián Arias, Jerson Borja y Luis Rubio. <cite>Journal of Integer Sequences</cite>, 22 (2019), artículo 19.6.7.</p><a class="text-link" href="investigacion.html">Ficha académica, PDF y BibTeX →</a></article><article><h3>Investigación aplicada en ciencia de datos</h3><p>Predicción temprana del abandono en LMS, con atención al significado del evento, la información disponible y la lectura educativa del riesgo.</p><a class="text-link" href="plataformas.html#lms">Investigación de maestría →</a></article><article><h3>Publicaciones técnicas y divulgación científica</h3><p>Fundamentos matemáticos del aprendizaje automático, narrativas de datos y vídeos educativos. Materiales diferenciados de los artículos académicos.</p><a class="text-link" href="publicaciones.html">Publicaciones y canal de YouTube →</a></article></div></div></section>
+<section class="wrap section slim" id="aprendizaje"><div class="section-top"><p class="eyebrow">DOCENCIA Y APRENDIZAJE EN ABIERTO</p><h2>Comprender. Explicar. Compartir.</h2><p>Mi recorrido incluye la Universidad de Córdoba, la Universidad Católica Luis Amigó y la Universidad de Antioquia. La docencia se extiende a recursos digitales, notebooks y al canal ε–δ Matemáticas para ciencias e ingenierías.</p></div><div class="project-links"><a href="trayectoria.html#experiencia">Experiencia docente →</a><a href="trayectoria.html#competencias">Competencias →</a><a href="publicaciones.html#youtube">YouTube y HeyGen →</a><a href="aprendizaje.html">Materiales abiertos →</a></div></section>
+<section class="contact wrap" id="contacto"><div><p class="eyebrow">CONTACTO PROFESIONAL</p><h2>Conversemos sobre<br>el próximo problema.</h2><p>Docencia, análisis de datos, investigación aplicada y tecnología educativa.</p><div class="project-links"><a href="mailto:luisjrubioh@gmail.com">luisjrubioh@gmail.com</a><a href="https://github.com/LuisJRubioH">GitHub ↗</a><a href="https://www.youtube.com/channel/UC398W-uRKG3GmPpds7pQdoQ">Canal de YouTube ↗</a></div></div><a class="button" href="https://www.linkedin.com/in/luis-javier-rubio-h-039a06361">Conectar en LinkedIn ↗</a></section>'''
+page('index.html','Matemáticas, datos y tecnología educativa','Luis Javier Rubio Hernández: matemático, docente universitario, estudiante de Ciencia de Datos y desarrollador de proyectos de IA y EdTech.',home)
+
+for name,title,description in [
+ ('trayectoria','Trayectoria y competencias','Formación, experiencia docente universitaria desde 2019 y competencias de Luis Javier Rubio Hernández.'),
+ ('plataformas','PyCode, LevelUp-ELO e investigación LMS','Proyectos educativos, roles, tecnologías, desarrollo asistido por IA e investigación de maestría en curso.'),
+ ('publicaciones','Publicaciones técnicas y canal de YouTube','Fundamentos del aprendizaje automático, divulgación matemática, canal ε–δ y nuevos formatos con HeyGen.'),
+ ('cv','Currículum público','Currículum actualizado de Luis Javier Rubio Hernández, con formación, docencia, proyectos y publicaciones.'),
+ ('observaciones','Observaciones metodológicas','Alcance y limitaciones de los informes incluidos en el portafolio.')]:
+    page(name+'.html',title,description,(CONTENT/(name+'.html')).read_text(encoding='utf-8'))
+
+body='''<div class="wrap"><div class="page-intro"><p class="eyebrow">SEIS CASOS DE ESTUDIO</p><h1>Proyectos de análisis<br>y ciencia de datos.</h1><p>Preguntas, decisiones y resultados: cada caso combina gráficos originales, fuentes, metodología y limitaciones. Los trabajos académicos y personales se identifican explícitamente.</p></div><div class="grid-3">'''+''.join(case_card(p) for p in projects)+'''</div><p class="status-note" style="margin:30px 0 55px">Los PDF originales se conservan sin cambios. Las fichas incorporan una lectura crítica de su alcance. <a href="observaciones.html">Consultar observaciones metodológicas →</a></p></div>'''
+page('datos.html','Proyectos de análisis y ciencia de datos','Seis casos: alcohol, marketing, YouTube, COVID-19, conflicto armado y vivienda en Cali.',body)
+for p in projects:
+    body=f'''<div class="wrap"><div class="page-intro"><p class="eyebrow">{esc(p['category'])}</p><h1>{esc(p['title'])}</h1><p>{esc(p['summary'])}</p></div><nav class="mini-links" aria-label="En este caso"><a href="datos.html">← Todos los casos</a><a href="#metodo">Metodología</a><a href="#resultados">Resultados</a><a href="#limites">Limitaciones</a><a href="#fuentes">Informe y código</a></nav><div class="reading"><figure><img src="assets/{p['id']}.webp" width="960" height="480" alt="{esc(p['caption'],quote=True)}"><figcaption>{esc(p['caption'])}</figcaption></figure><section><h2>Contexto y motivación</h2><p>{esc(p['context'])}</p><h3>Problema abordado</h3><p>{esc(p['problem'])}</p><h3>Objetivo</h3><p>{esc(p['objective'])}</p></section><section><h2>Fuente y dimensiones de los datos</h2><p>{esc(p['source'])}</p><div class="callout"><p>{esc(p['dimensions'])}</p></div></section><section id="metodo"><h2>Metodología</h2><ol>'''
+    body+=''.join('<li>'+esc(v)+'</li>' for v in p['methods'])+'</ol><h3>Tecnologías y herramientas</h3>'+tags(p['tech'])+'</section><section id="resultados"><h2>Principales hallazgos</h2><ul>'
+    body+=''.join('<li>'+esc(v)+'</li>' for v in p['findings'])+f'''</ul></section><section id="limites"><h2>Limitaciones e interpretación</h2><p>{esc(p['limits'])}</p><a href="observaciones.html#{p['id']}">Notas de revisión metodológica →</a><h3>Competencias demostradas</h3><p>{esc(p['skills'])}</p></section><section id="fuentes"><h2>Informe y materiales</h2><div class="project-links">'''
+    if p.get('pdf'): body+=f'<a href="{p["pdf"]}">Leer informe original · PDF</a><a href="{p["pdf"]}" download>Descargar PDF</a>'
+    if p.get('notebook'): body+=f'<a href="https://github.com/LuisJRubioH/Proyectos-Portafolio/blob/main/noteboks/{p["notebook"]}">Notebook complementario ↗</a>'
+    if p.get('report'): body+=f'<a href="{p["report"]}">Leer informe original en RPubs ↗</a>'
+    body+='</div></section><p><a href="datos.html">← Volver a los seis casos</a></p></div></div>'
+    page('caso-'+p['id']+'.html',p['title'],p['summary'],body)
+
+learning='<div class="wrap page-intro"><p class="eyebrow">RECURSOS Y PRÁCTICA</p><h1>Aprendizaje en abierto.</h1></div>'+(CONTENT/'learning.html').read_text(encoding='utf-8')
+page('aprendizaje.html','Aprendizaje en abierto','Notebooks, programación, visualizaciones matemáticas y proyectos en desarrollo.',learning)
+
+# Preserve the complete mathematical research main element from the verified source.
+research=(CONTENT/'research.html').read_text(encoding='utf-8')
+research=re.sub(r'<header class="header wrap">.*?</header>',header().split('</a>',1)[1],research,count=1,flags=re.S)
+research=research.replace('</head>','<link rel="canonical" href="'+BASE+'investigacion.html"><meta property="og:url" content="'+BASE+'investigacion.html"><meta property="og:image" content="'+BASE+'assets/luis-rubio.webp"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head>')
+(DIST/'investigacion.html').write_text(research,encoding='utf-8');pages.append(BASE+'investigacion.html')
+
+(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in pages)+'</urlset>',encoding='utf-8')
+(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+BASE+'sitemap.xml\n',encoding='utf-8')
+(DIST/'favicon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#101a29"/><text x="9" y="45" fill="#81dfc2" font-family="sans-serif" font-size="36" font-weight="bold">LR</text></svg>',encoding='utf-8')
+(DIST/'.nojekyll').touch()
+print(f'Generated {len(pages)} pages, sitemap and robots.txt.')

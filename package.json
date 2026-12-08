@@ -1,0 +1,6 @@
+{
+  "name": "luis-rubio-portfolio",
+  "private": true,
+  "scripts": {"build": "python scripts/build.py", "check": "python scripts/check.py", "preview": "node preview.mjs"},
+  "devDependencies": {"axe-core": "4.11.0"}
+}

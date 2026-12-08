@@ -1,29 +1,42 @@
-# Portafolio de Luis Javier Rubio H.
+# Portafolio profesional de Luis Javier Rubio Hernández
 
-Sitio estático preparado para GitHub Pages. El contenido está en `dist/index.html`.
+Sitio público: https://luisjrubioh.github.io/
+Repositorio: https://github.com/LuisJRubioH/LuisJRubioH.github.io
+
+Portafolio estático en español: trayectoria y docencia, PyCode Platform, LevelUp-ELO, investigación LMS, seis casos de datos, investigación matemática, publicaciones, YouTube y currículum público.
+
+## Desarrollo
+
+```powershell
+python scripts/build.py
+python scripts/check.py
+node preview.mjs
+```
+
+Abrir http://127.0.0.1:4173. Python genera los HTML desde `content/` y comprueba las rutas antes de publicar. No editar los HTML de `dist` directamente. Los CSS, JavaScript, imágenes y PDF de `dist` son recursos estáticos versionados que el generador conserva.
 
 ## Publicación
 
-1. Autenticar GitHub CLI con `gh auth login -h github.com`.
-2. Crear o conectar el repositorio de GitHub y subir estos archivos.
-3. En el repositorio, abrir **Settings → Pages → Build and deployment → Source** y seleccionar **GitHub Actions**.
-4. Ejecutar el flujo **Publicar en GitHub Pages** desde **Actions**, o subir un cambio a `main` o `master`.
+Cada push a `master` activa GitHub Actions: generación, comprobaciones, artefacto estático y despliegue Pages. No necesita backend. El repositorio ya tiene habilitado Pages con source GitHub Actions y `master` permitido en el entorno de publicación.
 
-El flujo publica la carpeta `dist` y muestra la URL resultante en el entorno `github-pages`.
-Para una página personal en la raíz del dominio, el repositorio debe llamarse `LuisJRubioH.github.io`.
+## Documentación
 
-Guía oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+- [Arquitectura y mantenimiento](docs/ARQUITECTURA.md): instalación, fuentes, build, QA, despliegue y actualización de proyectos, publicaciones y CV.
+- [Auditoría de cumplimiento](docs/AUDITORIA.md): comparación con el documento inicial y las instrucciones adicionales, estados y pendientes.
+- [Observaciones metodológicas](content/observaciones.html): notas que acompañan los informes, publicadas en observaciones.html.
 
-## Investigación
+## Integridad del contenido
 
-La portada organiza la investigación en matemáticas puras, ciencia de datos aplicada y publicaciones técnicas/divulgación. La ficha académica está en `dist/investigacion.html`; los estilos específicos, en `dist/research.css`; y las referencias descargables, en `dist/counting-integers.bib`.
+La ficha matemática conserva la autoría de Fabián Arias, Jerson Borja y Luis Rubio, la referencia Journal of Integer Sequences 22 (2019), artículo 19.6.7, y el DOI de arXiv claramente diferenciado. El build protege su contenido principal.
 
-El artículo de Fabián Arias, Jerson Borja y Luis Rubio está publicado en *Journal of Integer Sequences* 22 (2019), artículo 19.6.7, pp. 1–19. La ficha resume el PDF adjunto arXiv:1812.11599v2 (2019, 15 páginas), distingue ambas versiones y conserva el abstract del preprint. El DOI 10.48550/arXiv.1812.11599 corresponde al registro arXiv; no se encontró un DOI editorial independiente. Fuentes: https://cs.uwaterloo.ca/journals/JIS/VOL22/Borja/borja3.html y https://arxiv.org/abs/1812.11599.
+Los informes suministrados se conservan sin modificaciones. El CV es una nueva versión pública actualizada, sin teléfono personal. No se publica la tesis ni resultados inéditos. LevelUp-ELO se identifica como colaborativo. La formación de maestría figura en curso, con dos semestres aprobados de tres y finalización prevista en julio de 2027.
 
-### Desarrollo y actualización
+## Verificación opcional con navegador
 
-Ejecutar `node preview.mjs` y abrir http://127.0.0.1:4173. No se necesita compilación: GitHub Pages publica los archivos estáticos de `dist`. MathJax 3.2.2 se carga desde jsDelivr únicamente en la ficha académica; requiere conexión. Sin JavaScript se conserva la notación LaTeX y el acceso a los PDF.
+```powershell
+npm ci
+node scripts/qa.cjs
+node scripts/accessibility.cjs
+```
 
-Para actualizar una publicación, editar su HTML, conservar la autoría y contrastar datos con la editorial. Mantener sincronizados el BibTeX visible y el archivo `.bib`. No asignar a una revista el DOI de un depósito. Los PDF originales se enlazan en sus fuentes y no se modifican.
-
-La comprobación de esta actualización abarca la nueva sección, la ficha, sus fórmulas, referencias y rutas. No sustituye una auditoría de todos los proyectos y contenidos anteriores.
+Configurar `PLAYWRIGHT_MODULE` y `CHROMIUM_PATH` si no se usa el runtime local de la entrega. Las pruebas generan capturas e informes en `output/auditoria/`. Para regenerar el CV: `node scripts/qa.cjs --pdf`. La comprobación estática detecta cambios de su fuente sin regenerar el PDF.

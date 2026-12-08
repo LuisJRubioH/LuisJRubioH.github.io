@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investigación en teoría de números | Luis Javier Rubio Hernández</title>
+<meta name="description" content="Ficha académica del artículo de Fabián Arias, Jerson Borja y Luis Rubio sobre imágenes de polinomios módulo n. Journal of Integer Sequences, 2019.">
+<meta property="og:title" content="Investigación matemática · Luis Javier Rubio Hernández">
+<meta property="og:description" content="Counting Integers Representable as Images of Polynomials Modulo n. Autoría compartida con Fabián Arias y Jerson Borja.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="research.css">
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="header wrap"><a class="brand" href="index.html"><span class="monogram">L<span>R</span></span><span>Luis Javier Rubio H.</span></a><nav aria-label="Navegación principal"><a href="index.html#investigacion">← Investigación</a><a href="#resultados">Resultados</a><a href="#referencias">Referencias</a></nav></header>
+<main id="contenido" class="wrap academic">
+<p class="eyebrow">INVESTIGACIÓN EN MATEMÁTICAS PURAS · TEORÍA DE NÚMEROS</p>
+<h1 lang="en">Counting Integers Representable as Images of Polynomials Modulo n</h1>
+<p class="authors">Fabián Arias · Jerson Borja · Luis Rubio</p>
+<p class="publication-status">Publicado en <cite>Journal of Integer Sequences</cite>, volumen 22 (2019), artículo 19.6.7.</p>
+<p class="academic-note">Publicación: 23 de septiembre de 2019. Documento adjunto: preprint arXiv:1812.11599v2, versión del 23 de enero de 2019. Esta ficha resume la versión adjunta y aporta la referencia editorial verificada.</p>
+<div class="project-links"><a href="https://cs.uwaterloo.ca/journals/JIS/VOL22/Borja/borja3.html">Artículo en la revista ↗</a><a href="https://cs.uwaterloo.ca/journals/JIS/VOL22/Borja/borja3.pdf">PDF publicado ↗</a><a href="https://arxiv.org/abs/1812.11599">arXiv ↗</a><a href="https://arxiv.org/pdf/1812.11599v2">PDF arXiv v2 ↗</a></div>
+
+<section aria-labelledby="resumen"><h2 id="resumen">Resumen en español</h2>
+<p>Dado un polinomio con coeficientes enteros y un entero positivo \(n\), ¿cuántas clases de residuos módulo \(n\) pueden obtenerse como valores del polinomio? El artículo estudia la función \(\alpha(n)\) que cuenta esos valores y desarrolla un método para polinomios diagonales de la forma \(c_1x_1^k+\cdots+c_tx_t^k\). La multiplicatividad permite reducir el problema a potencias de primos; el análisis de los residuos que no se pueden levantar al siguiente módulo proporciona recurrencias y fórmulas explícitas. El método se aplica a \(x^2+y^2\), \(x^2-y^2\) y \(x^2+y^2+z^2\), y permite determinar cuándo cada polinomio representa todas las clases de residuos.</p></section>
+
+<section aria-labelledby="abstract"><h2 id="abstract">Abstract original en inglés</h2>
+<p class="academic-note">Transcripción del abstract de la versión adjunta, arXiv:1812.11599v2.</p>
+<blockquote lang="en"><p>Given a polynomial \(f(x_1,x_2,\ldots,x_t)\) in \(t\) variables with integer coefficients and a positive integer \(n\), let \(\alpha(n)\) be the number of integers \(0\leq a&lt;n\) such that the polynomial congruence \(f(x_1,x_2,\ldots,x_t)\equiv a\ (\mathrm{mod}\ n)\) is solvable. We describe a method that allows to determine the function \(\alpha\) associated to polynomials of the form \(c_1x_1^k+c_2x_2^k+\cdots+c_tx_t^k\). Then we apply this method to polynomials that involve sums and differences of squares, mainly to the polynomials \(x^2+y^2\), \(x^2-y^2\) and \(x^2+y^2+z^2\).</p></blockquote></section>
+
+<section aria-labelledby="problema"><h2 id="problema">Problema matemático</h2>
+<p>Para \(f\in\mathbb Z[x_1,\ldots,x_t]\) y \(n\geq1\), se define:</p>
+<div class="equation">\[A_n=\{a\in\{0,\ldots,n-1\}:\exists\mathbf x\in\mathbb Z^t,\ f(\mathbf x)\equiv a\pmod n\},\qquad\alpha(n)=|A_n|.\]</div>
+<p>Las preguntas son describir \(A_n\), encontrar una fórmula para \(\alpha(n)\) y caracterizar los módulos en los que \(\alpha(n)=n\). Esta última condición significa que la aplicación \(f:(\mathbb Z/n\mathbb Z)^t\to\mathbb Z/n\mathbb Z\) es sobreyectiva. Se cuentan valores representables distintos, incluyendo el cero; no se cuenta el número de soluciones de cada congruencia.</p></section>
+
+<section aria-labelledby="metodologia"><h2 id="metodologia">Metodología matemática</h2>
+<ol>
+<li><strong>Reducción a potencias primas.</strong> El teorema chino del resto permite demostrar que \(\alpha(uv)=\alpha(u)\alpha(v)\) cuando \(\gcd(u,v)=1\). Por tanto, basta estudiar \(\alpha(p^r)\).</li>
+<li><strong>Análisis de levantamientos.</strong> Se introducen los conjuntos \(N_{p^r}\) de residuos que son representables al reducir módulo \(p^{r-1}\), pero no módulo \(p^r\). Esto produce la recurrencia:
+<div class="equation">\[\alpha(p^r)=p\,\alpha(p^{r-1})-|N_{p^r}|.\]</div></li>
+<li><strong>Estructura de polinomios diagonales.</strong> Para \(c_1x_1^k+\cdots+c_tx_t^k\), el artículo estudia relaciones entre estos conjuntos mediante divisibilidad, expansiones binomiales y propiedades de representación. Las recurrencias estructurales se aplican bajo las hipótesis indicadas en sus proposiciones, en particular las restricciones sobre el primo y los coeficientes.</li>
+<li><strong>Aplicación y demostración.</strong> Se calculan casos iniciales y se obtienen fórmulas cerradas y criterios de sobreyectividad para sumas y diferencias de cuadrados, apoyándose también en resultados clásicos de Euler, Gauss-Legendre y Lagrange.</li>
+</ol></section>
+
+<section aria-labelledby="resultados"><h2 id="resultados">Principales contribuciones y resultados</h2>
+<p>El trabajo de los tres autores ofrece un marco de familias multiplicativas y un método basado en conjuntos de residuos no levantables para obtener recurrencias. Para los tres polinomios principales, proporciona conteos explícitos y describe los conjuntos de valores. En el caso de \(x^2+y^2\), los autores recuperan mediante su método resultados previamente conocidos; no los presentan como resultados originales de representación.</p>
+<p>En las fórmulas siguientes, \(\alpha\) corresponde al polinomio de cada apartado, \(p\) es primo y \(r\geq1\).</p>
+<h3>Suma de dos cuadrados</h3>
+<div class="equation">\[\alpha(2^r)=2^{r-1}+1.\]</div>
+<p>Si \(p\equiv1\pmod4\), entonces \(\alpha(p^r)=p^r\). Si \(p\equiv3\pmod4\):</p>
+<div class="equation">\[\alpha(p^r)=\begin{cases}\dfrac{p(p^r+1)}{p+1},&amp;r\text{ impar},\\[4pt]\dfrac{p^{r+1}+1}{p+1},&amp;r\text{ par}.\end{cases}\]</div>
+<p>El polinomio \(x^2+y^2\) es sobreyectivo módulo \(n\) si y solo si \(4\nmid n\) y \(p^2\nmid n\) para todo primo \(p\equiv3\pmod4\).</p>
+<h3>Diferencia de dos cuadrados</h3>
+<p>Para \(x^2-y^2\), se obtiene \(\alpha(2)=2\), \(\alpha(2^r)=3\cdot2^{r-2}\) para \(r\geq2\), y \(\alpha(p^r)=p^r\) para todo primo impar. Es sobreyectivo módulo \(n\) si y solo si \(4\nmid n\).</p>
+<h3>Suma de tres cuadrados</h3>
+<p>Para \(x^2+y^2+z^2\), todo residuo módulo una potencia de primo impar es representable. Para potencias de dos:</p>
+<div class="equation">\[\alpha(2^r)=\begin{cases}\dfrac{5\cdot2^{r-1}+1}{3},&amp;r\text{ impar},\\[4pt]\dfrac{2(5\cdot2^{r-2}+1)}{3},&amp;r\text{ par}.\end{cases}\]</div>
+<p>Es sobreyectivo módulo \(n\) si y solo si \(8\nmid n\). Tanto para la diferencia de dos cuadrados como para la suma de tres, si \(n=2^s m\) con \(m\) impar, entonces \(\alpha(n)=\alpha(2^s)m\), con \(\alpha(1)=1\).</p>
+<p class="academic-note">Localización en la versión adjunta: §2.1 (multiplicatividad y recurrencia), §2.2 (método para polinomios diagonales), §3.1 (dos cuadrados), §3.2 (tres cuadrados) y §3.3 (diferencia de cuadrados).</p></section>
+
+<section aria-labelledby="areas"><h2 id="areas">Áreas de conocimiento</h2><div class="tags"><span>Teoría de números</span><span>Congruencias polinómicas</span><span>Aritmética modular</span><span>Funciones multiplicativas</span><span>Representación por sumas de cuadrados</span></div>
+<p>Este trabajo forma parte de mi trayectoria en investigación matemática formal, en coautoría con Fabián Arias y Jerson Borja. El razonamiento abstracto, la formulación precisa de problemas y la demostración constituyen una base que hoy conecto con la estadística, la ciencia de datos y la inteligencia artificial aplicada a problemas reales.</p></section>
+
+<section aria-labelledby="referencias"><h2 id="referencias">Referencia bibliográfica y versiones</h2>
+<p>Arias, F., Borja, J. y Rubio, L. (2019). Counting Integers Representable as Images of Polynomials Modulo n. <cite>Journal of Integer Sequences</cite>, <strong>22</strong>, artículo 19.6.7, 1–19. <a href="https://cs.uwaterloo.ca/journals/JIS/VOL22/Borja/borja3.html">Referencia editorial ↗</a></p>
+<p>Preprint: Arias, F., Borja, J. y Rubio, L. (2019). <cite>Counting integers representable as images of polynomials modulo n</cite>. arXiv:1812.11599v2 [math.NT]. <a href="https://arxiv.org/abs/1812.11599v2">Versión v2 ↗</a> · <a href="https://arxiv.org/pdf/1812.11599">PDF en arXiv ↗</a>.</p>
+<p>DOI del registro arXiv: <a href="https://doi.org/10.48550/arXiv.1812.11599">10.48550/arXiv.1812.11599</a>. No se ha identificado un DOI editorial independiente en las fuentes consultadas. El DOI de arXiv identifica el depósito, no la publicación de la revista.</p>
+<p class="academic-note">Datos editoriales contrastados con la página y el PDF oficiales de Journal of Integer Sequences; versión y DOI del depósito contrastados con arXiv. Consulta: 7 de diciembre de 2026. El PDF adjunto tiene 15 páginas; el publicado tiene 19.</p>
+<h3>BibTeX</h3><p><a href="counting-integers.bib" download>Descargar referencias BibTeX</a></p>
+<pre class="bibtex"><code>@article{AriasBorjaRubio2019,
+  author = {Arias, Fabi{\'a}n and Borja, Jerson and Rubio, Luis},
+  title = {Counting Integers Representable as Images of Polynomials Modulo $n$},
+  journal = {Journal of Integer Sequences},
+  volume = {22},
+  year = {2019},
+  pages = {1--19},
+  note = {Article 19.6.7},
+  url = {https://cs.uwaterloo.ca/journals/JIS/VOL22/Borja/borja3.html}
+}
+
+@misc{AriasBorjaRubio2019arXiv,
+  author = {Arias, Fabi{\'a}n and Borja, Jerson and Rubio, Luis},
+  title = {Counting integers representable as images of polynomials modulo $n$},
+  year = {2019},
+  eprint = {1812.11599},
+  archivePrefix = {arXiv},
+  primaryClass = {math.NT},
+  note = {Version 2, 23 January 2019},
+  doi = {10.48550/arXiv.1812.11599},
+  url = {https://arxiv.org/abs/1812.11599v2}
+}</code></pre></section>
+<noscript><p>Las fórmulas están disponibles en notación LaTeX. Activa JavaScript para verlas con MathJax o consulta el PDF original.</p></noscript>
+<p><a class="text-link" href="index.html#investigacion">← Volver a las tres líneas de investigación</a></p>
+</main><footer class="wrap footer"><span>© 2026 Luis Javier Rubio H.</span><span>Matemáticas · Datos · Educación</span></footer>
+</body></html>
