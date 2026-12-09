@@ -3,7 +3,7 @@ let pdf,lib,doc,number=1,zoom=1,sequence=Promise.resolve(),searchSequence=0;
 const normalize=s=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
 const registry=await fetch('documents.json').then(r=>{if(!r.ok)throw Error('Catálogo no disponible');return r.json()}).catch(()=>({}));
 doc=registry[new URLSearchParams(location.search).get('doc')];
-if(doc){$('document-title').textContent=doc.title;$('document-back').href=doc.back;$('reader-load').hidden=false;}
+if(doc){$('document-title').textContent=doc.title+(doc.note?' · '+doc.note:'');$('document-back').href=doc.back;$('reader-load').hidden=false;}
 else status.textContent='Selecciona un documento disponible desde su ficha de investigación.';
 const textCache=new Map();
 async function textFor(n){if(!textCache.has(n)){const p=await pdf.getPage(n),t=await p.getTextContent();textCache.set(n,t.items.map(i=>i.str).join(' '));}return textCache.get(n);}

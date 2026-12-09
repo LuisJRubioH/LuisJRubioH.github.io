@@ -84,5 +84,17 @@
         74
       ]
     ]
+  },
+  "lms-parcial": {
+    "title": "Vista parcial de una investigación en desarrollo",
+    "url": "docs/lms-vista-parcial.pdf",
+    "back": "plataformas.html#lms",
+    "outline": [
+      [
+        "Contextualización del proyecto · página original 12",
+        1
+      ]
+    ],
+    "note": "Fragmento autorizado de una página. El documento completo y los resultados inéditos no se ofrecen desde este portafolio."
   }
 }

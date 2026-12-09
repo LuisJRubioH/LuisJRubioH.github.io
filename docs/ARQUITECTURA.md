@@ -84,7 +84,7 @@ Las fichas están en `content/trabajo-pregrado.html`, `tesis-matematicas.html` e
 
 `dist/reader.mjs` y `reader.css` son fuentes estáticas. PDF.js 6.5.438 se carga al pulsar «Iniciar lectura», nunca desde la portada. Se usa un worker local, canvas, capa de texto y texto extraído complementario. El índice de lectura se transcribe del documento con números de página física; no se alteran los originales. No hay controles de descarga ni impresión, sin prometer impedir recuperar un PDF público.
 
-`content/document-integrity.json` fija las huellas de los dos PDF autorizados; `restricted-hashes.json` impide desplegar los originales restringidos. Antes de añadir otro documento debe revisarse su contenido y autorización: una huella no detecta todas las transformaciones o filtraciones posibles. La investigación colaborativa actual solo tiene ficha general; cualquier fragmento requiere aprobación del autor y autorización de los participantes, seguida de un PDF físicamente reducido. No usar CSS para esconder páginas.
+`content/document-integrity.json` fija las huellas de los dos PDF autorizados; `restricted-hashes.json` impide desplegar los originales restringidos. Antes de añadir otro documento debe revisarse su contenido y autorización: una huella no detecta todas las transformaciones o filtraciones posibles. La investigación colaborativa actual ofrece su ficha general y un fragmento autorizado: la página física 12, almacenada como PDF independiente de una página. Cualquier ampliación requiere una nueva autorización. No usar CSS para esconder páginas.
 
 `dist/vendor/` contiene PDF.js 6.5.438 y MathJax 3.2.2 con sus licencias, correspondientes a las versiones exactas de package-lock.json. Son recursos locales versionados; GitHub Actions no necesita descargarlos. MathJax se solicita solo desde las tres fichas matemáticas. Revisar las versiones y volver a probar los visores al actualizar proveedores.
 
@@ -95,3 +95,5 @@ Las fichas están en `content/trabajo-pregrado.html`, `tesis-matematicas.html` e
 `node scripts/social-preview.cjs` genera la imagen social de 1200 × 627 con fotografía y capturas reales. Guarda una copia local para LinkedIn y una captura horizontal del sitio. No publica en redes. Open Graph y Twitter Cards se generan desde build.py para todas las páginas, incluida la ficha científica conservada.
 
 Las evidencias de esta actualización se encuentran en `output/actualizacion/` y `output/auditoria/` (ignoradas por Git). Los enlaces de RPubs de las tres actividades se abren en una pestaña nueva con `rel="noopener noreferrer"`; la actividad 1 actualiza el caso Cali existente.
+
+`node scripts/fragment-qa.cjs` verifica el documento `lms-parcial`: una página, navegación limitada físicamente a esa página, búsqueda, zoom, accesibilidad y ausencia de controles de descarga o impresión.

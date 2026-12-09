@@ -1,5 +1,7 @@
 # Seguimiento de actualización académica — 8 de diciembre de 2026
 
+> Actualización posterior: el autor autorizó la página física 12 y la limpieza del enlace antiguo en Git. El fragmento se integró como PDF independiente de una página. Los apartados que describen autorizaciones pendientes documentan el estado anterior; la ejecución de la limpieza se registra en `PRIVACIDAD-REMEDIACION.md`.
+
 Base: `474a9b8`. Punto de restauración local: `codex/pre-academic-update-2026-12-08`.
 
 ## Lista de seguimiento

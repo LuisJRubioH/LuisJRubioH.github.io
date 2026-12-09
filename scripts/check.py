@@ -52,7 +52,7 @@ print(f'PASS: {len(docs)} HTML pages, local files and anchors, 8 complete case r
 for filename,digest in json.loads((root/"content/document-integrity.json").read_text()).items():
  assert hashlib.sha256((dist/"docs"/filename).read_bytes()).hexdigest()==digest,"Academic document altered"
 registry=json.loads((dist/"documents.json").read_text(encoding="utf-8"))
-assert set(registry)=={"pregrado","maestria"}
+assert set(registry)=={"pregrado","maestria","lms-parcial"}
 assert [p["activity"] for p in projects if p.get("activity")]==[1,2,3]
 assert len({p["id"] for p in projects})==8
 print("PASS: authorized academic PDF integrity, reader whitelist, ordered RPubs activities and unique cases.")
