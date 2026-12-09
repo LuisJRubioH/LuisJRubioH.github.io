@@ -73,7 +73,7 @@
     "context": "El canal se activó durante la pandemia para acompañar a mis estudiantes. Apliqué lo aprendido en ciencia de datos a su evolución para entender la continuidad de las visitas y orientar nuevas preguntas sobre el contenido educativo.",
     "problem": "¿Cómo se distribuyen las visualizaciones en el tiempo y entre vídeos, y qué patrones descriptivos aparecen en los formatos?",
     "objective": "Construir una lectura integrada de indicadores, estacionalidad y concentración de la audiencia mediante narrativa visual.",
-    "source": "Exportaciones de YouTube Studio Analytics de mi canal ε–δ Matemáticas para ciencias e ingenierías. Informe de abril de 2026; algunas series de 2025 se identifican como parciales.",
+    "source": "Exportaciones de YouTube Studio Analytics de mi canal Matemáticas para ciencias e ingenierías. Informe de abril de 2026; algunas series de 2025 se identifican como parciales.",
     "dimensions": "Cifras históricas reportadas: 235 vídeos, 441.801 visualizaciones, 23.106 horas de visualización, 2.588 suscriptores y CTR promedio del 5,33 %. No son estadísticas actuales.",
     "methods": [
       "EDA de indicadores, evolución temporal y patrones mensuales.",
