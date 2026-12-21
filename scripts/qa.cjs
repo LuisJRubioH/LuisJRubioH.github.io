@@ -20,7 +20,7 @@ const {chromium}=require(bundle);
   await page.setViewportSize({width,height:960});
   for(const file of filenames){
    current=file;const response=await page.goto(base+'/'+file,{waitUntil:'load',timeout:90000});
-   if(['investigacion.html','tesis-matematicas.html','trabajo-pregrado.html'].includes(file)) {await page.waitForFunction(()=>window.MathJax?.startup?.promise,{timeout:20000});await page.evaluate(()=>MathJax.startup.promise);}
+   if(['investigacion.html','trabajo-pregrado.html'].includes(file)) {await page.waitForFunction(()=>window.MathJax?.startup?.promise,{timeout:20000});await page.evaluate(()=>MathJax.startup.promise);}
    await page.evaluate(async()=>{for(const im of document.images)im.loading='eager';await Promise.all([...document.images].map(im=>im.decode().catch(()=>{})));});
    const result=await page.evaluate(()=>({title:document.title,width:innerWidth,scroll:document.documentElement.scrollWidth,brokenImages:[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src),math:document.querySelectorAll('mjx-container').length,mathErrors:document.querySelectorAll('mjx-merror').length,domMs:Math.round(performance.getEntriesByType('navigation')[0].domContentLoadedEventEnd),bytes:performance.getEntriesByType('resource').reduce((a,r)=>a+r.transferSize,0)}));
    result.file=file;result.status=response.status();results.push(result);

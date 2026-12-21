@@ -80,7 +80,7 @@ MathJax 3.2.2 se carga únicamente en la ficha matemática desde jsDelivr. El re
 
 ## Biblioteca académica y privacidad
 
-Las fichas están en `content/trabajo-pregrado.html`, `tesis-matematicas.html` e `investigacion-academica.html`. `content/documents.json` es la lista cerrada de documentos consultables; `lector.html?doc=pregrado` y `lector.html?doc=maestria` son las rutas del visor. El parámetro no acepta URLs arbitrarias.
+Las fichas están en `content/trabajo-pregrado.html` e `investigacion-academica.html`. `content/documents.json` es la lista cerrada de documentos consultables; `lector.html?doc=pregrado` y `lector.html?doc=maestria` son las rutas del visor. El parámetro no acepta URLs arbitrarias.
 
 `dist/reader.mjs` y `reader.css` son fuentes estáticas. PDF.js 6.5.438 se carga al pulsar «Iniciar lectura», nunca desde la portada. Se usa un worker local, canvas, capa de texto y texto extraído complementario. El índice de lectura se transcribe del documento con números de página física; no se alteran los originales. No hay controles de descarga ni impresión, sin prometer impedir recuperar un PDF público.
 

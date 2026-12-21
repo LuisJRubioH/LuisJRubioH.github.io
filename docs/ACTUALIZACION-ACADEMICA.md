@@ -85,8 +85,8 @@ La remediación del enlace histórico sigue pendiente de autorización expresa. 
 - `output/actualizacion/public-html.json` y `public-assets.json`: coincidencia de producción con fuentes compiladas y recursos revisados.
 - `output/auditoria/external-links.json`: 32 HTTP 200 y LinkedIn 999; incluye las tres actividades.
 - `output/actualizacion/youtube-verificado.json`: títulos, autor del canal y miniaturas públicas.
-- Capturas públicas: `output/auditoria/index-1440.png`, `index-390.png`, `investigacion-academica-1440.png`, `tesis-matematicas-390.png` y restantes páginas.
-- Visores públicos: `output/actualizacion/visor-maestria-1440.png`, `visor-maestria-390.png` y equivalentes de pregrado.
+- Capturas públicas: `output/auditoria/index-1440.png`, `index-390.png`, `investigacion-academica-1440.png` y restantes páginas.
+- Visores públicos: visores equivalentes de pregrado.
 - Comparaciones: `output/actualizacion/comparacion-escritorio.png` y `comparacion-movil.png`; originales anteriores en `antes/`.
 - Imagen lista para LinkedIn: `output/actualizacion/imagen-linkedin-1200x627.png`. Captura horizontal: `portafolio-horizontal.png`.
 

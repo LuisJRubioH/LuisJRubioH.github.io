@@ -11,9 +11,8 @@ Se contrastaron el documento inicial de 25 apartados, la solicitud de investigac
 | 1. Trabajo multidisciplinario y ejecución | Parcial | Completo | Se realizaron revisión de contenido, desarrollo, diseño, pruebas y configuración de publicación; sin afirmar intervención de especialistas humanos. |
 | 2. Portafolio profesional público | Parcial | Completo | GitHub Pages, dominio solicitado y contenido ampliado. La urgencia laboral no aparece en el sitio. |
 | 3. Recuperación del trabajo anterior | Parcial | Completo | Se conservaron repositorio, historial, identidad visual y materiales abiertos. Se inspeccionó la versión antigua de Sites; no se sustituyó el artículo matemático. |
-| 4. Identidad profesional integrada | Parcial | Completo | Nombre completo y foto en portada; matemáticas, docencia, datos, IA y EdTech. Eslogan conservado como secundario. |
+| 4. Identidad profesional integrada | Parcial | Completo | Nombre completo y foto en portada; matemáticas, datos, IA y EdTech. Eslogan conservado como secundario. |
 | 5. Formación académica | Parcial y desactualizado | Completo | Universidad de Córdoba, grados y fechas del CV; PUJ Cali, 2 de 3 semestres aprobados y finalización prevista julio de 2027. No se presenta la segunda maestría como título obtenido. |
-| 6. Experiencia docente | Faltante | Completo | Sección independiente: Córdoba 2019–2023, Luis Amigó 2024 y Antioquia 2026–actualidad, con cursos documentados. |
 | 7.1 PyCode Platform | Parcial y desactualizado | Completo | Origen personal, rol, rutas vigentes, tecnologías, funcionalidades, límites, captura real, demo y repositorio público. |
 | 7.2 LevelUp-ELO | Clasificación incorrecta | Completo | Proyecto colaborativo; Full Stack y coordinación académico-pedagógica. Se explican responsabilidades y arquitectura; captura real de la demo que muestra la marca Oulad. |
 | 7.3 Desarrollo asistido por IA | Faltante | Completo | Claude Code y Codex en ambas plataformas, diferenciados de la IA ofrecida al estudiante. |
