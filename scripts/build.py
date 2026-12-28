@@ -41,7 +41,7 @@ home = '''<section class="profile-hero wrap" id="inicio"><div><p class="eyebrow"
 <div class="quick-band" id="formacion"><div class="wrap"><span><strong>Maestría en Ciencia de Datos · PUJ Cali</strong></span><span>2 de 3 semestres aprobados</span><span>Finalización prevista: julio de 2027</span><a href="trayectoria.html#formacion">Ver formación →</a></div></div>
 <section class="section slim wrap" id="proyectos"><div class="section-top"><p class="eyebrow">PROYECTOS DESTACADOS</p><h2>La teoría, puesta en práctica.</h2><p>Plataformas funcionales, investigación en desarrollo y casos de análisis. Cada ficha distingue mi participación, los resultados documentados y sus límites.</p></div><div class="grid-3">'''
 home += software_card('pycode','PyCode Platform','PERSONAL · DESARROLLO CONTINUO','Creador y desarrollador Full Stack. Una ruta desde fundamentos de programación hasta ciencia de datos e IA, con ejercicios y tutoría socrática.')
-home += software_card('levelup','LevelUp-ELO','COLABORATIVO · DESARROLLO CONTINUO','Desarrollador Full Stack y coordinador académico-pedagógico. Aprendizaje adaptativo y revisión del rigor matemático de los bancos de preguntas.')
+home += software_card('levelup','OULAD','COLABORATIVO · DESARROLLO CONTINUO','Desarrollador Full Stack y coordinador académico-pedagógico. Aprendizaje adaptativo y revisión del rigor matemático de los bancos de preguntas.')
 home += '''<article class="tile"><div class="tile-body"><p class="eyebrow">MAESTRÍA · INVESTIGACIÓN EN DESARROLLO</p><h3><a href="plataformas.html#lms">Abandono estudiantil en entornos LMS</a></h3><p>Una pregunta que nace de la docencia: cómo identificar señales tempranas de riesgo académico a partir de la participación y los datos educativos.</p><div class="learning"><span>ENFOQUE</span><p>Analítica del aprendizaje · Aprendizaje automático · Educación</p></div><p>Proyecto colaborativo. La ficha pública no divulga resultados inéditos.</p></div><div class="card-foot"><a class="text-link" href="plataformas.html#lms">Leer enfoque de investigación →</a></div></article>'''
 home += ''.join(case_card(p) for p in projects[:3])
 home += '''</div><div class="project-links"><a href="datos.html">Ver todos los casos de análisis y ciencia de datos →</a><a href="plataformas.html#ia">Cómo utilizo Claude Code y Codex →</a></div></section>
@@ -55,7 +55,7 @@ for name,title,description in [
  ('trabajo-pregrado','Métodos variacionales y problemas de frontera','Trabajo de Matemáticas de Luis Javier Rubio Hernández, Universidad de Córdoba, 2018.'),
  ('lector','Consulta de documentos académicos','Visor de lectura de los documentos académicos autorizados.'),
  ('trayectoria','Trayectoria y competencias','Formación y competencias de Luis Javier Rubio Hernández.'),
- ('plataformas','PyCode, LevelUp-ELO e investigación LMS','Proyectos educativos, roles, tecnologías, desarrollo asistido por IA e investigación de maestría en curso.'),
+ ('plataformas','PyCode, OULAD e investigación LMS','Proyectos educativos, roles, tecnologías, desarrollo asistido por IA e investigación de maestría en curso.'),
  ('publicaciones','Publicaciones técnicas y canal de YouTube','Fundamentos del aprendizaje automático, divulgación matemática, canal Matemáticas para ciencias e ingenierías y nuevos formatos con HeyGen.'),
  ('cv','Currículum público','Currículum actualizado de Luis Javier Rubio Hernández, con formación, docencia, proyectos y publicaciones.'),
  ('observaciones','Observaciones metodológicas','Alcance y limitaciones de los informes incluidos en el portafolio.')]:
