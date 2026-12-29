@@ -66,11 +66,10 @@
   .cv-paper { border: 0; margin: 0; padding: 0; max-width: none; font-size: 11.5pt; line-height: 1.42; }
   .cv-paper h1 { font-size: 23pt; }
   .cv-paper h2 { font-size: 14pt; margin: 1.15em 0 .5em; }
+  .cv-role { font-size: 10pt; }
   .cv-paper h3 { font-size: 11.5pt; }
-  .cv-paper h3 { break-after: avoid; }
+  .cv-paper h2, .cv-paper h3 { break-after: avoid; }
   .cv-paper a { color: inherit; text-decoration: none; }
-  .cv-continuation { break-before: page; }
-  .cv-continuation h2 { margin-top: 0; }
-  .cv-paper p, .cv-skills { break-inside: avoid; }
+  .cv-paper p, .cv-entry, .cv-skills { break-inside: avoid; }
   .cv-paper .detail-meta { font-size: 9pt; }
 }
