@@ -14,7 +14,7 @@ Se contrastaron el documento inicial de 25 apartados, la solicitud de investigac
 | 4. Identidad profesional integrada | Parcial | Completo | Nombre completo y foto en portada; matemáticas, datos, IA y EdTech. Eslogan conservado como secundario. |
 | 5. Formación académica | Parcial y desactualizado | Completo | Universidad de Córdoba, grados y fechas del CV; PUJ Cali, 2 de 3 semestres aprobados y finalización prevista julio de 2027. No se presenta la segunda maestría como título obtenido. |
 | 7.1 PyCode Platform | Parcial y desactualizado | Completo | Origen personal, rol, rutas vigentes, tecnologías, funcionalidades, límites, captura real, demo y repositorio público. |
-| 7.2 LevelUp-ELO | Clasificación incorrecta | Completo | Proyecto colaborativo; Full Stack y coordinación académico-pedagógica. Se explican responsabilidades y arquitectura; captura real de la demo que muestra la marca Oulad. |
+| 7.2 OULAD | Clasificación incorrecta | Completo | Proyecto colaborativo; Full Stack y coordinación académico-pedagógica. Se explican responsabilidades y arquitectura; captura real de la demo que muestra la marca Oulad. |
 | 7.3 Desarrollo asistido por IA | Faltante | Completo | Claude Code y Codex en ambas plataformas, diferenciados de la IA ofrecida al estudiante. |
 | 8. Investigación de maestría LMS | Parcial | Completo dentro de la autorización | Motivación, problema, objetivo, CRISP-DM, indicadores temporales, evaluación e interpretación. Se consultaron documentos locales sin publicar tesis, repositorio privado ni resultados inéditos. |
 | 9.1 Alcohol y rendimiento | Faltante | Completo | Caso con figura real, fuente, muestras 406/320/302, inferencia, incertidumbre, PDF y notebook complementario. |
