@@ -59,6 +59,8 @@ def page(name, title, description, body):
         head += r'''<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},options:{enableMenu:false}};</script><script defer src="vendor/mathjax/tex-chtml.js"></script>'''
     if not homepage:
         head += '<link rel="stylesheet" href="interactions.css"><script defer src="interactions.js"></script>'
+    if name == 'cv.html':
+        head += '<link rel="stylesheet" href="cv.css">'
     head += '</head><body>'
     write_page(name, head+header()+'<main id="contenido">'+body+'</main>'+footer(homepage)+'</body></html>')
     pages.append(url)

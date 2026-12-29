@@ -12,6 +12,11 @@ const {chromium}=require(bundle);
  fs.mkdirSync('output/auditoria',{recursive:true});
  if(process.argv.includes('--pdf')){
   await page.goto(base+'/cv.html',{waitUntil:'networkidle'});await page.emulateMedia({media:'print'});
+  await page.evaluate(async()=>{
+   await document.fonts.ready;
+   const faces=[...document.fonts].filter(face=>face.family.includes('CV '));
+   if(faces.length!==4 || faces.some(face=>face.status!=='loaded'))throw Error('CV fonts not loaded');
+  });
   await page.pdf({path:'dist/docs/cv-luis-rubio.pdf',format:'A4',printBackground:true,preferCSSPageSize:true});
   fs.writeFileSync('content/cv-pdf.sha256',crypto.createHash('sha256').update(fs.readFileSync('content/cv.html','utf8').replace(/\r\n/g,'\n')).digest('hex')+'\n');
   await page.emulateMedia({media:'screen'});console.log('Generated public CV PDF');
