@@ -76,7 +76,8 @@ def report_preview(project):
     shell = shell.replace('{{title}}', title).replace('{{pdf}}', url)
     return (f'<div class="report-preview"><iframe title="{title}" loading="lazy" '
             f'srcdoc="{esc(shell, quote=True)}"></iframe>'
-            f'<a href="{url}" target="_blank" rel="noopener noreferrer">Abrir el informe</a></div>')
+            f'<a href="{url}" target="_blank" rel="noopener noreferrer" '
+            f'data-goatcounter-click="consulta-informe-{esc(project["id"])}">Abrir el informe</a></div>')
 
 def case_card(p, homepage=False):
     label = 'Leer caso de estudio' if homepage else 'Leer caso de estudio →'
@@ -124,7 +125,6 @@ for p in projects:
         body=body.replace('<h2>Contexto y motivación</h2>','<h2>Contexto y motivación</h2><p><strong>Autoría:</strong> '+esc(p['authors'])+'.<br><strong>Fecha:</strong> '+esc(p['date'])+'.</p>')
     body+=''.join('<li>'+esc(v)+'</li>' for v in p['methods'])+'</ol><h3>Tecnologías y herramientas</h3>'+tags(p['tech'])+'</section><section id="resultados"><h2>Principales hallazgos</h2><ul>'
     body+=''.join('<li>'+esc(v)+'</li>' for v in p['findings'])+f'''</ul></section><section id="limites"><h2>Limitaciones e interpretación</h2><p>{esc(p['limits'])}</p><a href="observaciones.html#{p['id']}">Notas de revisión metodológica →</a><h3>Competencias demostradas</h3><p>{esc(p['skills'])}</p></section><section id="fuentes"><h2>Informe y materiales</h2><div class="project-links">'''
-    if p.get('pdf'): body+=f'<a href="{p["pdf"]}">Leer informe original · PDF</a><a href="{p["pdf"]}" download>Descargar PDF</a>'
     if p.get('notebook'): body+=f'<a href="https://github.com/LuisJRubioH/Proyectos-Portafolio/blob/main/noteboks/{p["notebook"]}">Notebook complementario ↗</a>'
     if p.get('report'): body+=f'<a href="{p["report"]}" target="_blank" rel="noopener noreferrer">Consultar informe en RPubs <span class="sr-only">(nueva pestaña)</span> ↗</a>'
     body+='</div></section><p><a href="datos.html">← Volver a los casos</a></p></div></div>'

@@ -41,7 +41,10 @@ for p in projects:
  case=(dist/f"caso-{p['id']}.html").read_text(encoding="utf-8")
  assert case.count('class="report-preview"')==int(bool(p.get('pdf'))),p['id']
  if p.get('pdf'):
-  assert f'href="{p["pdf"]}" target="_blank" rel="noopener noreferrer">Abrir el informe</a>' in case
+  event=f'consulta-informe-{p["id"]}'
+  assert case.count(f'href="{p["pdf"]}"')==1
+  assert f'href="{p["pdf"]}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="{event}">Abrir el informe</a>' in case
+  assert 'descarga-informe-' not in case and p['notebook'] in case
   assert f'data-pdf=&quot;{p["pdf"]}&quot;' in case
   assert '<iframe title="Informe: ' in case and 'loading="lazy" srcdoc=' in case
  for key in ['context','problem','objective','source','dimensions','methods','findings','limits','skills','caption']:
