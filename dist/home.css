@@ -72,7 +72,7 @@ img { display: block; width: 100%; height: auto; }
   padding: 10px 18px; border: 1px solid var(--blue); border-radius: 6px;
   font-weight: 600; font-size: 17px;
 }
-.actions .button { color: white; background: #2057D4; border-color: #2057D4; }
+.actions .button { color: var(--paper); background: var(--blue); border-color: var(--blue); }
 .portrait-frame { aspect-ratio: 4/5; overflow: hidden; border-radius: 10px; }
 .portrait img {
   height: 132%; object-fit: cover; object-position: 55% top;
