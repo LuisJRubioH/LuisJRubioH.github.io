@@ -1,0 +1,24 @@
+:root {
+  --ink: #152132;
+  --muted: #4A5868;
+  --line: #DCE3EA;
+  --paper: #FFFFFF;
+  --surface: var(--paper);
+  --soft: #F3F6F9;
+  --blue: #2057D4;
+  --green: #57ddb5;
+}
+@media screen {
+  [data-theme=dark] {
+    --ink: #EDF2F8;
+    --muted: #BDC9D7;
+    --line: #3E5064;
+    --paper: #101A29;
+    --soft: #1D2C3E;
+    --blue: #99BAFF;
+  }
+}
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}

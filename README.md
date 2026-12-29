@@ -3,7 +3,7 @@
 Sitio público: https://luisjrubioh.github.io/
 Repositorio: https://github.com/LuisJRubioH/LuisJRubioH.github.io
 
-Portafolio estático en español: trayectoria y docencia, PyCode Platform, LevelUp-ELO, investigación LMS, seis casos de datos, investigación matemática, publicaciones, YouTube y currículum público.
+Portafolio estático en español: trayectoria y docencia, PyCode Platform, OULAD, investigación LMS, seis casos de datos, investigación matemática, publicaciones, YouTube y currículum público.
 
 ## Desarrollo
 
@@ -29,7 +29,7 @@ Cada push a `master` activa GitHub Actions: generación, comprobaciones, artefac
 
 La ficha matemática conserva la autoría de Fabián Arias, Jerson Borja y Luis Rubio, la referencia Journal of Integer Sequences 22 (2019), artículo 19.6.7, y el DOI de arXiv claramente diferenciado. El build protege su contenido principal.
 
-Los informes suministrados se conservan sin modificaciones. El CV es una nueva versión pública actualizada, sin teléfono personal. No se publica la tesis ni resultados inéditos. LevelUp-ELO se identifica como colaborativo. La formación de maestría figura en curso, con dos semestres aprobados de tres y finalización prevista en julio de 2027.
+Los informes suministrados se conservan sin modificaciones. El CV es una nueva versión pública actualizada, sin teléfono personal. No se publica la tesis ni resultados inéditos. OULAD se identifica como colaborativo. La formación de maestría figura en curso, con dos semestres aprobados de tres y finalización prevista en julio de 2027.
 
 ## Verificación opcional con navegador
 

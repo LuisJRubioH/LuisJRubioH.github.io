@@ -1,11 +1,11 @@
 /* Shared interaction language. Content, layout and brand typography stay intact. */
-:root{--control-border:#9aaaba;--control-hover:#627a91;--control-tint:#f3f6fa;--control-primary:#edf2f8;--control-focus:#476b99;--icon-youtube:#a54848;--icon-linkedin:#416f97;--icon-academic:#776477}
-[data-theme=dark]{--control-border:#61758c;--control-hover:#a8bdd5;--control-tint:#25364a;--control-primary:#25394f;--control-focus:#adc9ed;--icon-youtube:#e3a0a0;--icon-linkedin:#9bbddd;--icon-academic:#ccb6d0}
+:root{--control-border:#9aaaba;--control-hover:#627a91;--control-tint:#f3f6fa;--control-primary:#edf2f8;--icon-youtube:#a54848;--icon-linkedin:#416f97;--icon-academic:#776477}
+[data-theme=dark]{--control-border:#61758c;--control-hover:#a8bdd5;--control-tint:#25364a;--control-primary:#25394f;--icon-youtube:#e3a0a0;--icon-linkedin:#9bbddd;--icon-academic:#ccb6d0}
 a,button,summary{transition:background-color 200ms ease,border-color 200ms ease,text-decoration-color 200ms ease}
 .theme-changing a,.theme-changing button,.theme-changing summary{transition:none!important}
 a{ text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.23em;text-decoration-color:var(--control-border);border-radius:3px}
 a:hover{color:var(--ink);text-decoration-color:var(--control-hover)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--control-focus);outline-offset:4px}
+
 .brand,.tile h3 a,.video-grid a:has(img){text-decoration:none}
 .brand:hover,.tile h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--control-hover)}
 .header nav{gap:6px 10px}
