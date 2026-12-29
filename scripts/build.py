@@ -1,6 +1,7 @@
 """Generate static pages from versioned content; never access private source documents."""
 from pathlib import Path
 from html import escape as esc
+from urllib.parse import urlsplit
 import json, re
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -9,6 +10,34 @@ CONTENT = ROOT / 'content'
 BASE = 'https://luisjrubioh.github.io/'
 projects = json.loads((CONTENT/'projects.json').read_text(encoding='utf-8'))
 pages = []
+
+COUNTER = '<script data-goatcounter="https://luisrubio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+EXTERNAL_EVENTS = {
+    'linkedin.com': 'clic-linkedin',
+    'github.com': 'clic-github',
+    'youtube.com': 'clic-youtube',
+    'youtu.be': 'clic-youtube',
+}
+
+def track_link(match):
+    tag, href = match.group(0), match.group(1)
+    url = urlsplit(href)
+    event = EXTERNAL_EVENTS.get((url.hostname or '').removeprefix('www.'))
+    if url.scheme == 'mailto':
+        event = 'clic-correo'
+    elif re.search(r'\sdownload(?:\s|=|>)', tag) and url.path.endswith('.pdf'):
+        name = Path(url.path).stem
+        event = 'descarga-cv' if name == 'cv-luis-rubio' else 'descarga-informe-' + name
+    elif href == 'lector.html?doc=maestria':
+        event = 'consulta-tesis'
+    elif href == 'lector.html?doc=pregrado':
+        event = 'consulta-pregrado'
+    return tag[:-1] + f' data-goatcounter-click="{event}">' if event else tag
+
+def write_page(name, markup):
+    markup = re.sub(r'<a\s[^>]*?\bhref="([^"]+)"[^>]*>', track_link, markup)
+    markup = markup.replace('</body>', COUNTER + '</body>')
+    (DIST/name).write_text(markup, encoding='utf-8', newline='\n')
 
 def header():
     return '''<a class="skip" href="#contenido">Saltar al contenido</a><header class="header wrap"><a class="brand" href="index.html" aria-label="Luis Javier Rubio Hernández, inicio"><span class="monogram">L<span>R</span></span><span>Luis Javier Rubio H.</span></a><nav aria-label="Navegación principal"><a href="trayectoria.html">Trayectoria</a><a href="plataformas.html">EdTech y LMS</a><a href="datos.html">Casos de datos</a><a href="investigacion-academica.html">Investigación</a><a href="publicaciones.html">Publicaciones y canal</a><a href="index.html#contacto">Contacto</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Modo oscuro</button></header>'''
@@ -31,11 +60,24 @@ def page(name, title, description, body):
     if not homepage:
         head += '<link rel="stylesheet" href="interactions.css"><script defer src="interactions.js"></script>'
     head += '</head><body>'
-    (DIST/name).write_text(head+header()+'<main id="contenido">'+body+'</main>'+footer(homepage)+'</body></html>',encoding='utf-8')
+    write_page(name, head+header()+'<main id="contenido">'+body+'</main>'+footer(homepage)+'</body></html>')
     pages.append(url)
 
 def tags(values):
     return '<div class="tags">'+''.join('<span>'+esc(v)+'</span>' for v in values)+'</div>'
+
+def report_preview(project):
+    if not project.get('pdf'):
+        return ''
+    title = esc('Informe: ' + project['title'], quote=True)
+    url = esc(project['pdf'], quote=True)
+    # Inline the reader shell so opening it does not count as another page visit.
+    shell = (CONTENT/'report-reader.html').read_text(encoding='utf-8')
+    shell = shell.replace('{{title}}', title).replace('{{pdf}}', url)
+    return (f'<div class="report-preview"><iframe title="{title}" loading="lazy" '
+            f'srcdoc="{esc(shell, quote=True)}"></iframe>'
+            f'<a href="{url}" target="_blank" rel="noopener noreferrer" '
+            f'data-goatcounter-click="consulta-informe-{esc(project["id"])}">Abrir el informe</a></div>')
 
 def case_card(p, homepage=False):
     label = 'Leer caso de estudio' if homepage else 'Leer caso de estudio →'
@@ -77,11 +119,12 @@ body='''<div class="wrap"><div class="page-intro"><p class="eyebrow">OCHO CASOS 
 page('datos.html','Proyectos de análisis y ciencia de datos','Ocho casos: cinco análisis de datos y tres actividades académicas de estadística publicadas en RPubs.',body)
 for p in projects:
     body=f'''<div class="wrap"><div class="page-intro"><p class="eyebrow">{esc(p['category'])}</p><h1>{esc(p['title'])}</h1><p>{esc(p['summary'])}</p></div><nav class="mini-links" aria-label="En este caso"><a href="datos.html">← Todos los casos</a><a href="#metodo">Metodología</a><a href="#resultados">Resultados</a><a href="#limites">Limitaciones</a><a href="#fuentes">Informe y código</a></nav><div class="reading"><figure><img src="assets/{p['id']}.webp" width="960" height="480" alt="{esc(p['caption'],quote=True)}"><figcaption>{esc(p['caption'])}</figcaption></figure><section><h2>Contexto y motivación</h2><p>{esc(p['context'])}</p><h3>Problema abordado</h3><p>{esc(p['problem'])}</p><h3>Objetivo</h3><p>{esc(p['objective'])}</p></section><section><h2>Fuente y dimensiones de los datos</h2><p>{esc(p['source'])}</p><div class="callout"><p>{esc(p['dimensions'])}</p></div></section><section id="metodo"><h2>Metodología</h2><ol>'''
+    if p.get('pdf'):
+        body=body.replace('<div class="reading">','<div class="reading">'+report_preview(p),1)
     if p.get('authors'):
         body=body.replace('<h2>Contexto y motivación</h2>','<h2>Contexto y motivación</h2><p><strong>Autoría:</strong> '+esc(p['authors'])+'.<br><strong>Fecha:</strong> '+esc(p['date'])+'.</p>')
     body+=''.join('<li>'+esc(v)+'</li>' for v in p['methods'])+'</ol><h3>Tecnologías y herramientas</h3>'+tags(p['tech'])+'</section><section id="resultados"><h2>Principales hallazgos</h2><ul>'
     body+=''.join('<li>'+esc(v)+'</li>' for v in p['findings'])+f'''</ul></section><section id="limites"><h2>Limitaciones e interpretación</h2><p>{esc(p['limits'])}</p><a href="observaciones.html#{p['id']}">Notas de revisión metodológica →</a><h3>Competencias demostradas</h3><p>{esc(p['skills'])}</p></section><section id="fuentes"><h2>Informe y materiales</h2><div class="project-links">'''
-    if p.get('pdf'): body+=f'<a href="{p["pdf"]}">Leer informe original · PDF</a><a href="{p["pdf"]}" download>Descargar PDF</a>'
     if p.get('notebook'): body+=f'<a href="https://github.com/LuisJRubioH/Proyectos-Portafolio/blob/main/noteboks/{p["notebook"]}">Notebook complementario ↗</a>'
     if p.get('report'): body+=f'<a href="{p["report"]}" target="_blank" rel="noopener noreferrer">Consultar informe en RPubs <span class="sr-only">(nueva pestaña)</span> ↗</a>'
     body+='</div></section><p><a href="datos.html">← Volver a los casos</a></p></div></div>'
@@ -96,7 +139,7 @@ research=re.sub(r'<header class="header wrap">.*?</header>',header().split('</a>
 research=research.replace('</head>','<link rel="canonical" href="'+BASE+'investigacion.html"><meta property="og:url" content="'+BASE+'investigacion.html"><meta property="og:image" content="'+BASE+'assets/portafolio-social.png"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head>')
 research=research.replace('</head>','<meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+BASE+'assets/portafolio-social.png"></head>')
 research=research.replace('</head>','<link rel="stylesheet" href="interactions.css"><script defer src="interactions.js"></script></head>')
-(DIST/'investigacion.html').write_text(research,encoding='utf-8');pages.append(BASE+'investigacion.html')
+write_page('investigacion.html', research);pages.append(BASE+'investigacion.html')
 
 (DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in pages)+'</urlset>',encoding='utf-8')
 (DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+BASE+'sitemap.xml\n',encoding='utf-8')

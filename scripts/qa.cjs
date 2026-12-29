@@ -7,6 +7,7 @@ const {chromium}=require(bundle);
  const base=process.env.SITE_URL || 'http://127.0.0.1:'+server.address().port;
  const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH || 'C:/Users/luisj/AppData/Local/ms-playwright/chromium-1223/chrome-win64/chrome.exe'});
  const page=await browser.newPage();const issues=[],results=[];let current='';
+ await page.route('**://gc.zgo.at/count.js', route=>route.fulfill({contentType:'application/javascript',body:''}));
  page.on('pageerror',e=>issues.push({page:current,error:e.message}));
  fs.mkdirSync('output/auditoria',{recursive:true});
  if(process.argv.includes('--pdf')){
@@ -20,6 +21,18 @@ const {chromium}=require(bundle);
   await page.setViewportSize({width,height:960});
   for(const file of filenames){
    current=file;const response=await page.goto(base+'/'+file,{waitUntil:'load',timeout:90000});
+   const viewer=page.locator('.report-preview iframe');
+   if(await viewer.count()){
+    await viewer.scrollIntoViewIfNeeded();
+    const reader=page.frameLocator('.report-preview iframe');
+    await reader.locator('canvas[aria-label^="Página 1 "]').waitFor({timeout:15000});
+    await reader.locator('#next').click();
+    await reader.locator('canvas[aria-label^="Página 2 "]').waitFor({timeout:15000});
+    await reader.locator('#prev').click();
+    await reader.locator('canvas[aria-label^="Página 1 "]').waitFor({timeout:15000});
+    if(await reader.locator('body').evaluate(el=>el.scrollWidth>innerWidth+1))issues.push({file,width,readerOverflow:true});
+    await page.evaluate(()=>window.scrollTo(0,0));
+   }
    if(['investigacion.html','tesis-matematicas.html','trabajo-pregrado.html'].includes(file)) {await page.waitForFunction(()=>window.MathJax?.startup?.promise,{timeout:20000});await page.evaluate(()=>MathJax.startup.promise);}
    await page.evaluate(async()=>{for(const im of document.images)im.loading='eager';await Promise.all([...document.images].map(im=>im.decode().catch(()=>{})));});
    const result=await page.evaluate(()=>({title:document.title,width:innerWidth,scroll:document.documentElement.scrollWidth,brokenImages:[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src),math:document.querySelectorAll('mjx-container').length,mathErrors:document.querySelectorAll('mjx-merror').length,domMs:Math.round(performance.getEntriesByType('navigation')[0].domContentLoadedEventEnd),bytes:performance.getEntriesByType('resource').reduce((a,r)=>a+r.transferSize,0)}));

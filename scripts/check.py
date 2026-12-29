@@ -38,12 +38,24 @@ projects=json.loads((root/'content/projects.json').read_text(encoding='utf-8'))
 assert len(projects)==8
 assert hashlib.sha256((root/'content/cv.html').read_text(encoding='utf-8').encode('utf-8')).hexdigest()==(root/'content/cv-pdf.sha256').read_text().strip(),'Regenerate CV PDF after updating its source'
 for p in projects:
+ case=(dist/f"caso-{p['id']}.html").read_text(encoding="utf-8")
+ assert case.count('class="report-preview"')==int(bool(p.get('pdf'))),p['id']
+ if p.get('pdf'):
+  event=f'consulta-informe-{p["id"]}'
+  assert case.count(f'href="{p["pdf"]}"')==1
+  assert f'href="{p["pdf"]}" target="_blank" rel="noopener noreferrer" data-goatcounter-click="{event}">Abrir el informe</a>' in case
+  assert 'descarga-informe-' not in case and p['notebook'] in case
+  assert f'data-pdf=&quot;{p["pdf"]}&quot;' in case
+  assert '<iframe title="Informe: ' in case and 'loading="lazy" srcdoc=' in case
  for key in ['context','problem','objective','source','dimensions','methods','findings','limits','skills','caption']:
   assert p[key],(p['id'],key)
 main=lambda text:re.search(r'<main[^>]*>.*?</main>',text,re.S).group(0)
 assert main((dist/'investigacion.html').read_text(encoding='utf-8'))==main((root/'content/research.html').read_text(encoding='utf-8')),'Mathematical research main changed'
 for p in dist.glob('*.html'):
  s=p.read_text(encoding='utf-8')
+ counter='<script data-goatcounter="https://luisrubio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+ if s.count('//gc.zgo.at/count.js')!=1 or counter+'</body>' not in s:
+  failures.append(f'{p.name}: expected exactly one GoatCounter script before </body>')
  for forbidden in ['Segundo semestre de tres','SEMESTRE 2 DE 3','3\\,200 ajustes','0,233','Crack The Code','320 740 6855']:
   if forbidden in s:failures.append(f'{p.name}: forbidden/stale content {forbidden}')
 if failures:raise SystemExit('\n'.join(failures))
