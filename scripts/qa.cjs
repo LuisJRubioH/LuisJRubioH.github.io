@@ -7,6 +7,7 @@ const {chromium}=require(bundle);
  const base=process.env.SITE_URL || 'http://127.0.0.1:'+server.address().port;
  const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH || 'C:/Users/luisj/AppData/Local/ms-playwright/chromium-1223/chrome-win64/chrome.exe'});
  const page=await browser.newPage();const issues=[],results=[];let current='';
+ await page.route('**://gc.zgo.at/count.js', route=>route.fulfill({contentType:'application/javascript',body:''}));
  page.on('pageerror',e=>issues.push({page:current,error:e.message}));
  fs.mkdirSync('output/auditoria',{recursive:true});
  if(process.argv.includes('--pdf')){

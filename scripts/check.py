@@ -44,6 +44,9 @@ main=lambda text:re.search(r'<main[^>]*>.*?</main>',text,re.S).group(0)
 assert main((dist/'investigacion.html').read_text(encoding='utf-8'))==main((root/'content/research.html').read_text(encoding='utf-8')),'Mathematical research main changed'
 for p in dist.glob('*.html'):
  s=p.read_text(encoding='utf-8')
+ counter='<script data-goatcounter="https://luisrubio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+ if s.count('//gc.zgo.at/count.js')!=1 or counter+'</body>' not in s:
+  failures.append(f'{p.name}: expected exactly one GoatCounter script before </body>')
  for forbidden in ['Segundo semestre de tres','SEMESTRE 2 DE 3','3\\,200 ajustes','0,233','Crack The Code','320 740 6855']:
   if forbidden in s:failures.append(f'{p.name}: forbidden/stale content {forbidden}')
 if failures:raise SystemExit('\n'.join(failures))

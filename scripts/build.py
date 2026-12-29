@@ -1,6 +1,7 @@
 """Generate static pages from versioned content; never access private source documents."""
 from pathlib import Path
 from html import escape as esc
+from urllib.parse import urlsplit
 import json, re
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -9,6 +10,34 @@ CONTENT = ROOT / 'content'
 BASE = 'https://luisjrubioh.github.io/'
 projects = json.loads((CONTENT/'projects.json').read_text(encoding='utf-8'))
 pages = []
+
+COUNTER = '<script data-goatcounter="https://luisrubio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+EXTERNAL_EVENTS = {
+    'linkedin.com': 'clic-linkedin',
+    'github.com': 'clic-github',
+    'youtube.com': 'clic-youtube',
+    'youtu.be': 'clic-youtube',
+}
+
+def track_link(match):
+    tag, href = match.group(0), match.group(1)
+    url = urlsplit(href)
+    event = EXTERNAL_EVENTS.get((url.hostname or '').removeprefix('www.'))
+    if url.scheme == 'mailto':
+        event = 'clic-correo'
+    elif re.search(r'\sdownload(?:\s|=|>)', tag) and url.path.endswith('.pdf'):
+        name = Path(url.path).stem
+        event = 'descarga-cv' if name == 'cv-luis-rubio' else 'descarga-informe-' + name
+    elif href == 'lector.html?doc=maestria':
+        event = 'consulta-tesis'
+    elif href == 'lector.html?doc=pregrado':
+        event = 'consulta-pregrado'
+    return tag[:-1] + f' data-goatcounter-click="{event}">' if event else tag
+
+def write_page(name, markup):
+    markup = re.sub(r'<a\s[^>]*?\bhref="([^"]+)"[^>]*>', track_link, markup)
+    markup = markup.replace('</body>', COUNTER + '</body>')
+    (DIST/name).write_text(markup, encoding='utf-8', newline='\n')
 
 def header():
     return '''<a class="skip" href="#contenido">Saltar al contenido</a><header class="header wrap"><a class="brand" href="index.html" aria-label="Luis Javier Rubio Hernández, inicio"><span class="monogram">L<span>R</span></span><span>Luis Javier Rubio H.</span></a><nav aria-label="Navegación principal"><a href="trayectoria.html">Trayectoria</a><a href="plataformas.html">EdTech y LMS</a><a href="datos.html">Casos de datos</a><a href="investigacion-academica.html">Investigación</a><a href="publicaciones.html">Publicaciones y canal</a><a href="index.html#contacto">Contacto</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Modo oscuro</button></header>'''
@@ -31,7 +60,7 @@ def page(name, title, description, body):
     if not homepage:
         head += '<link rel="stylesheet" href="interactions.css"><script defer src="interactions.js"></script>'
     head += '</head><body>'
-    (DIST/name).write_text(head+header()+'<main id="contenido">'+body+'</main>'+footer(homepage)+'</body></html>',encoding='utf-8')
+    write_page(name, head+header()+'<main id="contenido">'+body+'</main>'+footer(homepage)+'</body></html>')
     pages.append(url)
 
 def tags(values):
@@ -96,7 +125,7 @@ research=re.sub(r'<header class="header wrap">.*?</header>',header().split('</a>
 research=research.replace('</head>','<link rel="canonical" href="'+BASE+'investigacion.html"><meta property="og:url" content="'+BASE+'investigacion.html"><meta property="og:image" content="'+BASE+'assets/portafolio-social.png"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head>')
 research=research.replace('</head>','<meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+BASE+'assets/portafolio-social.png"></head>')
 research=research.replace('</head>','<link rel="stylesheet" href="interactions.css"><script defer src="interactions.js"></script></head>')
-(DIST/'investigacion.html').write_text(research,encoding='utf-8');pages.append(BASE+'investigacion.html')
+write_page('investigacion.html', research);pages.append(BASE+'investigacion.html')
 
 (DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in pages)+'</urlset>',encoding='utf-8')
 (DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+BASE+'sitemap.xml\n',encoding='utf-8')
