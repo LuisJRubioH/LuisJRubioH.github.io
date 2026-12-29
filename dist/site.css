@@ -1,4 +1,8 @@
 body{background:var(--surface);color:var(--ink)}
+.report-preview iframe { display: block; width: 100%; height: 80vh; border: 1px solid var(--line); border-radius: 8px; }
+.report-preview a { display: inline-block; margin-top: 10px; color: var(--blue); }
+.report-preview a[hidden] { display: none; }
+@media (max-width: 720px) { .report-preview iframe { height: 70vh; } }
 .header{gap:22px;flex-wrap:wrap}.header nav{gap:20px;flex-wrap:wrap}.header a{min-height:32px;display:inline-flex;align-items:center}
 .theme-toggle{font:inherit;font-size:.8rem;border:1px solid var(--line);border-radius:5px;padding:8px 12px;background:var(--surface);color:var(--ink);cursor:pointer}
 img{max-width:100%;height:auto}section[id],article[id]{scroll-margin-top:22px}

@@ -38,6 +38,12 @@ projects=json.loads((root/'content/projects.json').read_text(encoding='utf-8'))
 assert len(projects)==8
 assert hashlib.sha256((root/'content/cv.html').read_text(encoding='utf-8').encode('utf-8')).hexdigest()==(root/'content/cv-pdf.sha256').read_text().strip(),'Regenerate CV PDF after updating its source'
 for p in projects:
+ case=(dist/f"caso-{p['id']}.html").read_text(encoding="utf-8")
+ assert case.count('class="report-preview"')==int(bool(p.get('pdf'))),p['id']
+ if p.get('pdf'):
+  assert f'href="{p["pdf"]}" target="_blank" rel="noopener noreferrer">Abrir el informe</a>' in case
+  assert f'data-pdf=&quot;{p["pdf"]}&quot;' in case
+  assert '<iframe title="Informe: ' in case and 'loading="lazy" srcdoc=' in case
  for key in ['context','problem','objective','source','dimensions','methods','findings','limits','skills','caption']:
   assert p[key],(p['id'],key)
 main=lambda text:re.search(r'<main[^>]*>.*?</main>',text,re.S).group(0)

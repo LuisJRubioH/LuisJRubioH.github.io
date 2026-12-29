@@ -66,6 +66,18 @@ def page(name, title, description, body):
 def tags(values):
     return '<div class="tags">'+''.join('<span>'+esc(v)+'</span>' for v in values)+'</div>'
 
+def report_preview(project):
+    if not project.get('pdf'):
+        return ''
+    title = esc('Informe: ' + project['title'], quote=True)
+    url = esc(project['pdf'], quote=True)
+    # Inline the reader shell so opening it does not count as another page visit.
+    shell = (CONTENT/'report-reader.html').read_text(encoding='utf-8')
+    shell = shell.replace('{{title}}', title).replace('{{pdf}}', url)
+    return (f'<div class="report-preview"><iframe title="{title}" loading="lazy" '
+            f'srcdoc="{esc(shell, quote=True)}"></iframe>'
+            f'<a href="{url}" target="_blank" rel="noopener noreferrer">Abrir el informe</a></div>')
+
 def case_card(p, homepage=False):
     label = 'Leer caso de estudio' if homepage else 'Leer caso de estudio →'
     details = ''
@@ -106,6 +118,8 @@ body='''<div class="wrap"><div class="page-intro"><p class="eyebrow">OCHO CASOS 
 page('datos.html','Proyectos de análisis y ciencia de datos','Ocho casos: cinco análisis de datos y tres actividades académicas de estadística publicadas en RPubs.',body)
 for p in projects:
     body=f'''<div class="wrap"><div class="page-intro"><p class="eyebrow">{esc(p['category'])}</p><h1>{esc(p['title'])}</h1><p>{esc(p['summary'])}</p></div><nav class="mini-links" aria-label="En este caso"><a href="datos.html">← Todos los casos</a><a href="#metodo">Metodología</a><a href="#resultados">Resultados</a><a href="#limites">Limitaciones</a><a href="#fuentes">Informe y código</a></nav><div class="reading"><figure><img src="assets/{p['id']}.webp" width="960" height="480" alt="{esc(p['caption'],quote=True)}"><figcaption>{esc(p['caption'])}</figcaption></figure><section><h2>Contexto y motivación</h2><p>{esc(p['context'])}</p><h3>Problema abordado</h3><p>{esc(p['problem'])}</p><h3>Objetivo</h3><p>{esc(p['objective'])}</p></section><section><h2>Fuente y dimensiones de los datos</h2><p>{esc(p['source'])}</p><div class="callout"><p>{esc(p['dimensions'])}</p></div></section><section id="metodo"><h2>Metodología</h2><ol>'''
+    if p.get('pdf'):
+        body=body.replace('<div class="reading">','<div class="reading">'+report_preview(p),1)
     if p.get('authors'):
         body=body.replace('<h2>Contexto y motivación</h2>','<h2>Contexto y motivación</h2><p><strong>Autoría:</strong> '+esc(p['authors'])+'.<br><strong>Fecha:</strong> '+esc(p['date'])+'.</p>')
     body+=''.join('<li>'+esc(v)+'</li>' for v in p['methods'])+'</ol><h3>Tecnologías y herramientas</h3>'+tags(p['tech'])+'</section><section id="resultados"><h2>Principales hallazgos</h2><ul>'

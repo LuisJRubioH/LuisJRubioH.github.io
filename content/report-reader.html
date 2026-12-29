@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="interactions.css">
+  <link rel="stylesheet" href="reader.css">
+  <style>
+    body.reader { display: flex; flex-direction: column; height: 100vh; margin: 0; padding: 8px; border: 0; }
+    .reader-toolbar { margin: 0 0 8px; gap: 6px; justify-content: center; }
+    .reader-toolbar span.zoom-controls { display: inline-flex; align-items: center; gap: 6px; }
+    .reader-toolbar button { min-width: 44px; }
+    #page-number { width: 64px; }
+    .page-scroll { flex: 1; min-height: 0; max-height: none; }
+    canvas { display: block; margin: auto; }
+    #reader-status { text-align: center; }
+  </style>
+</head>
+<body class="reader" data-pdf="{{pdf}}">
+  <div class="reader-toolbar" role="group" aria-label="Navegación del informe" hidden>
+    <button id="prev" aria-label="Página anterior">←</button>
+    <label>Página <input id="page-number" type="number" min="1" value="1"></label>
+    <span id="count"></span>
+    <button id="next" aria-label="Página siguiente">→</button>
+    <span class="zoom-controls">
+      <button id="out" aria-label="Reducir documento">−</button>
+      <output id="zoom" aria-label="Nivel de zoom">100 %</output>
+      <button id="in" aria-label="Ampliar documento">+</button>
+    </span>
+  </div>
+  <main id="page-scroll" class="page-scroll" tabindex="0" aria-label="{{title}}">
+    <p id="reader-status" role="status">Cargando informe…</p>
+  </main>
+  <script type="module" src="report-reader.mjs"></script>
+</body>
+</html>
