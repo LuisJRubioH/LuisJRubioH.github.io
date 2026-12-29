@@ -1,0 +1,72 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+59
+Veamos que s′ = d donde d = Diam(K). Para este fín, consideremos el siguiente
+conjunto.
+F =
+
+u ∈K : ∥u −x| ≤s′;
+para cada
+x ∈K
+
+.
+(3.20)
+Como K es débilmente f-compacto, entonces podemos extraer una subsubsuceción
+{xnj}, la cual es débilmente f-convergente, digamos que xnj
+f⇀w0, con w0 ∈K.
+Sea ϵ > 0, por el Teorema 2.2, existen α1, α2, . . . , αm ∈R+∪{0} tal que
+m
+X
+j=1
+αj = 1
+y xnk1, xnk2, . . . xnkm ∈{xnk} tal que ym =
+m
+X
+j=1
+αjxnkj que cumple ∥w0 −ym| ≤ϵ.
+Ahora, si x ∈K, entonces
+∥w0 −x| = ∥w0 −x + ym −ym| ≤∥w0 −ym| + ∥ym −x| ≤ϵ + ∥ym −x|.
+Pero,
+∥ym −x| =
+
+m
+X
+j=1
+αjxnkj −
+m
+X
+j=1
+αjx
+
+≤
+m
+X
+j=1
+αj
+   xnkj −x
+
+≤
+m
+X
+j=1
+αjs′ = s′
+m
+X
+j=1
+αj = s′.
+Así, tenemos que
+∥w0 −x| ≤ϵ + s′,
+para todo
+x ∈K.
+Como ϵ > 0 es arbitrario, entonces tenemos que ∥w0 −x| ≤s′, para todo x ∈K. Por
+lo tanto, w0 ∈F. De modo que F ̸= ∅.
+Afirmación 4. F es f-cerrado. Sea {rn} ⊂F, tal que rn
+f→r0. Como la f-
+convergencia implica la b-convergencia, entonces rn
+b→r0. Luego,
+∥r0 −x| = ∥r0 −x + rn −rn|
+≤∥r0 −rn| + ∥rn −x|
+≤∥r0 −rn| + s′.
+Tomando límite cuando n →∞, se sigue que
+∥r0 −x| ≤l´ım
+n→∞∥r0 −rn| + l´ım
+n→∞s′ = 0 + s′ = s′

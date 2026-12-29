@@ -1,0 +1,38 @@
+4
+Capítulo 1. Espacios asimétricos
+en el sentido de [12], de modo que todos los resultados válidos para espacios bito-
+pológicos aplican para espacios asimétricos. Recuerde que un espacio bitopológico es
+simplemente un conjunto X dotado con dos topologías τ y ν el cual es denotado por
+(X, τ, ν).
+A continuación, presentaremos algunas definiciones fundamentales.
+Definición 1.2 (Cobzaş, Ş. [3]). Si (X, d) es un espacio asimétrico, entonces para
+x ∈X y ϵ > 0 definimos las bolas abierta hacia adelante y abierta hacia atrás en X
+como sigue:
+B+(x, ϵ) = {y ∈X : d(x, y) < ϵ}
+bola abierta hacia adelante.
+B−(x, ϵ) = {y ∈X : d(x, y) < ϵ}
+bola abierta hacia atrás.
+B+(x, ϵ) = {y ∈X : d(x, y) ≤ϵ}
+bola cerrada hacia adelante.
+B−(x, ϵ) = {y ∈X : d(x, y) ≤ϵ}
+bola cerrada hacia atrás.
+La topología hacia adelante, denotada por τ +, en un espacio asimétrico (X, d),
+puede ser definida a partir de la familia V+(x) de vecindades abiertas hacia ade-
+lante de un punto arbitrario x ∈X como sigue:
+V ∈V+(x),
+si, y sólo si, existe
+ϵ > 0
+tal que
+B+(x, ϵ) ⊂V.
+Un conjunto U ⊂X es abierto en la topología τ +, es decir, abierto hacia adelante
+(f-abierto) si, y solo si, para todo x ∈U, existe ϵ > 0 tal que B+(x, ϵ) ⊂U.
+Similarmente, un conjunto V ⊂X es abierto en la topología τ −, es decir, abier-
+to hacia atrás (b-abierto) si, y solo si, para todo x ∈V , existe ϵ > 0 tal que
+B−(x, ϵ) ⊂V .
+De ahora en adelante, el prefijo f se referirá a una definición hacia adelante, mien-
+tras que el prefijo b indicará una definición hacia atrás.
+Un conjunto F ⊂X es f-cerrado si su complemento, denotado por F c, es f-
+abierto. De manera análoga se puede definir un conjunto b-cerrado.
+Proposición 1.1 (Cobzaş, Ş. [3]). Si (X, d) es un espacio asimétrico, entonces
+i) La bola B+(x, ϵ) es abierta hacia adelante y la bola B−(x, ϵ) es abierta hacia
+atrás.

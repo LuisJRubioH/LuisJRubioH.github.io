@@ -1,0 +1,37 @@
+2.1. Espacios normados asimétricos
+25
+2.1.1.
+La norma asimétrica de un operador lineal continuo
+Definición 2.3 (Cobzaş, Ş, [3]). Sean X y Y espacios vectoriales sobre R. Un operador
+lineal es una función T : K ⊆X →Y que satisface:
+i) El dominio de T, es un subespacio vectorial de X.
+i) Si x, y ∈K y α ∈R, entonces
+T(x + αy) = T(x) + αT(y).
+(2.6)
+Denotaremos D(T) = K como el dominio de T.
+Definición 2.4 (Cobzaş, Ş, [3]). Sean (X, p) y (Y, q) dos espacios normados asi-
+métricos donde p y q son las normas asimétricas de X y Y , respectivamente. Sea
+T : D(T) ⊆X →Y un operador lineal. El operador T se dice ser (p,q)-acotado en
+D(T) si existe una constante positiva M tal que
+q(Tx) ≤Mp(x);
+para todo
+x ∈D(T).
+(2.7)
+En particular si p = ∥· |X y q = ∥· |Y , entonces
+∥Tx|Y ≤M∥x|X;
+para todo
+x ∈D(T).
+(2.8)
+Definición 2.5 (Cobzaş, Ş, [3]). Sean (X, p) y (Y, q) dos espacios normados asimé-
+tricos y T : X →Y un operador lineal. El operador T se dice ser (p,q)-continuo si
+es continuo respecto a las topologías hacia adelante de las normas asimétricas τ +
+ρ en
+X y τ +
+ρ en Y .
+La siguiente proposición contiene algunas caracterizaciones de continuidad, similar
+a las conocidos en el caso simétrico.
+Proposición 2.1 (Cobzaş, Ş. [3]). Sean (X, p) y (Y, q) dos espacios normados asimé-
+tricos donde p y q son las normas asimétricas definida sobre X y Y , respectivamente.
+Sea T : X →Y un operador lineal. Los siguientes enunciados son equivalentes
+1. El operador T es (p,q)-continuo en X.
+2. El operador T es (p,q)-continuo en 0 ∈X.

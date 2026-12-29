@@ -1,0 +1,32 @@
+1.1. Algunos elementos del análisis funcional
+3
+Proposición 1.8. Sean E un espacio de Banach y {xn} una sucesión en E. Entonces
+i) xn ⇀x en σ(E, E′), si y sólo si, f(xn) →f(x) para todo f ∈E′.
+ii) Si xn →x fuertemente, entonces xn ⇀x en σ(E, E′).
+iii) xn ⇀x en σ(E, E′), entonces {∥xn∥} es acotada y ∥xn∥≤l´ım inf ∥xn∥.
+iv) xn ⇀x en σ(E, E′) y si fn →f fuertemente en E′, es decir, ∥fn −f∥E′ →0, entonces
+fn(xn) →f(x).
+Demostración. Véase [3], pág. 58.
+Proposición 1.9. Sea E un espacio de Banach de dimensión  nita, entonces la topología
+débil σ(E, E′) y la topología usual coinciden. En particular, una sucesión {xn} converge
+débilmente, si y sólo si, {xn} converge fuertemente.
+Demostración. Véase [3], pág. 58.
+Observación 1.1. Conjuntos abiertos (resp cerrados) en la topología débil σ(E, E′) siempre
+son abiertos (resp cerrados) en la topología fuerte. En cualquier espacio de dimensión in nita
+la topología débil es estrictamente más gruesa que la topología fuerte, es decir, existen abiertos
+(resp cerrados) en la topología fuerte que no son abiertos (resp cerrados) en la topología débil.
+Teorema 1.10. Sean E un espacio de Banach y C un subconjunto convexo de E, entonces
+C es cerrado en la topología débil σ(E, E′), si y sólo si, es cerrado en la topología fuerte.
+Demostración. Véase [3], pág. 60.
+De nición 1.11. Sean E es un espacio de Banach y J : E −→E′′ la inyección canónica de
+E en E′′. El espacio E se dice re exivo si J es sobreyectivo, es decir, J(E) = E′′.
+Cuando E es re exivo, E′′ es usualmente identi cado con E.
+Teorema 1.12 (Kakutani). Sea E un espacio de Banach. Entonces E es re exivo, si y sólo
+si,
+BE = {x ∈E : ∥x∥≤1},
+es compacta en la topología débil σ(E, E′).
+Demostración. Véase [3], pág. 68.
+Teorema 1.13. Suponga que E es un espacio de Banach re exivo y sea {xn} una suce-
+sión acotada en E, entonces existe una subsucesión {xnj} que converge en la topología débil
+σ(E, E′).
+Demostración. Véase [3], pág. 70.

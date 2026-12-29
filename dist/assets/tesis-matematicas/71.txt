@@ -1,0 +1,35 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+61
+Así, el hecho que F = K, implica
+∥v −x| ≤s′ < δ,
+para todo
+v, x ∈K.
+De modo que
+d = Diam(K) = sup
+v,x∈K
+{∥v −x|} ≤δ < d,
+lo cual es una contradicción. Por lo tanto, s′ = d = Diam(K).
+Como el conjunto P(y) ⊆R definido en (3.18) es acotado, para todo y ∈K, lo
+anterior significa que P(y)′ = {d}, para todo y ∈K de donde se sigue que
+l´ım
+n→∞∥xn −y| = s′ = Diam(K),
+para cada
+y ∈K.
+La importancia del concepto de la estructura normal en la teoría de punto fijo de
+aplicaciones no-expansivas se deriva del siguiente resultado.
+Teorema 3.6 (Teorema del tipo Kirk). Sea X un espacio f-Banach, K ⊂X no vacío,
+convexo, f-cerrado, f-acotado, débilmente f-compacto y T : K →K es una aplicación f-
+no-expansiva. Suponga que K tiene f-estructura normal y que la f-convergencia implica
+la b-convergencia, entonces T tiene un punto fijo en K.
+Demostración. Como K es débilmente f-compacto, de la Proposición 3.3 se tiene
+que K tiene un subconjunto D el cual es no vacío, convexo, f-cerrado y minimal
+T-invariante. Por el Lema 3.2, existe {xn} una sucesión de f-aproximación al punto
+fijo de T en D, tal que
+l´ım
+n→∞∥xn −Txn| = 0.
+Luego, por el Lema 3.3, se tiene que l´ım
+n→∞∥xn −x| = Diam(D), para todo x ∈D.
+Veamos que D es un conjunto de un solo elemento. Supongamos lo contrario,
+es decir, D consta de más de un punto, entonces como D es un subconjunto no
+vacío, convexo y f-cerrado de K, y dado que K tiene f-estructura normal, entonces
+existe un punto x0 ∈D el cual es no diametral hacia adelante, lo que implica que

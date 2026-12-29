@@ -1,0 +1,30 @@
+Introducción
+El presente trabajo está basado en el artículo del Prof. Djairo G. de Figueiredo titulado Mé-
+todos variacionais em equações diferenciais (véase [5]) y tiene como objetivo explorar algunas
+técnicas de métodos variacionales aplicacados a la solución de ecuaciones diferenciales.
+Los métodos variacionales son hoy en día, una de las principales herramientas para resolver
+problemas en teorías de ecuaciones diferenciales ordinarias y parciales no lineales. Un proble-
+ma variacional consiste en la obtención de puntos críticos para un funcional asociado a una
+ecuación diferencial.
+En este trabajo se abordará el problema de minimización de funcionales a través de la apli-
+cación del Teorema A y el Teorema del Paso de la Montaña que serán estudiados de manera
+más explícita, en el desarrollo de los problemas que se mostrarán a continuación:
+Problema lineal con valor en la frontera
+  Lu = f en [a, b],
+u(a) = u(b) = 0,
+(1)
+donde f ∈C[a, b] es una función dada y L : C2[a, b] −→C[a, b] un operador dado por
+Lu = −(p(t)u′)′ + q(t)u,
+con las siguientes condiciones sobre los coe cientes:
+p ∈C1[a, b], q ∈C[a, b]; p(t) > 0, q(t) ≥0, ∀t ∈[a, b].
+Problema sublineal con valor en la frontera
+  Lu = f(t, u) en [a, b],
+u(a) = u(b) = 0,
+(2)
+donde L es un operador (el operador de nido en el Problema 1) y f : [a, b] × R −→R es una
+función continua y acotada.
+Problema superlineal con valor en la frontera
+  −u′′ = u2 en [a, b],
+u(a) = u(b) = 0.
+(3)
+viii

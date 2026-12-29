@@ -1,0 +1,28 @@
+1.1. Topología de un espacio asimétrico
+5
+ii) La bola B+(x, ϵ) es cerrada hacia atrás y la bola B−(x, ϵ) es cerrada en la topo-
+logía hacia adelante.
+Demostración. Sea (X, d) un espacio asimétrico.
+i) Dado z ∈B+(x, ϵ), entonces d(x, z) < ϵ. Veamos que B+(z, r) ⊆B+(x, ϵ), para
+algún r > 0. Tome r = ϵ−d(x, z) > 0 y y ∈B+(z, r). Luego, por la desigualdad
+triangular, tenemos que
+d(x, y) ≤d(x, z) + d(z, y) < d(x, z) + r = ϵ,
+lo que muestra que y ∈B+(x, ϵ), lo que implica que B+(z, r) ⊆B+(x, ϵ). Por
+lo tanto, B+(x, ϵ) es abierta hacia adelante.
+De manera análoga, considere z ∈B−(x, ϵ), entonces d(z, x) < ϵ. Veamos que
+B−(z, r) ⊆B−(x, ϵ), para algún r > 0. Tome r = ϵ−d(z, x) > 0 y y ∈B−(z, r).
+Luego, por la desigualdad triangular, tenemos que
+d(y, x) ≤d(y, z) + d(z, x) < r + d(z, x) = ϵ,
+lo que muestra que y ∈B−(x, ϵ), lo que implica que B−(z, r) ⊆B−(x, ϵ). Por
+lo tanto, B−(x, ϵ) es abierta hacia atrás.
+ii) Veamos que la bola B+(x, ϵ) es cerrada hacia atrás. Debemos mostrar que el
+complemento de (B+(x, ϵ))c es abierto hacia atrás. Note que
+(B+(x, ϵ))c = {y ∈X : d(x, y) > ϵ}.
+Sea z ∈(B+(x, ϵ))c, entonces d(x, z) > ϵ. Probaremos que B−(z, r) ⊆(B+(x, ϵ))c
+con r = d(x, z) −ϵ.
+Note que B−(z, r) ∩B+(x, ϵ) = ∅. Supongamos lo contrario, es decir, existe
+y ∈X tal que y ∈B−(z, r) ∩B+(x, ϵ), entonces y ∈B−(z, r) y y ∈B+(x, ϵ).
+Luego,
+d(x, z) ≤d(x, y) + d(y, z) < ϵ + r = d(x, z).
+Lo cual es una contradicción. Por lo tanto, B−(z, r) ⊆(B+(x, ϵ))c, esto emplica
+que (B+(x, ϵ))c es abierto hacia atrás.

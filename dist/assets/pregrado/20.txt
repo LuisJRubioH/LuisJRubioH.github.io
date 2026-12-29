@@ -1,0 +1,135 @@
+10
+Capítulo 1. Preliminares
+Observación 1.6.
+i) Con un razonamiento análogo al anterior, podemos probar que si la
+función u : [a, b] −→R tiene derivada en [a, b] excepto en un conjunto  nito de puntos,
+entonces u tiene derivada débil.
+ii) Diremos que la derivada débil es única en el sentido que si v1 y v2 son ambas derivada
+débil de u, entonces
+v1 = v2,
+c.t.p en [a,b].
+De nición 1.27 (El espacio de Sobolev H1[a, b]). El espacio H1[a, b] es el espacio de nido
+como:
+H1[a, b] =
+
+u ∈L2[a, b] : ∃v ∈L2[a, b] tal que
+Z b
+a
+vϕ = −
+Z b
+a
+uϕ′,
+∀ϕ ∈C1
+C[a, b]
+
+.
+. Notemos que si u ∈H1[a, b], entonces v es la derivada débil de u y lo denotaremos u′ = v.
+Asociamos al espacio H1[a, b] la siguiente operación
+⟨u1, u2⟩=
+Z b
+a
+u′
+1u′
+2 +
+Z b
+a
+u1u2,
+∀u1, u2 ∈H1[a, b],
+(1.21)
+cuya norma inducida es
+∥u∥H =
+ Z b
+a
+|u′|2 +
+Z b
+a
+u2
+  1
+2
+.
+(1.22)
+Veamos algunas propiedades
+Proposición 1.28. H1[a, b] es un espacio de Hilbert.
+Demostración. Veamos que (1.21) de ne un producto interior en H1[a, b].
+(i) Sean u1, u2, u3 ∈H1[a, b],
+⟨u1 + u2, u3⟩
+=
+Z b
+a
+(u′
+1 + u′
+2) u′
+3 +
+Z b
+a
+(u1 + u2) u3
+=
+Z b
+a
+(u′
+1u′
+3) +
+Z b
+a
+(u′
+2u′
+3) +
+Z b
+a
+(u1u3) +
+Z b
+a
+(u2u3)
+=
+ Z b
+a
+(u′
+1u′
+3) +
+Z b
+a
+(u1u3)
+
++
+ Z b
+a
+(u′
+2u′
+3) +
+Z b
+a
+(u2u3)
+
+=
+⟨u1, u3⟩+ ⟨u2, u3⟩.
+(ii) Sean u1, u2 ∈H1[a, b] y λ ∈R,
+⟨λu1, u2⟩
+=
+Z b
+a
+(λu′
+1) u′
+2 +
+Z b
+a
+(λu1) u2 = λ
+Z b
+a
+u′
+1u′
+2 + λ
+Z b
+a
+u1u2
+=
+λ
+ Z b
+a
+u′
+1u′
+2 +
+Z b
+a
+u1u2
+
+= λ⟨u1, u2⟩.

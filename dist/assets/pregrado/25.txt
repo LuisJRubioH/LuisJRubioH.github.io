@@ -1,0 +1,111 @@
+1.4. El espacio H1[a, b]
+15
+Demostración. Consideremos en H1[a, b] la norma 1.22 y en C[a, b] la norma del máximo
+∥· ∥∞de nida en 1.24.
+Sea u ∈H1[a, b], por la Proposición 1.33 podemos suponer que u es uniformemente continua
+en [a, b]. Fijando t0 ∈[a, b]
+|u(t0) −u(t)| =
+
+Z t
+t0
+u′(s)ds
+     ,
+∀t ∈[a, b].
+De desigualdad de Cauchy-Schwarz se sigue
+|u(t0) −u(t)| ≤
+ Z t
+t0
+|u′|2
+  1
+2
+|t −t0|
+1
+2.
+Por lo tanto,
+|u(t0) −u(t)| ≤(b −a)
+1
+2
+ Z b
+a
+|u′|2
+  1
+2
+.
+Por la desigualdad triangular tenemos
+|u(t0)| ≤|u(t)| + (b −a)
+1
+2
+ Z b
+a
+|u′|2
+  1
+2
+,
+∀t ∈[a, b],
+integrando esta última expresión tenemos
+(b −a)|u(t0)| ≤
+Z b
+a
+|u(t)| + (b −a)
+3
+2
+ Z b
+a
+|u′|2
+  1
+2
+,
+∀t ∈[a, b].
+Nuevamente por la desigualdad de Cauchy- Schwarz
+(b −a)|u(t0)| ≤(b −a)
+1
+2
+ Z b
+a
+u2
+  1
+2
++ (b −a)
+3
+2
+ Z b
+a
+|u′|2
+  1
+2
+,
+∀t ∈[a, b].
+Tomando k = m´ax{(b −a)−1
+2, (b −a)
+1
+2} obtenemos
+|u(t0)| ≤k
+" Z b
+a
+u2
+  1
+2
++
+ Z b
+a
+|u′|2
+  1
+2#
+.
+Note que si c y d son números reales no-negativos se cumple que c + d ≤2
+√
+c2 + d2.
+Así,
+|u(t0)| ≤2k
+ Z b
+a
+u2 +
+Z b
+a
+|u′|2
+  1
+2
+= C∥u∥H.
+Como t0 es arbitrario, se tiene el resultado.
+De nición 1.35 (Inyección canónica (o inclusión)). Sea A un subconjunto de B, entonces
+la función i : A −→B tal que i(x) = x, es llamada la inyección canónica.

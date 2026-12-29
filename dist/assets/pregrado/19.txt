@@ -1,0 +1,96 @@
+1.4. El espacio H1[a, b]
+9
+Con el  n de mostrar que éste concepto generaliza el concepto de la derivada usual, observe
+que si u es continua con derivada continua, entonces u tiene derivada débil y esta coincide
+con la derivada usual u′. En efecto, para cualquier ϕ ∈C1
+C[a, b] tenemos
+Z b
+a
+u′ϕ +
+Z b
+a
+uϕ′ =
+Z b
+a
+(uϕ)′ = (uϕ)(b) + (uϕ)(a) = 0.
+Ahora, considere la función u : [−1, 1] −→R dada por
+u(x) = |x|
+sabemos que u es diferenciable en todo punto distinto de cero.
+Veamos que u tiene derivada débil en [−1, 1]. Para ello considere la función v de nida por
+v(x) =
+
+
+
+1,
+si
+0 ≤x ≤1
+−1,
+si
+−1 ≤x ≤0
+Vamos a mostrar que v es la derivada débil de u.
+Observe inicialmente que
+Z 1
+−1
+vϕ =
+Z 0
+−1
+vϕ +
+Z 1
+0
+vϕ.
+(1.19)
+De namos u1 : [−1, 0] −→R por
+u1 = −x,
+y u2 : [0, 1] −→R por
+u2 = x.
+Note que, lo siguiente se cumple excepto en cero.
+v|[0,1] = u′
+2
+y
+v|[−1,0] = u′
+1.
+(1.20)
+Como las dos funciones son diferentes en solo un punto, entonces tienen la misma integral,
+de modo que (1.19) se puede reescribir de la siguiente forma
+Z 1
+−1
+vϕ
+=
+Z 0
+−1
+u′
+1ϕ +
+Z 1
+0
+u′
+2ϕ = −
+Z 0
+−1
+u1ϕ′ −
+Z 1
+0
+u2ϕ′
+=
+−
+ Z 0
+−1
+u1ϕ′ +
+Z 1
+0
+u2ϕ′
+
+=
+−
+ Z 0
+−1
+uϕ′ +
+Z 1
+0
+uϕ′
+
+=
+−
+Z 1
+−1
+uϕ′.
+Por lo tanto, v es la derivada débil de u.

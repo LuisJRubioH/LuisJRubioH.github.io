@@ -1,0 +1,47 @@
+If we assume that the family of sets {An}n satisfy conditions MT1 and MT2, then, by
+Lemmas 4 and 5, the associated function α is multiplicative. Thus, to determine the values
+of α on all positive integers, it is enough to determine α(pn) for all primes p, and n ≥1.
+This leads us to study the sets Apn for powers of primes pn.
+Condition MT1 on the family {An}n implies that if p is prime and n ≥1, then Apn ⊆
+Apn(pn−1). For n ≥1, we deﬁne Npn := Apn(pn−1) \ Apn and call these sets, the N-sets of
+the prime p.
+Lemma 6. Let p be a prime number and n ≥1. Then
+α(pn) = pα(pn−1) −|Npn|.
+Proof. The size of Apn(pn−1) is p · |Apn−1| = pα(pn−1). Then
+α(pn) = |Apn(pn−1) \ Npn| = |Apn(pn−1)| −|Npn| = pα(pn−1) −|Npn|.
+Now, we focus on the sizes of the sets Npn for n ≥1.
+We are interested in those families of sets {An}n, where An is the set of elements a ∈In
+such that the congruence f(x1, x2, . . . , xt) ≡a (mod n) is solvable. We refer to the function
+α associated with this family {An}n, as the function associated with f(x1, x2, . . . , xt).
+Proposition 7. The family {An}n associated with a polynomial f(x1, x2, . . . , xt) is multi-
+plicative. In particular, the function α associated with f(x1, x2, . . . , xt) is multiplicative.
+Proof. The family {An}n associated with f(x1, x2, . . . , xt) trivially satisﬁes MT1. Towards
+MT2, assume that f(a1, a2, . . . , at) ≡a1 (mod m1) and f(b1, b2, . . . , bt) ≡a2 (mod m2), where
+ai, bj ∈Z, m1 and m2 are relatively prime, n = m1m2, ai ∈Imi, i = 1, 2. Let a be the only so-
+lution in In of the system of congruences x ≡a1 (mod m1), x ≡a2 (mod m2). By the Chinese
+remainder theorem, for each j = 1, 2, . . . , t, there exists cj ∈Z such that cj ≡aj (mod m1)
+and cj ≡bj (mod m2). Since f is a polynomial, f(c1, c2, . . . , ct) ≡f(a1, a2, . . . , at) ≡a1 ≡
+a (mod m1) and f(c1, c2, . . . , ct) ≡f(b1, b2, . . . , bt) ≡a2 ≡a (mod m2). It follows that
+f(c1, c2, . . . , ct) ≡a (mod n), that is, a ∈An. The result follows by Lemmas 4 and 5.
+Remark 8. Let us consider r families {A(i)
+n }n, i = 1, 2, . . . , r, where A(i)
+n
+⊆In. For each
+n ≥1, we set An := Tr
+i=1 A(i)
+n . Assume that An ̸= ∅for all n. If the r families satisfy MT1
+(resp. MT2), then the family {An}n satisfy MT1 (resp. MT2).
+When {A(i)
+n }n is the family associated with some polynomial fi(x(i)
+1 , . . . , x(i)
+ti ), and the
+intersections An = Tr
+i=1 A(i)
+n are nonempty, the family {An}n is multiplicative. In this case,
+the associated function α counts the number of elements a ∈In such that the system of
+congruences
+fi(x(i)
+1 , . . . , x(i)
+ti ) ≡a (mod n), i = 1, 2, . . . , r
+is solvable.
+5

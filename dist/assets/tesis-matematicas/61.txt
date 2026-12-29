@@ -1,0 +1,74 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+51
+de algunas definiciones y resultados previos que deben ser adaptados y extendidos
+al caso asimétrico. Además, se hace necesario presentar algunos resultados clásicos,
+como el Lema de Zorn, para su aplicación. Es por ello que, de manera similar al caso
+simétrico, definimos la propiedad de intersección finita.
+Propiedad de intersección finita (P.I.F). La colección {Cα}α∈∆tiene la P.I.F si
+m
+\
+i=1
+Cαi ̸= ∅,
+para todo
+α1, α2, . . . , αm ∈∆.
+El siguiente resultado es análogo al caso simétrico.
+Proposición 3.1. Sea X un espacio f-compacto. Si la colección {Cα}α∈∆de subcon-
+juntos f-cerrados de X tiene la P.I.F, entonces
+\
+α∈∆
+Cα ̸= ∅.
+Demostración. Considere la colección {Cα}α∈∆de subconjuntos f-cerrados de X con
+la P.I.F. Supongamos que
+\
+α∈∆
+Cα = ∅. Sea Oα = Cc
+α, el cual es f-abierto para cada
+α ∈∆.
+Note que la colección de los {Oα}α∈∆es un cubrimiento f-abierto de X, esto es,
+X =
+[
+α∈∆
+Oα, ya que en caso contrario X ̸⊂
+[
+α∈∆
+Oα y
+[
+α∈∆
+Oα ⊂X. Así que existe
+x ∈X tal que x ̸∈
+[
+α∈∆
+Oα. De modo que x ∈
+ [
+α∈∆
+Oα
+!c
+, es decir, x ∈
+\
+α∈∆
+Cα = ∅,
+lo cual es una contradicción.
+Continuando con la demostración, como X es f-compacto, existen α1, α2, . . . , αm ∈∆
+tales que
+X =
+m
+\
+i=1
+Oαi.
+Luego, tomando complemento respecto a X, se tiene
+∅= Xc =
+ m
+\
+i=1
+Oαi
+!c
+=
+m
+\
+i=1
+Cαi,
+lo que contradice la hipótesis. Por lo tanto,
+\
+α∈∆
+Cα ̸= ∅.
+Un resultado similar se tiene para un espacio X que es b-compacto.

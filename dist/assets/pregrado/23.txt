@@ -1,0 +1,129 @@
+1.4. El espacio H1[a, b]
+13
+Demostración. Sea ψ ∈C1
+C[a, b]  jo, tal que
+Z b
+a
+ψ = 1 y considere, para todo v ∈CC[a, b], la
+función h de nida por
+h = v −ψ
+Z b
+a
+v.
+Note inicialmente que h ∈CC[a, b].
+Veamos que si ϕ(t) =
+Z t
+a
+h, entonces ϕ ∈C1
+C[a, b]. Claramente como h es continua, ϕ es
+continua y posee derivada continua.
+Para mostrar que ϕ tiene soporte compacto, supongamos que v y ψ se anula fuera de [a1, b1] ⊂
+[a, b].
+Así, ϕ(t0) = 0 siempre que t0 < a1. Tomemos entonces t1 ∈[a, b] tal que t1 > b1 y mostremos
+que ϕ(t1) = 0. Como v(t) = ψ(t) = 0 siempre que t > b1, entonces
+Z t1
+a
+v =
+Z b
+a
+v,
+y
+Z t1
+a
+ψ =
+Z b
+a
+ψ.
+Así,
+ϕ(t1) =
+Z t1
+a
+v −
+ Z t1
+a
+ψ ·
+Z b
+a
+v
+
+=
+Z b
+a
+v −
+ Z b
+a
+v ·
+Z b
+a
+ψ
+
+=
+Z b
+a
+v −
+Z b
+a
+v· = 0.
+Por hipótesis,
+0 =
+Z b
+a
+uϕ′ =
+Z t1
+a
+u
+
+v −ψ
+Z b
+a
+v
+
+=
+Z b
+a
+v
+
+u −
+Z b
+a
+uψ
+
+,
+para cualquier v ∈CC[a, b].
+Como CC[a, b] es denso en L2[a, b], entonces u −
+Z b
+a
+uψ = 0, lo que implica que u =
+Z b
+a
+uψ
+es constante en [a, b].
+Proposición 1.33. Dada u ∈H1[a, b], existe una función ˜u ∈C[a, b] tal que ˜u = u en c.t.p.
+En este sentido escribimos H1[a, b] ⊂C[a, b].
+Demostración. Sea u ∈H1[a, b], con u ̸= 0. De namos la función w : [a, b] −→R como
+w(t) =
+Z t
+a
+u′(s)ds,
+∀t ∈[a, b],
+w es uniformemente continua en [a, b], de hecho, es absolutamente continua. En efecto, dado
+ϵ > 0, tomemos δ =
+ϵ2
+∥u∥2
+H
+.
+Sean t1, t2 ∈[a, b] entonces
+|w(t2) −w(t1)| =
+    −
+Z a
+t2
+u′ −
+Z t1
+a
+u′
+     =
+
+Z t1
+t2
+u′
+     .

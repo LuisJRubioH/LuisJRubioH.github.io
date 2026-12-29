@@ -1,0 +1,56 @@
+4
+Capítulo 1. Preliminares
+1.2.
+Nociones del cálculo diferencial para funcionales reales
+Sea X un espacio de Banach, X′ su dual (topológico), es decir el espacio de funcionales
+lineales de X en R. Recordar que X′ es un espacio de Banach dotado con la norma
+∥A∥= sup
+u∈X
+∥u∥=1
+|Au|.
+De nición 1.14. Sean X un espacio de Banach, U ⊆X abierto e I : U −→R un funcional.
+Diremos que I es Fréchet diferenciable en u ∈U si existe A ∈X′ tal que
+l´ım
+∥v∥→0
+I(u + v) −I(u) −Av
+∥v∥
+= 0.
+(1.3)
+Observación 1.2. Si un funcional I es Fréchet diferenciable en u, existe un único A ∈X′
+que satisface (1.3). En efecto, si A y B son dos elementos de X′ y satisfacen (1.3) entonces
+l´ım
+∥v∥→0
+(A −B)v
+∥v∥
+= 0.
+Luego, si u ∈X y ∥u∥= 1,
+(A −B)u = l´ım
+t→0+
+(A −B)(tu)
+∥t∥
+= 0.
+Lo que implica A = B.
+De nición 1.15. Sea U ⊆X abierto. Si el funcional I es Fréchet diferenciable en u para
+todo u ∈U, diremos que I es Fréchet diferenciable en U. La función I′ : U −→X′ que envía
+u ∈U en I′(u) ∈X′ es llamada la derivada de Fréchet de I. Note que en general I′ es una
+función no lineal.
+Si la derivada I′ es continua diremos que I es de clase C1 en U y escribiremos I ∈C1(U).
+De nición 1.16. Sean H un espacio de Hilbert, U ⊆H abierto, I : U −→R un funcional y
+R : H′ −→H el isomor smo de Riesz. Suponga I es Fréchet diferenciable en U. El elemento
+RI′(u) ∈H es llamado el gradiente de I en U y es denotado por ∇I(u). Además,
+I′(u)v = ⟨∇I(u), v⟩,
+∀v ∈H.
+(1.4)
+Ahora introduciremos una noción más débil de diferenciabilidad, con la cual es más simple
+trabajar si se quiere veri car dicho concepto.
+De nición 1.17. Sean X un espacio de Banach, U ⊆X abierto e I : U −→R un funcional.
+Diremos que I es Gˆateaux diferenciable en u ∈U si existe A ∈X′ tal que para todo v ∈X
+l´ım
+t→0
+I(u + tv) −I(u)
+t
+= Av.
+(1.5)
+Si I es Gˆateaux diferenciable en U, existe sólo un funcional lineal A ∈X′ que satisface (1.5),
+este es la derivada de Gˆateaux de I en u y es denotado por I′
+G(u).

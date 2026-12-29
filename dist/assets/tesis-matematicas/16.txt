@@ -1,0 +1,31 @@
+6
+Capítulo 1. Espacios asimétricos
+Ahora, veamos que la bola B−(x, ϵ) es cerrada hacia adelante. Debemos mostrar
+que el complemento de (B−(x, ϵ))c es abierto hacia adelante.
+Sea z ∈(B−(x, ϵ))c, entonces d(z, x) > ϵ. Note que B−(x, ϵ) ∩B+(x, r) = ∅,
+donde r = d(z, x) −ϵ. Supongamos que B−(x, ϵ) ∩B+(z, r) ̸= ∅, entonces existe
+y ∈X tal que y ∈B−(x, ϵ) ∩B+(x, r), así que, y ∈B−(x, ϵ) y y ∈B+(z, r), de
+donde se sigue que
+d(z, x) ≤d(z, y) + d(y, x) < r + ϵ = d(z, x).
+Lo cual es una contradicción. Así, B−(x, ϵ) ∩B+(x, r) = ∅, de donde se sigue
+que B+(z, r) ⊂(B−(x, ϵ))c. Por lo tanto, (B−(x, ϵ))c es abierto hacia adelante.
+Note que, a diferencia del caso simétrico, la bola cerrada hacia adelante B+(x, ϵ)
+no necesariamente es f-cerrada.
+Se define la bola Bm(x, ϵ) = {y ∈X : dm(x, y) < ϵ}, donde dm es la métrica
+definida en (1.1). También se define τ m como la topología generada por la bolas Bm.
+Proposición 1.2 (Cobzaş, Ş, [3]). Sea (X, d) un espacio asimétrico.
+i) Se tienen las siguientes inclusiones
+Bm(x, ϵ) ⊂B+(x, ϵ)
+y
+Bm(x, r) ⊂B−(x, ϵ).
+ii) La topología τ m es más fina que las topologías τ + y τ −.
+Demostración. Sea (X, d) es un espacio asimétrico.
+i) Tome y ∈Bm(x, ϵ), entonces dm(x, y) < r. Luego,
+d(x, y) ≤dm(x, y) < r
+y
+d(y, x) ≤dm(x, y) < r.
+Lo que implica que
+Bm(x, r) ⊂B+(x, r)
+y
+Bm(x, r) ⊂B−(x, r).
+También se tienen similares inclusiones para las bolas cerradas.

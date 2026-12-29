@@ -1,0 +1,31 @@
+38
+Capítulo 2. Análisis funcional asimétrico
+es decir, x es f-diametral y D = Conv{vn} es diametral hacia adelante.
+Debemos tener presente que un conjunto diametral hacia adelante no tiene puntos
+no-diametrales hacia adelante.
+Sea K ⊂X f-acotado, entonces existe M > 0 y z ∈X tal que
+∥v −z| < M,
+para todo
+v ∈K.
+Así pues existe z ∈X tal que
+sup
+v∈K
+∥v −z| < ∞,
+esto implica que si K ⊂X es f-acotado, entonces K ⊂B+(0, r) para algún r > 0. En
+efecto,
+∥v| = ∥v −z + z| ≤∥v −z| + ∥z|
+≤M + ∥z| = r.
+Lema 2.4. Sea X un espacio f-banach asimétrico y K ⊂X convexo y f-acotado.
+Entonces, K tiene estructura normal hacia adelante si, y sólo si K no tiene una
+sucesión diametral hacia adelante.
+Demostración. Sea X un espacio de f-Banach.
+(⇒) Supongamos que K ⊂X es un subconjunto convexo, tal que DiamK < ∞y
+que además contiene una sucesión diametral hacia adelante. Entonces, por el Lema 2.3,
+tenemos que S = Conv{vn} ⊂K es un conjunto diametral hacia adelante. (DiamS >
+0 pues la sucesión no es constante). Esto implica que K no tiene estructura normal
+hacia adelante.
+(⇐) Supongamos que S ⊂K es convexo, y diametral hacia adelante, esto es,
+todos los puntos de S son diametrales hacia adelante para S y sea d = DiamS > 0.
+Considere x1 ∈S y 0 < ϵ < d, entonces como x1 es un punto diametral hacia adelante
+de S, existe x2 ∈S tal que
+∥x1 −x2| > d −ϵ.

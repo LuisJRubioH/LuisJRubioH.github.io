@@ -1,0 +1,18 @@
+Resumen
+En este trabajo inicialmente introducimos un capítulo de preliminares que consta de cinco
+secciones de gran importancia para el desarrollo de éste, donde se hace referencia a algunos
+teoremas importantes del análisis matemático, teoría de la medida y análisis funcional; ade-
+más de los teoremas principales para llevar a cabo el objetivo general de este trabajo, el cual
+es estudiar algunos resultados sobre métodos variacionales y mostrar algunas aplicaciones a
+problemas con valor en la frontera que tienen una formulación variacional, es decir, se pre-
+sentan un teorema de minimización de funcionales el cual llamaremos Teorema A y el famoso
+Teorema del Paso de la Montaña de Ambrosetti y Rabinowitz.
+Seguimos con el capítulo 2 tratando un problema lineal vía método de minimización de
+funcionales, donde aplicaremos el Teoremas A. Una vez terminada esta parte pasamos a un
+problema sublineal el cual no presentará muchas di cultades debido a lo hecho en el caso
+lineal.
+Para  nalizar mostraremos un problema superlineal, que di ere de los dos anteriores por la
+particularidad de que el funcional asociado no es acotado ni superior ni inferiormente, por tal
+razón tenemos que hacer uso del Teorema del Paso de la Montaña, el cual es una importante
+herramienta en el estudio de problemas en el análisis no lineal.
+iii

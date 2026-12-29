@@ -1,0 +1,56 @@
+Note that if e is an exponent of a prime p in a polynomial f(x1, x2, . . . , xt), then any
+positive multiple of e is also an exponent of p in f(x1, x2, . . . , xt).
+Lemma 12. If an exponent e of a prime p in the polynomial c1xk
+1 + · · · + ctxk
+t divides k,
+then {pka : a ∈Npn−k} ⊆Npn for n > k.
+Proof. If pka ∈Apn where a ∈Npn−k, then there are integers m1, . . . , mt such that c1mk
+1 +
+· · ·+ctmk
+t ≡pka (mod pn). Since e divides k, we have k is an exponent of p in c1xk
+1+· · ·+ctxk
+t .
+Then, we can write (c1mk
+1 + · · · + ctmk
+t )/pk = c1qk
+1 + · · · + ctqk
+t for some integers q1, . . . , qt.
+Therefore, c1qk
+1 + · · · + ctqk
+t ≡a (mod pn−k), that is, a ∈Apn−k, a contradiction. Thus,
+pka ∈Npn for all a ∈Npn−k.
+An application of Lemma 10 and 12 tells us that if there is an exponent of p in c1xk
+1 +
+c2xk
+2 + · · · + ctxk
+t that divides k, then for all n > k + 1 we have
+Npn = {pka : a ∈Npn−k}.
+(2)
+For a set of integers A, mA denote the set {ma : a ∈A}. Then Npn = pkNpn−k for all
+n > k + 1. Therefore, if n = qk + r, where 2 ≤r ≤k + 1, we have
+Npn = pkNpn−k = p2kNpn−2k = · · · = pkqNpr.
+(3)
+We set nr := |Npr|, for 2 ≤r ≤k + 1. By (3), it follows that if n > 1 and n ≡r (mod k),
+then |Npn| = |Npr| = nr.
+Proposition 13. Let p be a prime and k ≥1. Suppose that some exponent e of p in the
+polynomial c1xk
+1 + · · · + ctxk
+t divides k, and p does not divide c1, . . . , ct. Then
+α(pn) = pα(pn−1) −nr
+(4)
+for all n > 1 such that n ≡r (mod k).
+Proof. The result follows from the fact that |Npn| = |Npr| = nr and Lemma 6.
+It is not diﬃcult to deduce, from (4), the following explicit formulas for α(pn).
+Corollary 14. Let p be a prime and k be a positive integer. Suppose that some exponent e
+of p in the polynomial c1xk
+1 + · · · + ctxk
+t divides k, and p does not divide c1, . . . , ct. Let n be
+a positive integer.
+(i) If n ≡1 (mod k), then
+α(pn) = pn−1α(p) −pn−1 −1
+pk −1
+k+1
+X
+j=2
+njpk−j+1;
+8

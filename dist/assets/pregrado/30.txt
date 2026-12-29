@@ -1,0 +1,37 @@
+20
+Capítulo 1. Preliminares
+Lo que implica que
+Φ(x) > I + 1
+n1
+,
+∀x ∈X.
+Lo cual contradice que I es el ín mo de Φ.
+Teorema 1.44 (Teorema B). Sean X un espacio de Banach y Φ : X −→R un funcio-
+nal semicontinuo inferiormente y convexo. Entonces Φ es semicontinuo inferiormente en la
+topología débil de X.
+Demostración. Supongamos que Φ es convexo, luego el conjunto
+Φ−1(−∞, a] = {x ∈X : Φ(x) ≤a},
+es convexo para todo a ∈R. En efecto, si x, y ∈Φ−1(−∞, a] y λ ∈[0, 1], entonces dado que
+Φ es convexo
+Φ(λx + (1 −λ)y) ≤λΦ(x) + (1 −λ)Φ(y) ≤λa + (1 −λ)a = a.
+Así, λx + (1 −λ)y ∈Φ−1(−∞, a].
+Por otra parte, como Φ es semicontinuo inferiormente en la topología de la norma, entonces
+Φ−1(−∞, a] es cerrado en la topología de la norma para todo a ∈R.
+Veamos que Φ−1(−∞, a] es débilmente cerrado para todo a ∈R, es decir, cerrado en la
+topología σ(X, X′).
+Para este  n, mostraremos que
+Φ−1(a, ∞) = {x ∈X : Φ(x) > a},
+es abierto en la topología débil σ(X, X′) para todo a ∈R.
+Supongamos que existe x0 ∈X tal que x0 /∈Φ−1(−∞, a]. Claramente Φ−1(−∞, a] es cerrado
+en X y convexo.
+Además, {x0} ∩Φ−1(−∞, a] = ∅, entonces por el teorema de Hahn-Banach (Teorema 1.2),
+existe un Hiperplano cerrado que separa estrictamente a {x0} y Φ−1(−∞, a], es decir, existe
+f ∈X′ y α ∈R tal que
+f(y) < α < f(x0),
+∀y ∈Φ−1(−∞, a].
+(1.29)
+Consideremos el conjunto
+V = {x ∈X : f(x) > α} = f −1((α, ∞)).
+Claramente x0 ∈V y V es abierto en la topología débil σ(X, X′).
+Además, la desigualdad en (1.29) implica que
+V ∩Φ−1(−∞, a] = ∅,

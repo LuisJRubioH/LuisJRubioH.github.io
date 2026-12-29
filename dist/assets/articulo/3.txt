@@ -1,0 +1,50 @@
+x2 + y2 + z2 + w2 or x2 + y2 −z2. There are theorems that characterize all nonnegative
+integers that are of the form f(x1, x2, . . . , xt), for a given polynomial f(x1, x2, . . . , xt). Three
+well known theorems that are important for us are the following.
+Theorem 1. (Euler) A positive integer n is expressible as a sum of two squares if and only
+if each prime of the form 4k + 3 appears to an even exponent in the prime decomposition of
+n.
+Theorem 2. (Gauss-Legendre) A nonnegative integer is the sum of three squares if and only
+if it is not of the form 4a(8b + 7).
+Theorem 3. (Lagrange) Every nonnegative integer is expressible as the sum of four squares.
+A consequence of Lagrange’s theorem is that for t ≥4, the polynomial x2
+1+x2
+2+· · ·+x2
+t is
+surjective on n for all n ≥1. Thus, concerning sums of squares, we are interested in ﬁnding
+formulas for α(n) and descriptions of the sets An associated with the polynomials x2 + y2
+and x2 + y2 + z2.
+We prove that for a general polynomial f(x1, x2, . . . , xt), the sizes α(n) deﬁne a multi-
+plicative function. Therefore, for determining α(n) for all n, it suﬃces to determine α(pn)
+for any prime number p and n ≥1. This makes us focus on studying the sets Apn, where p
+is a prime number and n ≥1.
+In the case of polynomials of the form c1xk
+1 + c2xk
+2 + · · · + ctxk
+t , we prove some structural
+results that will permit us to ﬁnd recurrence formulas for α(pn), for a given prime p and
+n ≥1. Then, we apply these results to ﬁnd explicit formulas for α(pn), where α is the
+function associated with one of the polynomials x2 + y2, x2 −y2, and x2 + y2 + z2. With this
+method, we deduce some of the results related to x2 + y2 proved in [3].
+The polynomials x2 −y2 and x2 + y2 + z2 share the following property: if n = 2sm where
+s ≥0 and m is odd, then α(n) = α(2s)m.
+In the case of x2 −y2, we show that α(2) = 2 and α(2s) = 3·2s−2 for s ≥2. In particular,
+x2 −y2 is surjective on n if and only if n ̸≡0 (mod 4).
+For the polynomial x2 + y2 + z2, we ﬁnd the explicit formula
+α(2s) =
+(
+1
+3(5 · 2s−1 + 1),
+if s is odd;
+2
+3(5 · 2s−2 + 1),
+if s is even.
+It follows, from this formula, that x2 +y2 +z2 is surjective on n if and only if n ̸≡0 (mod 8).
+2
+The multiplicative family associated with a polyno-
+mial
+For an arbitrary family of nonempty sets {An}n∈Z+, where An ⊆In for all n, we deﬁne
+the function α : Z+ →Z+ associated with {An}n by α(n) = |An| for all n. Note that
+α(1) = 1. The ﬁrst thing we do is to deﬁne suitable conditions on the family {An}n so that
+the associated function α is multiplicative.
+3

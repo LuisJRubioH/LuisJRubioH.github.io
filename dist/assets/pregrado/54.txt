@@ -1,0 +1,118 @@
+44
+Capítulo 2. El método variacional
+ii) Sea v ∈H1
+0[a, b] tal que ∥v∥= 1. Tomando
+λ =
+Z b
+a
+v3,
+tenemos que,
+Φ(ρv)
+=
+1
+2
+Z b
+a
+|(ρv)′|2 −1
+3
+Z b
+a
+(ρv)3
+=
+1
+2ρ2
+Z b
+a
+|v′|2 −1
+3ρ3
+Z b
+a
+v3
+=
+1
+2ρ2∥v∥2
+H1 −1
+3ρ3λ
+=
+1
+2ρ2 −1
+3ρ3λ
+Note que Φ(ρv) →−∞cuando ρ →∞. Luego, existe ρ0 tal que Φ(ρ0v) ≤0.
+Lema 2.24. El funcional Φ de nido en (2.32) satisface las condiciones de Palais-Smale.
+Demostración. Considere {un} ⊂H1
+0[a, b] tal que
+|Φ(un)| =
+
+1
+2
+Z b
+a
+|u′
+n|2 −1
+3
+Z b
+a
+u3
+n
+     ≤C,
+(2.36)
+y
+|⟨∇Φ(un), v⟩H1| =
+
+Z b
+a
+u′
+nv′ −
+Z b
+a
+u2
+nv
+     ≤εn∥v∥H1;
+∀v ∈H1
+0[a, b],
+(2.37)
+donde εn →0, cuando n →∞.
+Si tomamos v = un y reemplazando en (2.37) entonces
+
+Z b
+a
+|u′
+n|2 −
+Z b
+a
+u3
+n
+     ≤εn∥un∥H1.
+(2.38)
+veamos que ∥un∥es acotado. En efecto,
+Φ′(un)un =
+Z b
+a
+|u′
+n|2 −
+Z b
+a
+u3
+n.
+Equivalentemente
+Z b
+a
+|u′
+n|2 = Φ′(un)un +
+Z b
+a
+u3
+n.
+(2.39)
+Como
+Φ(un) = 1
+2
+Z b
+a
+|u′
+n|2 −1
+3
+Z b
+a
+u3
+n.

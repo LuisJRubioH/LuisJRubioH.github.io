@@ -1,0 +1,75 @@
+24
+Capítulo 2. El método variacional
+con las siguientes condiciones sobre los coe cientes:
+p ∈C1[a, b], q ∈C[a, b]; p(t) > 0, q(t) ≥0 ∀t ∈[a, b].
+Paso 1. La idea es asociar a la ecuación diferencial en (2.1) un funcional apropiado. De
+esta forma reduciremos el problema de encontrar solución para la ecuación diferencial, al
+problema de encontrar puntos críticos para el funcional.
+Consideremos v ∈C1
+0[a, b]. Luego
+(Lu)v = fv,
+reemplazando la ecuación (2.2) en la última igualdad
+−(pu′)′v + quv = fv,
+integrando obtenemos
+−
+Z b
+a
+(pu′)′ v +
+Z b
+a
+quv =
+Z b
+a
+fv.
+(2.3)
+Luego, integrando por partes la ecuación (2.3) y usando v(a) = v(b) = 0
+Z b
+a
+pu′v′ +
+Z b
+a
+quv =
+Z b
+a
+fv,
+∀v ∈C1
+0[a, b].
+(2.4)
+De nición 2.1 (Solución Débil). Una función u0 ∈C1
+0[a, b] es una solución débil de (2.1) si
+satisface la igualdad en la ecuación (2.4).
+De nición 2.2 (Solución Clásica). Una solución clásica o fuerte del problema (2.1), es una
+función de clase C2[a, b] que satisface la ecuación (2.1) en el sentido usual.
+Observación 2.1. Es claro que una solución clásica de (2.1) es también una solución débil.
+Finalmente asociamos al problema (2.1) el funcional Φ : C1
+0[a, b] −→R, dado por:
+Φ(v) = 1
+2
+Z b
+a
+p|v′|2 + 1
+2
+Z b
+a
+qv2 −
+Z b
+a
+fv,
+∀v ∈C1
+0[a, b].
+(2.5)
+Observación 2.2. Inicialmente el funcional Φ esta de nido en el espacio C1
+0[a, b]; sin embar-
+go, más adelante es necesario cambiar C1
+0[a, b] por el espacio H1
+0[a, b], las razones de dicho
+cambio serán expuestas en el momento oportuno.
+Paso 2. La idea ahora, es garantizar las condiciones necesarias para utilizar el Teorema 1.43
+(Teorema A), y minimizar al funcional Φ.
+Lema 2.3. El funcional Φ de nido en la ecuación (2.5) es acotado inferiormente.
+Demostración. Sea
+p0 = m´ın
+ 1
+2p(t) : t ∈[a, b]
+
+> 0.

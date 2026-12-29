@@ -1,0 +1,32 @@
+16
+Capítulo 1. Espacios asimétricos
+Note que xn
+f→0. Sin embargo, {xn} no es f-Cauchy.
+1.3.
+Completitud y compacidad
+Como ya se había mencionado, la falta de simetría en la definición de distancia
+asimétrica causa muchos problemas, principalmente relacionados con la completitud,
+la compacidad y la acotación total en tales espacios. Vale la pena señalar que, en com-
+paración con el caso clásico, la compacidad y la compacidad secuencial no siempre
+coinciden en estos espacios. Además, la relación con las sucesiones de Cauchy propor-
+ciona varios tipos de completitud en espacios asimétricos, cada uno con sus ventajas
+y desventajas. El objetivo de esta sección es presentar estas nociones de completitud,
+así como las relaciones existentes entre acotación total, completitud y compacidad en
+este nuevo contexto.
+Definición 1.4 (Collins, J. and Zimmer, J. [4]). Sea (X, d) un espacio asimétrico.
+Un conjunto K ⊂X es f-compacto si todo cubrimiento abierto de K en τ + tiene un
+subcubrimiento finito. Diremos que K es relativamente f-compacto si cl+(K) es
+compacto, donde cl+ denota la clausura respecto a τ +.
+Una definición análoga se tiene para la b-compacidad y la b-compacidad relativa.
+Otra definición importante en espacios asimétricos es la de compacidad secuencial,
+Definición 1.5 ([4]). Sea (X, d) un espacio asimétrico. Diremos que K ⊂X es f-
+compacto secuencialmente si toda sucesión tiene una subsucesión f-convergente
+con límite en K.
+Una definición análoga se tiene para la b-compacidad secuencial.
+Proposición 1.8 (Collins, J. and Zimmer, J. [4]). Si X es f-compacto, entonces X
+es f-compacto secuencialmente.
+La demostración de la Proposición 1.8 es análoga al caso simétrico.
+Sabemos que en el caso clásico es muy importante contar con la completitud, de
+modo que veremos como se define completitud en espacios asimétricos.
+Definición 1.6 (Collins, J. and Zimmer, J. [4]). Un espacio asimétrico (X, d) se dice
+ser f-completo, si toda sucesión de f-Cauchy es f-convergente en X.

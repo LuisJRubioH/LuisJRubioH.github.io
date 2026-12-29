@@ -1,0 +1,26 @@
+3
+Capítulo 1
+Espacios asimétricos
+En este capítulo daremos una introducción a los espacios asimétricos, los cuales
+denotaremos por (X, d), donde d denotará a una distancia asimétrica, es decir, una
+función distancia que no satisface el axioma de simetría. Además, incluimos defini-
+ciones básicas y varios resultados fundamentales para el desarrollo de éste trabajo, y
+algunas similitudes y diferencias que existen entre los espacios a estudiar y los espacios
+métricos. Dado que los espacios asimétricos son ejemplos de espacios bitopológicos, se
+analizarán las topologías inducidas en estos espacios. También, temas como sucesio-
+nes, compacidad y completez, son presentados ya que son las bases para los resultados
+del Capítulo 3.
+Definición 1.1 (Cobzaş, Ş, [3]). Una distancia asimétrica en un conjunto X no
+vacío, es una función d : X × X →[0, +∞) que satisface las siguientes condiciones:
+i) d(x, y) ≥0, para todo x, y ∈X.
+ii) d(x, y) = d(y, x) = 0 si, y sólo si, x = y.
+iii) d(x, z) ≤d(x, y) + d(y, z), para todo x, y, z ∈X.
+En este caso, el par (X, d) es llamado un espacio asimétrico.
+La no simetría implica que, en general, d(x, y) ̸= d(y, x). Aunque, se puede definir
+una métrica sobre X, como sigue:
+dm(x, y) = m´ax {d(x, y), d(y, x)}
+(1.1)
+1.1.
+Topología de un espacio asimétrico
+En esta sección, veremos que sobre un espacio asimétrico (X, d), se pueden definir
+dos topologías τ + y τ −, entonces se dice que el espacio X es un espacio bitopológico

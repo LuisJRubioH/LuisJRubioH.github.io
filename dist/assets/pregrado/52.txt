@@ -1,0 +1,116 @@
+42
+Capítulo 2. El método variacional
+Considere u ∈H1
+0[a, b], {un} ⊆H1
+0[a, b] tal que un −→u en H1
+0[a, b], cuando n −→∞.
+Veamos que Φ(un)v −→Φ(u)v, cuando n −→∞.
+Por la desigualdad de Wirtinger para funciones de H1
+0[a, b] (Observación 1.12)
+Z b
+a
+|u′|2 ≥C
+Z b
+a
+u2,
+∀u ∈H1
+0[a, b].
+Tenemos
+∥un −u∥L2 ≤
+1
+√
+C
+∥un −u∥H1.
+De lo anterior se sigue que un −→u en L2[a, b], cuando n −→∞.
+Como un −→u en H1
+0[a, b] y en L2[a, b], entonces ∥un + u∥H1 y ∥un + u∥L2 son acotadas.
+Así, para v ∈H1
+0[a, b]  jo, tenemos
+i) Φ(un)v =
+Z b
+a
+u′
+nv′ −
+Z b
+a
+u2
+nv
+ii) Φ(u)v =
+Z b
+a
+u′v′ −
+Z b
+a
+u2v,
+Luego,
+
+Z b
+a
+u′
+nv′ −
+Z b
+a
+u′v′
+
+=
+
+Z b
+a
+(u′
+n −u′) v′
+
+≤
+Z b
+a
+|(u′
+n −u′) v′|
+≤
+ Z b
+a
+|v′|2
+  1
+2  Z b
+a
+|u′
+n −u′|2
+  1
+2
+≤
+∥v∥H1∥un −u∥H1 −−−→
+n→∞0,
+y
+
+Z b
+a
+u2v −
+Z b
+a
+u2
+nv
+
+=
+
+Z b
+a
+ u2
+n −u2
+v
+
+≤
+Z b
+a
+|(un −u) (un + u) v|
+≤
+ Z b
+a
+|(un + u) v|2
+  1
+2  Z b
+a
+|(un −u)|2
+  1
+2
+≤
+∥(un + u) v∥L2∥un −u∥L2 −−−→
+n→∞0.
+Así, Φ(un)v −→Φ(u)v y de la Proposición 1.18 se sigue que Φ es de clase C1.

@@ -1,0 +1,30 @@
+24
+Capítulo 2. Análisis funcional asimétrico
+iv) Sean (x, y) ∈R2 y (w, z) ∈R2. Luego,
+∥(x, y) + (w, z)| = ∥(x + w, y + z)|
+= m´ax {0, y + z −(x + w), y + z + x + w}
+= m´ax {0, y + z −x −w, y + z + x + w}
+= m´ax {0, (y −x) + (z −w), (y + x) + (z + w)}
+≤m´ax {0, y −x, y + x} + m´ax {0, z −w, z + w}
+≤∥(x, y)| + ∥(w, z)|.
+En un espacio normado asimétrico (X, ∥· |), se caracterizan las bolas como
+Bρ(x, r) = {y ∈X : ∥y −x| < r} ,
+bola abierta hacia adelante.
+Bρ(x, r) = {y ∈X : ∥x −y| < r} ,
+bola abierta hacia atrás.
+Bρ(x, r) = {y ∈X : ∥y −x| ≤r} ,
+bola cerrada hacia adelante.
+Bρ(x, r) = {y ∈X : ∥x −y| ≤r} ,
+bola cerrada hacia atrás.
+En particular se definen el conjunto
+Bρ(0, ϵ) = {x ∈X : ∥x| < ϵ}
+(2.5)
+Las bolas Bρ(0, ϵ) definen un sistema fundamental de vecindades del cero, lo cual
+define un sistema fundamental de vecindades, para todo x ∈X, ya que Bρ(x, ϵ) =
+x + Bρ(0, ϵ).
+Definición 2.2 (Cobzaş, Ş, [3]). Diremos que el espacio (X, ∥· |) es f-Banach si es
+f-completo en la distancia asimétrica ρ inducida por la norma asimétrica.
+Similarmente, diremos que el espacio (X, ∥· |) es b-Banach si es b-completo en
+la distancia asimétrica inducida por la norma asimétrica.
+A continuación, veremos algunas definiciones relacionadas a operadores lineales en
+espacios asimétricos.

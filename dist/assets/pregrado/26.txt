@@ -1,0 +1,45 @@
+16
+Capítulo 1. Preliminares
+Nota. Recordar que un espacio de Banach X esta continuamente embebido en un espacio
+de Banach Y (X ,→Y ) si
+i) X ⊆Y
+ii) La inyección canónica i : X −→Y es un operador lineal continuo. Esto signi ca que
+existe una constante C > 0 tal que ∥i(u)∥Y ≤C∥u∥X, lo cual se escribe como
+∥u∥Y ≤C∥u∥X
+∀u ∈X.
+iii) X está compactamente embebido en Y si X está continuamente embebido en Y y
+la inyección canónica i es un operador compacto, es decir, i es lineal y para todo
+subconjunto M de X, la imagen i(M) es relativamente compacta, o lo que es lo mismo,
+la clausura i(M) es compacta.
+Corolario 1.36. La inclusión H1[a, b] ,→C[a, b] es una inyección continua.
+Demostración. La proposición anterior establece que la inclusión I es una función Lipschitz
+y por tanto continua.
+Observación 1.10. Este último resultado nos permite reducir un problema de convergencia
+en C[a, b] a un problema de convergencia en H1[a, b].
+De nición 1.37 (Equicontinuidad en H1[a, b]). Sea A ⊂H1
+0[a, b], A se dice equicontinuo si,
+para todo t0 ∈[a, b] y todo ϵ > 0 existe δ > 0 tal que
+t ∈[a, b], |t −t0| < δ ⇒|v(t) −v(t0)| < ϵ,
+∀v ∈A.
+Observación 1.11. Dado ϵ > 0 en la de nición 1.37, la elección de δ es la misma para todas
+la funciones v ∈A.
+Proposición 1.38. La inyección H1[a, b] ,→C[a, b] es compacta.
+Demostración. Consideremos A ⊂H1[a, b] acotado. Entonces existe k > 0 tal que
+∥u∥H ≤k
+∀u ∈A.
+Luego,
+|u(t0) −u(t)|
+≤
+∥u∥H|t −t0|
+1
+2
+≤
+k|t −t0|
+1
+2.
+Dado ϵ > 0, podemos escoger δ = ϵ2
+k2 y concluimos que A es equicontinuo. Luego, por el
+Teorema de Ascoli-Arzelá (Teorema 1.4) se sigue que el conjunto A visto como subconjunto
+de el espacio C[a, b] es relativamente compacto, esto es, toda subsucesión {un} ⊂A posee
+una subsucesión convergente en C[a, b].
+Por lo tanto, la inyección H1[a, b] ,→C[a, b] es compacta.

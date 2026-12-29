@@ -1,0 +1,43 @@
+Algunas notaciones y convenciones
+• ∥· ∥X denota la norma en el espacio X.
+• ∥· ∥∞denota la norma del máximo en el espacio X.
+• ⟨·, ·⟩X denota el producto interior en el espacio X.
+• X′ denota el dual topológico del espacio X.
+• A ,→B denota el embebimiento del espacio A en el espacio B.
+• σ(X, X′) denota la topológia débil de X.
+• C[a, b] = {u : [a, b] →R : u es una función continua}.
+• Ck[a, b] = {u : [a, b] →R : u tiene todas sus derivadas hasta el orden k continuas en [a, b]}.
+• Ck
+C[a, b] =
+
+u ∈Ck[a, b] : u tiene soporte compacto en [a, b], k ≥0
+
+.
+• C1
+0[a, b] = {u ∈C1[a, b] : u(a) = u(b) = 0}.
+• L1[a, b] =
+
+u : [a, b] →R :
+Z b
+a
+|u| < ∞
+
+.
+• Lp[a, b] = {u : [a, b] →R : u es medible en [a, b] y |u|p ∈L1[a, b]} ; 1 < p < ∞.
+• L∞[a, b] = {u : [a, b] →R : u es medible en [a, b] y existe C tal que |u(x)| ≤C c.t.p en [a, b]};
+con C una constante.
+• H1[a, b] =
+
+u ∈L2[a, b] : ∃v ∈L2[a, b] tal que
+Z b
+a
+vϕ = −
+Z b
+a
+uϕ′, ∀ϕ ∈C1
+C[a, b]
+
+.
+• H1
+0[a, b] = {u ∈H1[a, b] : u(a) = u(b) = 0}.
+vii

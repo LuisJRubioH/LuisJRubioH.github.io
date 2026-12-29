@@ -1,0 +1,25 @@
+22
+Capítulo 2
+Análisis funcional asimétrico
+En este capítulo daremos una introducción a los espacios normados asimétricos, los
+cuales denotaremos por (X, p), donde p simbolizará una norma asimétrica y usaremos
+∥· | para representar p cuando no sea motivo de confusiones. Además, se presentarán
+definiciones y resultados básicos del análisis funcional sobre espacios normados asimé-
+tricos, sus duales y sobre operadores lineales continuos que actúan entre ellos. En gran
+medida, los resultados y la teoría aquí presentada están fundamentados en el trabajo
+de [1], [3] y [10], entre otros.
+2.1.
+Espacios normados asimétricos
+La siguiente definición es una adaptación de la definición presentada en [3]
+Definición 2.1. Sea X un espacio vectorial real. Decimos que ∥· | : X →R es una
+norma asimétrica en X si cumple las siguientes condiciones:
+i) Para cada x ∈X, ∥x| ≥0.
+ii) Para cada x ∈X, ∥x| = ∥−x| = 0 si, y sólo si, x = 0.
+iii) Para cada λ ≥0 y cada x ∈X, ∥λx| = λ∥x|.
+iv) Para cada x, y ∈X, ∥x + y| ≤∥x| + ∥y|.
+En este caso, diremos que el par (X, ∥· |) es llamado un espacio normado asimé-
+trico.
+Se puede definir la norma asimétrica conjugada |x∥= ∥−x| y se define la norma
+simétrica
+∥x∥S = m´ax {∥x|, |x∥} .
+(2.1)

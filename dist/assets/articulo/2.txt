@@ -1,0 +1,39 @@
+where n is a positive integer and a is an integer. Since the congruence (1) has solution for a
+if and only if it has solution for a + qn for any integer q, we can assume that a belongs to a
+complete residue system modulo n. We will use the system of residues In = {0, 1, , . . . , n−1}.
+For any positive integer n, we set An to be the set of all a ∈In for which (1) has solution.
+We deﬁne α(n) = |An|, where |An| stands for the size of An. The following natural questions
+about the sets An and their sizes α(n) guide our work:
+1. Give explicit descriptions of An for all n.
+2. Find a formula for α(n).
+3. Determine or describe all the values of n such that α(n) = n. This is equivalent to
+determine if the polynomial f(x1, x2, . . . , xt) is surjective when it is considered as a
+map f : Zt
+n →Zn. When this map is surjective, we will say that f(x1, x2, . . . , xt) is
+surjective on n.
+Some results related to these questions with respect to the polynomials x2+y2 and x3+y3
+are found in [2, 3, 4].
+Harrington, Jones, and Lamarche [4] solved the problem of characterizing all positive
+integers n such that every element in the ring Zn can be represented as the sum of two
+squares in Zn, or, in our terms, that x2 + y2 is surjective on n. Such integers n are those
+satisfying the following two conditions:
+(i) n ̸≡0 (mod 4) and
+(ii) n ̸≡0 (mod p2) for any prime p ≡3 (mod 4) with n ≡0 (mod p).
+They also solved the problem of ﬁnding all positive integers n such that every element in
+Zn is expressible as a sum of two squares without allowing zero as a summand. We are
+interested in the case where zero is allowed as a summand because in that case the sizes
+α(n) deﬁne a multiplicative function.
+Burns [3] considered the general problem of representing elements of Zn as the sum of two
+squares. He determined the sizes of the sets Apn associated with x2 + y2 as follows: First, he
+gave explicit descriptions of the sets Apn, and then, found the size of Apn, that is, α(n). One
+key property Burns uses is that the numbers α(n) deﬁne a multiplicative function, which
+implies that for ﬁnding α(n) for all positive integers n, it suﬃces to ﬁnd α(pn) where p is
+prime and n ≥1.
+Explicit formulas for the numbers α(n) associated with the polynomial x3+y3 were found
+by Broughan [2]. Broughan considered the fraction δ(n) = α(n)/n instead of α(n). There is
+no explicit description of the sets Apn associated with x3 + y3, but some properties of δ(n)
+give, essentially, recursive formulas for ﬁnding δ(pn). Again, as in [3], the associated function
+α is multiplicative.
+For a general polynomial f(x1, x2, . . . , xt), if every nonnegative integer is of the form
+f(x1, x2, . . . , xt), then α(n) = n for every n ≥1. This is the case for some polynomials as
+2

@@ -1,0 +1,27 @@
+8
+Capítulo 1. Espacios asimétricos
+d(x, z) = α(z −x) = αz −αx = αz −αx + αy −αy
+= α(z −y) −αx + αy ≤α(z −y) −αx + αy + (1 + α)(x −y)
+= α(z −y) −αx + αy + x −y + αx −αy = α(z −y) + (x −y)
+= d(x, y) + d(y, z).
+Caso 3. Si y ≥z > x, entonces y > x, de donde se sigue
+d(x, z) = α(z −x) = αz −αx = αz −αx + αy −αy
+= α(y −x) + αz −αy ≤α(y −x) + αz −αy + (1 + α)(y −z)
+= α(y −x) + αz −αy + y −z + αy −αz = α(y −x) + (y −z)
+= d(x, y) + d(y, z).
+Caso 4. Si z > y > x, entonces z > x. Luego, para α > 0,
+d(x, z) = α(z −x) = α(z −x + y −y)
+= α((y −x) + (z −y)) = α(y −x) + α(z −y)
+= d(x, y) + d(y, z).
+Caso 5. Si x ≥z > y, entonces x > y. Luego, se sigue que
+d(x, z) = x −z = x −z + y −y = (x −y) + y −z
+≤(x −y) + y −z + (1 + α)(z −y)
+= (x −y) + y −z + z −y + α(z −y)
+= (x −y) + α(z −y)
+= d(x, y) + d(y, z).
+Caso 6. Si y > x ≥z, entonces y > z. Luego, se sigue que
+d(x, z) = x −z = x −z + y −y = (y −z) + x −y
+≤(y −z) + x −y + (1 + α)(y −x)
+= (y −z) + x −y + y −x + α(y −x)
+= α(y −x) + (y −z)
+= d(x, y) + d(y, z).

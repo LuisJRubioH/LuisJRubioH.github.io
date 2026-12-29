@@ -1,0 +1,37 @@
+3
+Sums and diﬀerences of squares
+In this section we apply our ideas to the polynomials x2 + y2, x2 + y2 + z2 and x2 −y2. In
+each case, we determine formulas for α(pn). We also show how to determine explicitly the
+sets Apn and answer the question about determining all n such that the given polynomial is
+surjective on n.
+3.1
+The polynomial x2 + y2
+We consider the polynomial f(x, y) = x2 + y2 and its associated function α. By using our
+method, we obtain the results about the size of the sets Apn found in [3, 4].
+Lemma 19. For any prime number p, we have α(p) = p.
+Proof. Let us show that every element in Ip = {0, 1, . . . , p −1} is expressible as the sum of
+two squares modulo p. It is known that there are (p + 1)/2 elements in Ip that are squares
+modulo p. Then, for a given a ∈Ip, there are (p + 1)/2 elements in Ip that are expressible
+as a −x2 modulo p. Since 2(p + 1)/2 = p + 1 and Ip has p elements, there is an element in
+Ip that is expressible simultaneously as a −x2 and y2 modulo p, for some x, y ∈Ip. This
+implies that x2 + y2 ≡a (mod p).
+We now calculate α(2n) for all n ≥1. By Lemma 11, the prime 2 has exponent 1 in
+x2 + y2.
+An easy computation gives us the following:
+A2 = {0, 1}, A4 = {0, 1, 2}, A8 = {0, 1, 2, 4, 5}.
+and
+A4(2) = {0, 1, 2, 3}, A8(4) = {0, 1, 2, 4, 5, 6}.
+Then, N4 = {3} and N8 = {6}, that is, n2 = 1 and n3 = 1. Now, by applying Corollary 14,
+for n odd we have
+α(2n) = 2n−1α(2) −2n−1 −1
+22 −1 (2 + 1)
+= 2n −(2n−1 −1)
+= 2n−1 + 1,
+and for n even
+α(2n) = 2n−1α(2) −2n−1 −2
+22 −1 (2 + 1) −1
+= 2n −(2n−1 −2) −1
+= 2n−1 + 1.
+Therefore, for all n ≥1
+α(2n) = 2n−1 + 1.
+12

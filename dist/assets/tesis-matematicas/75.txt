@@ -1,0 +1,37 @@
+Bibliografía
+65
+[9]
+L. M. García-Raffi, S. Romaguera y E. Sanchez Perez. «The Goldstine Theo-
+rem for asymmetric normed linear spaces». En: Topology and Its Applications -
+TOPOL APPL 156 (ago. de 2009). doi: 10.1016/j.topol.2009.06.001.
+[10]
+L. M. García-Raffi, S. Romaguera y Enrique Sanchez Perez. «Weak topologies
+on asymmetric normed linear spaces and non-asymptotic criteria in the theory
+of complexity analysis of algorithms». En: Journal of Analysis and Applications
+2 (ene. de 2004).
+[11]
+K. Goebel y W.A Kirk. Topics in Metric Fixed Point Theory. Cambridge Uni-
+versity Press, 1990.
+[12]
+J. C. Kelly. «Bitopological Spaces». En: The Proceedings of the London Mathe-
+matical Society 3.13 (1962), págs. 71-89. doi: 10.1112/plms/s3-13.1.71.
+[13]
+S. Khorshidvandpour, M. Mosaffa y S. M. Mousavi. «Some fixed point theorems
+in asymmetric metric spaces». En: Scientia Magna 9.2 (2013), págs. 13-17.
+[14]
+Z. H. Pehlivan S. y Toyganözü. «Some Results on Exhaustiveness in Asym-
+metric Metric Spaces». En: Filomat 29.1 (2015), págs. 183-192. doi: 10.2298/
+FIL1501183T.
+[15]
+S. Secelean N. Mathew y D. Wardowski. «New fixed point results in quasime-
+tric spaces and applications in fractals theory.» En: Advances in Differential
+Equations 2019.177 (2019), págs. 1-23. doi: 10.1186/s13662-019-2119-z.
+[16]
+A. Vivero Luis. «Espacios Normados Asimétricos». Tesis doct. Universidad Tec-
+nológica de la Mixteca, 2013. url: http://jupiter.utm.mx/~tesis_dig/
+12106.pdf.
+[17]
+W. A. Wilson. «On Quasi-Metric Spaces.» En: American Journal of Mathema-
+tics 53.3 (1931), págs. 675-684. doi: 10.2307/2371174.
+[18]
+K. Yosida. Functional Analysis. Springer-Verlag, 1980.

@@ -80,11 +80,9 @@ MathJax 3.2.2 se carga únicamente en la ficha matemática desde jsDelivr. El re
 
 ## Biblioteca académica y privacidad
 
-Las fichas están en `content/trabajo-pregrado.html` e `investigacion-academica.html`. `content/documents.json` es la lista cerrada de documentos consultables; `lector.html?doc=pregrado` y `lector.html?doc=maestria` son las rutas del visor. El parámetro no acepta URLs arbitrarias.
+El catálogo cerrado de `content/documents.json` admite pregrado, maestria, articulo y lms-parcial. El lector carga imágenes WebP y texto por página desde `dist/assets/`. No sirve los PDF de estos trabajos. Los archivos visibles siguen siendo públicos y se pueden copiar.
 
-`dist/reader.mjs` y `reader.css` son fuentes estáticas. PDF.js 6.5.438 se carga al pulsar «Iniciar lectura», nunca desde la portada. Se usa un worker local, canvas, capa de texto y texto extraído complementario. El índice de lectura se transcribe del documento con números de página física; no se alteran los originales. No hay controles de descarga ni impresión, sin prometer impedir recuperar un PDF público.
-
-`content/document-integrity.json` fija las huellas de los dos PDF autorizados; `restricted-hashes.json` impide desplegar los originales restringidos. Antes de añadir otro documento debe revisarse su contenido y autorización: una huella no detecta todas las transformaciones o filtraciones posibles. La investigación colaborativa actual ofrece su ficha general y un fragmento autorizado: la página física 12, almacenada como PDF independiente de una página. Cualquier ampliación requiere una nueva autorización. No usar CSS para esconder páginas.
+La investigación colaborativa solo incluye la página física 12 autorizada. Para cada obra, `content/document-integrity.json` registra el SHA-256 de la concatenación de los hashes SHA-256 binarios de cada imagen y texto, en ese orden y por número de página ascendente. Las miniaturas se comprueban aparte de la secuencia de lectura.
 
 `dist/vendor/` contiene PDF.js 6.5.438 y MathJax 3.2.2 con sus licencias, correspondientes a las versiones exactas de package-lock.json. Son recursos locales versionados; GitHub Actions no necesita descargarlos. MathJax se solicita solo desde las tres fichas matemáticas. Revisar las versiones y volver a probar los visores al actualizar proveedores.
 

@@ -1,0 +1,148 @@
+1.3. La desigualdad de Wirtinger
+7
+Ahora, es fácil ver que v′ es una función par de período 2l .
+Así, v′(t) es igual a su serie de cosenos
+v′(t) = a2
+0
+2 +
+∞
+X
+n=1
+ancos
+ nπt
+l
+
+,
+(1.10)
+donde,
+an = 2
+l
+Z l
+0
+v′(t)cos
+ nπt
+l
+
+dt.
+(1.11)
+Luego, de la identidad de Parseval se sigue
+a2
+0
+2 +
+∞
+X
+n=1
+a2
+n = 2
+l
+Z l
+0
+|v′|2.
+(1.12)
+Integrando por parte a la ecuación (1.11), tenemos
+an
+=
+2
+l
+ nπ
+l
+Z l
+0
+v(t)sen
+ nπt
+l
+
+= nπ
+l
+ 2
+l
+Z l
+0
+v(t)sen
+ nπt
+l
+
+= nπ
+l bn,
+de la ecuación (1.9) se sigue
+2
+l
+Z l
+0
+|v′|2 = a2
+0
+2 +
+∞
+X
+n=1
+a2
+n,
+entonces
+2
+l
+Z l
+0
+|v′|2 ≥
+∞
+X
+n=1
+a2
+n =
+∞
+X
+n=1
+ nπ
+l bn
+ 2
+= π2
+l2
+∞
+X
+n=1
+n2b2
+n.
+Como
+n2b2
+n ≥b2
+n,
+∀n ∈N.
+Entonces, usando la ecuación (1.9) tenemos
+2
+l
+Z l
+0
+|v′|2 ≥π2
+l2
+∞
+X
+n=1
+n2b2
+n ≥π2
+l2
+∞
+X
+n=1
+b2
+n = π2
+l2
+ 2
+l
+Z l
+0
+|v|2
+
+.
+Así,
+Z l
+0
+|v′|2 ≥π2
+l2
+Z l
+0
+|v|2.
+(1.13)
+C puede ser tomado como π2
+l2 .
+Para ver que se trata de la menor constante, tome v(t) = sen(πt
+l ), para el cual se obtiene la
+igualdad en la ecuación (1.13).

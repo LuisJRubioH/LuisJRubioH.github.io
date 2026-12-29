@@ -1,0 +1,69 @@
+2.2. Problema sublineal
+37
+Donde C es una constante positiva procedente de la desigualdad de Wirtinger. Lo que muestra
+que Φ es acotado inferiormente.
+Observación 2.8. De la desigualdad en (2.25) se sigue que
+Φ(u) −→∞, cuando ∥u∥H1 −→∞.
+Así, para algún r > 0 se tiene que
+´ınf
+H1
+0
+Φ = ´ınf{Φ(u) ∈H1
+0[a, b] : ∥u∥H1 ≤r}.
+Luego, podemos restringir al funcional Φ a la bola Br de nida como:
+Br = {u ∈H1
+0[a, b] : ∥u∥H1 ≤r},
+(2.27)
+la cual es compacta con la topología débil de H1
+0[a, b].
+Lema 2.16. El funcional Φ de nido en (2.19) es semicontinuo inferiormente en la topología
+débil de H1
+0[a, b].
+Demostración. Podemos escribir al funcional Φ asociado al problema (2.15) como:
+Φ(u) = ϕ(u) −ψ(u),
+∀u ∈H1
+0[a, b],
+donde ϕ(u) es el funcional asociado al problema (2.1) y ψ(u) =
+Z b
+a
+F(t, u).
+Por el Lema 2.6 se tiene que ϕ(u) es semicontinuo inferiormente en la topología débil de
+H1
+0[a, b].
+Para mostrar que ψ(u) es semicontinua inferiormente en la topología débil de H1
+0[a, b], tome
+u ∈H1
+0[a, b] y {un} ⊂H1
+0[a, b] tal que un ⇀u.
+Así toda subsucesión wn de un converge débilmente a u en H1
+0[a, b].
+Por la convergencia débil de wn, ella misma es acotada. La proposición 1.38 establece que
+la inyección H1
+0[a, b] ,→C[a, b] es compacta, entonces existe una subsucesión wnj de wn que
+converge a u en C[a, b].
+Como F(t, u(t)) es Lipschitz tenemos que F(t, wnj(t)) −→F(t, u(t)), de modo que
+Z b
+a
+F(t, wnj(t)) −→
+Z b
+a
+F(t, u(t))
+Así, toda subsucesión de
+Z b
+a
+F(t, un(t)) posee una subsucesión
+Z b
+a
+F(t, wn(t)) que posee una
+subsucesión que converge a
+Z b
+a
+F(t, u(t)), lo que implica que
+Z b
+a
+F(t, unj(t)) −→
+Z b
+a
+F(t, u(t)).
+Por lo tanto, Φ es s.c.i en la topología débil de H1
+0[a, b].

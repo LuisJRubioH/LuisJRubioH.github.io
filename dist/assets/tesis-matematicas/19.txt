@@ -1,0 +1,70 @@
+1.1. Topología de un espacio asimétrico
+9
+Note que si α ̸= 1, entonces d(x, y) ̸= d(y, x) para x ̸= y. Así, hemos mostrado que
+d es una distancia asimétrica y (R, d) es un espacio asimétrico. Más aún, se puede
+verificar que ambas topologías τ + y τ −coinciden con la topología usual en R.
+La distancias asimétrica del Ejemplo 1.1.1 se puede genealizar considerando una
+función creciente f : R →R, con α > 0 y tomando
+d(x, y) =
+
+
+
+
+
+f(x) −f(y),
+si
+x ≥y;
+α (f(y) −f(x)) ,
+si
+x < y.
+Se puede demostrar que si f es continua, también se tiene que τ + y τ −son la topología
+usual en R.
+Ejemplo 1.1.2 (Secelean, N. et al, [15]). Considere d : R × R →[0, ∞) definida por
+d(x, y) =
+
+
+
+
+
+ey −ex,
+si
+y ≥x;
+e−y −e−x,
+si
+y < x.
+ambas τ + y τ −son la topología usual en R.
+En el siguiente ejemplo, se define a d, la cual es llamada la distancia asimétrica de
+Sorgenfrey
+Ejemplo 1.1.3 (Collins, J. and Zimmer, J. [4]). Considere d : R×R →[0, ∞) definida
+por
+d(x, y) =
+
+
+
+
+
+y −x,
+si
+y ≥x;
+1,
+si
+y < x.
+(1.2)
+Note que (R, d) es un espacio asimétrico, en este caso τ + es la topología de límite
+inferior y τ −es la topología de límite superior, es decir, B−(x, ϵ) = [x, x + ϵ) y
+B+(x, ϵ) = (x −ϵ, x], siempre que ϵ ≤1.
+Finalmente, presentamos un ejemplo, donde se puede dar el caso en el que x ̸= y,
+con d(x, y) > 0 y d(y, x) = 0.
+Ejemplo 1.1.4. Considere d : R × R →[0, ∞) definida por
+d(x, y) =
+
+
+
+
+
+y −x,
+si
+y > x;
+0,
+si
+y ≤x.

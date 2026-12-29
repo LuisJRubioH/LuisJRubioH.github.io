@@ -1,0 +1,120 @@
+2.1. Problema lineal
+27
+donde, ˆp = m´ax {p(t) : t ∈[a.b]}
+
+Z b
+a
+qv2
+n −
+Z b
+a
+qv2
+     =
+
+Z b
+a
+q
+ v2
+n −v2
+=
+
+Z b
+a
+q (vn + v) (vn −v)
+
+≤
+ Z b
+a
+q2|vn + v|2
+  1
+2  Z b
+a
+|vn −v|2
+  1
+2
+≤
+ˆq ∥vn + v∥L2 ∥vn −v∥L2 −−−→
+n→∞0,
+donde, ˆq = m´ax {q(t) : t ∈[a.b]}
+
+Z b
+a
+fvn −
+Z b
+a
+fv
+
+=
+
+Z b
+a
+f (vn −v)
+
+≤
+ Z b
+a
+|f|2
+  1
+2  Z b
+a
+|vn −v|2
+  1
+2
+≤
+∥f∥L2 ∥vn −v∥L2 −−−→
+n→∞0.
+Lo anterior muestra que Φ(vn) −→Φ(v). Por lo tanto, el funcional Φ es continuo en X.
+Antes de continuar tengamos en cuenta la siguiente observación:
+Observación 2.4. La desigualdad en la ecuación (2.6)
+Φ(v)
+≥
+p0
+Z b
+a
+|v′|2 −
+ 1
+c
+Z b
+a
+f 2
+  1
+2  Z b
+a
+|v′|2
+  1
+2
+=
+p0∥v∥2
+X −
+ 1
+c
+Z b
+a
+f 2
+  1
+2
+∥v∥X,
+∀v ∈C1
+0[a, b],
+implica que Φ(v) −→∞cuando ∥v∥X −→∞. Por lo tanto, existe r > 0 tal que
+´ınf
+X Φ = ´ınf {Φ(v) : v ∈X, ∥v∥X ≤r} ,
+donde X = C1
+0[a, b].
+De modo que, podemos restringir al funcional Φ a la bola
+Br = {v ∈X : ∥v∥X ≤r} .
+Note que no podemos aplicar el Teorema A al funcional Φ|Br, pues Br ⊂X no es un conjunto
+compacto; una de las razones de dicha falta de compacidad es que el espacio X = C1
+0[a, b] no
+es completo.
+Con el  n de evitar este problema, surge la idea de completar el espacio C1
+0[a, b] unido con
+la norma (2.9).
+Luego, esto es posible gracias a la observación 1.7. Así, podemos escribir a la bola Br como
+sigue
+Br =
+
+v ∈H1
+0[a, b] : ∥v∥H1 ≤r
+
+.

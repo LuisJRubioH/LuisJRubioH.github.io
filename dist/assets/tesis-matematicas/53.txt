@@ -1,0 +1,76 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+43
+Figura 3.1: Relación entre la familia de aplicaciones no-expansivas
+en espacios asimétricos
+Considere T : X →X definida por Tx = 1
+2x. Luego, considerando el caso y ≥x se
+tiene que
+d(Tx, Ty) = d
+ x
+2, y
+2
+
+= y
+2 −x
+2 = 1
+2(y −x) = 1
+2d(x, y).
+Ahora, consideremos el caso x > y, entonces
+d(Tx, Ty) = d
+ x
+2, y
+2
+
+= 1
+4
+ x
+2 −y
+2
+
+= 1
+4
+ 1
+2(x −y)
+
+= 1
+2
+ 1
+4(x −y)
+
+= 1
+2d(x, y).
+Por lo tanto, T es una contracción hacia adelante.
+Ahora considere x0 = 2−2α, y0 = 2−α con 0 < α < 1. Note que y ≥x, de modo
+que
+d(Tx0, Ty0) = d
+ 2−2α
+2
+, 2−α
+2
+
+= 2−α
+2
+−2−2α
+2
+= 1
+2
+ 2−α −2−2α
+.
+Por otra parte, tenemos que
+d(y0, x0) = 1
+4(y0, x0) = 1
+4
+ 2−α −2−2α
+.
+Luego, si 0 < λ < 1, se tiene que
+d(Tx0, Ty0) = 1
+2
+ 2−α −2−2α
+> 1
+4
+ 2−α −2−2α
+> λ
+4
+ 2−α −2−2α
+= λd(y, x).
+Lo que muestra que T no es una contracción hacia atrás.

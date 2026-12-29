@@ -1,0 +1,121 @@
+1.4. El espacio H1[a, b]
+11
+(iii) Sean u1, u2 ∈H1[a, b],
+⟨u1, u2⟩=
+Z b
+a
+u′
+1u′
+2 +
+Z b
+a
+u1u2 =
+ Z b
+a
+u′
+2u′
+1 +
+Z b
+a
+u2u1
+
+= ⟨u2, u1⟩.
+(iv) Sea u1 ∈H1[a, b],
+⟨u1, u1⟩=
+Z b
+a
+u′
+1u′
+1 +
+Z b
+a
+u1u1 =
+Z b
+a
+(u′
+1)2 +
+Z b
+a
+u2
+1.
+Como (u′
+1)2 ≥0 y (u1)2 ≥0,
+Z b
+a
+(u′
+1)2 ≥0
+y
+Z b
+a
+u2
+1 ≥0.
+⟨u1, u1⟩= 0
+⇔
+Z b
+a
+u′
+1u′
+1 +
+Z b
+a
+u1u1 = 0 ⇔
+Z b
+a
+(u′
+1)2 +
+Z b
+a
+u2
+1 = 0 ⇔u ≡0 en c.t.p.
+Recordemos que las funciones de H1[a, b] están de nidas en casi toda parte (c.t.p), es
+decir, están de nidas excepto en un conjunto de medida cero. Por lo tanto, u = 0 en
+H1[a, b].
+Veamos que H1[a, b] es completo con la norma (1.22). Sea {un} ⊂H1[a, b] una sucesión de
+Cauchy. Luego, dado ϵ > 0, existe n0 ∈N tal que
+∥um −un∥H < ϵ,
+∀m, n > n0.
+Así, si m, n > n0, entonces
+ Z b
+a
+|um −un|
+  1
+2
+≤
+ Z b
+a
+|u′
+m −u′
+n|2 +
+Z b
+a
+|um −un|2
+  1
+2
+= ∥um −un∥H < ϵ.
+Como ∥um −un∥L2 =
+ Z b
+a
+|um −un|
+  1
+2
+, entonces
+∥um −un∥L2 < ϵ,
+∀m, n > n0.
+Lo que implica que {un} ⊂L2[a, b] es de Cauchy en L2[a, b].
+Análogamente, si {u′
+n} ⊂L2[a, b] es una sucesión de Cauchy en L2[a, b]. Como L2[a, b] es
+completo, existen u, v ∈L2[a, b] tales que
+un −→u
+y
+u′
+n −→v, en L2[a, b].
+Dado que
+Z b
+a
+unϕ′ = −
+Z b
+a
+u′
+nϕ,
+∀ϕ ∈C1
+C[a, b] ∀n ∈N,

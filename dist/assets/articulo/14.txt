@@ -1,0 +1,63 @@
+An explicit formula for α(pn) is
+α(pn) =
+(
+p
+p+1(pn + 1),
+if n is odd;
+1
+p+1(pn+1 + 1),
+if n is even.
+Proof. It only remains to prove that {jp : 0 < j < p} ⊆Np2, that is, jp /∈Ap2 if 0 < j < p.
+By contradiction, assume that jp ∈Ap2. Then, there are integers m1, m2 and w such that
+m2
+1 +m2
+2 = jp+wp2. This implies that p divides m2
+1 +m2
+2, and by Theorem 1, p appears with
+even exponent in the prime decomposition of m2
+1 + m2
+2. In particular, p2 divides m2
+1 + m2
+2,
+and the equation m2
+1 + m2
+2 = jp + wp2 implies that p divides j, a contradiction. This proves
+that Np2 = {jp : 0 < j < p}.
+We have n2 = p −1 and n3 = 0. By Proposition 13, we obtain a recurrence formula for
+α(pn)
+α(pn) =
+(
+pα(pn−1),
+if n is odd;
+pα(pn−1) −p + 1,
+if n is even.
+Note that α(p0) = 1. Then, it is easy to deduce the explicit formula
+α(pn) =
+(
+p
+p+1(pn + 1),
+if n is odd;
+1
+p+1(pn+1 + 1),
+if n is even.
+Let p be a prime number such that p ≡3 (mod 4). We can give a description of the set
+Apn for n ≥1. By proceeding as in the case of A2n, we have Apn consists of all integers of
+the form
+a0 + a1 · p + a2 · p2 + · · · + an−1 · pn−1
+(8)
+where
+1. a0, a1, a2, . . . , an−1 ∈{0, 1, . . . , p −1},
+2. a0 + a1 · p + a2 · p2 + · · · + ai−1 · pi−1 ∈Api, i = 1, . . . , n −1.
+By induction on n, and using that Npn = p2Npn−2 for n > 3, Np2 = {jp : 0 < j < p} and
+Np3 = ∅, we obtain that
+Npn =
+(
+∅,
+if n > 1 is odd;
+{jpn−1 : 0 < j < p},
+if n is even.
+This implies that an element of the form (8) is in Apn if and only if its ﬁrst nonzero term
+has the form aipi with i even.
+Proposition 22. Let p be a prime such that p ≡1 (mod 4) and n be a positive integer.
+Then, Np2 = Np3 = ∅. Moreover, α(pn) = pn for all n ≥1.
+14

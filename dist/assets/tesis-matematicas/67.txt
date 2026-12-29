@@ -1,0 +1,34 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+57
+Afirmación 2. D es convexo. Sean p, q ∈D y r(t) = tp + (1 −t)q, con t ∈[0, 1].
+Entonces, para n ≥1,
+∥xn −r(t)| = ∥(txn + (1 −t)xn) −(tp + (1 −t)q) |
+= ∥t (xn −p) + (1 −t) (xn −q) |
+≤t∥xn −p| + (1 −t)∥xn −q|.
+Así, ∥xn −r(t)| ≤t∥xn −p| + (1 −t)∥xn −q|, para todo n ≥1.
+Tomando l´ım sup
+n→∞, se sigue
+l´ım sup
+n→∞∥xn −r(t)| ≤l´ım sup
+n→∞(t∥xn −p| + (1 −t)∥xn −q|)
+= t l´ım sup
+n→∞∥xn −p| + (1 −t) l´ım sup
+n→∞∥xn −q|
+= ts0 + (1 −t)s0 = s0.
+Afirmación 3. D es T-invariante. Sea a ∈T(D) arbitrario, entonces existe x ∈D
+tal que a = Tx. Sea n ≥1
+∥xn −a| = ∥xn −Tx| = ∥xn −Tx + Txn −Txn|
+≤∥xn −Txn| + ∥Txn −Tx|
+≤∥xn −Txn| + ∥xn −x|.
+Así, ∥xn −a| ≤∥xn −Txn| + ∥xn −x|, para todo n ≥1.
+Tomando l´ım sup
+n→∞, se sigue
+l´ım sup
+n→∞∥xn −a| ≤l´ım sup
+n→∞∥xn −Txn| + l´ım sup
+n→∞∥xn −x| ≤0 + s0 = s0.
+Así que Tx = a ∈D. Como a es arbitrario, entonces T(D) ⊆D.
+En conclusión, D ⊆K es no vacío, convexo, f-cerrado y T-invariante, lo que implica
+por la minimalidad de K, que D = K.
+Note que el mismos razonamiento es válido al cambiar y0 por otro y ∈K y se
+obtiene Dy = K, para todo y ∈K.

@@ -1,0 +1,37 @@
+2
+Capítulo 1. Preliminares
+Teorema 1.4 (Ascoli-Arzelà). Sean X un espacio métrico compacto y A ⊆C(X) un sub-
+conjunto acotado de C(X). Suponga que A es uniformemente equicontinuo, es decir
+∀ϵ > 0 ∃δ > 0 tal que si x1, x2 ∈X y d(x1, x2) < δ ⇒|f(x1) −f(x2)| < ϵ
+∀f ∈A.
+Entonces, la clausura de A en C(X) es compacta.
+Demostración. Véase [3], pág. 111.
+Teorema 1.5 (Teorema de representación de Riesz-Fréchet ). Sean H un espacio de Hilbert
+y H′ el dual (topológico) de H. Dado cualquier ϕ ∈H′ existe una única f ∈H tal que
+ϕ(u) = ⟨f, u⟩
+∀u ∈H.
+Además,
+∥ϕ∥H′ = ∥f∥H.
+Demostración. Véase [3], pág. 135.
+De nición 1.6. El operador lineal R : H′ −→H que envía ϕ a f es llamado el isomor smo
+de Riesz.
+De nición y algunas propiedades de la topología débil σ(E, E′)
+Sean E un espacio de Banach y E′ su espacio dual (topológico). Para f ∈E′, denotaremos
+por ϕf : E −→R al funcional lineal
+ϕf(x) = f(x).
+Cuando f se mueve a través de E′, obtenemos una colección (ϕf)f∈E′ de funcionales de E en
+R.
+De nición 1.7 (Topología débil). La Topología débil σ(E, E′) en E es la topología más
+gruesa (menos  na) asociada a la colección (ϕf)f∈E′, es decir, la menor topología en E con
+la menor cantidad de abiertos en la cual todas la funciones ϕf son continuas.
+Notación. Sea {xn} una sucesión en E
+Si xn converge a x en la topología débil σ(E, E′), diremos que xn converge débilmente a x y
+escribiremos
+xn ⇀x,
+lo que signi ca que existe x ∈E tal que para todo f ∈E′,
+l´ım
+n→∞f(xn) = f(x).
+Si xn converge a x en la topología de la norma, diremos que xn converge fuertemente a x y
+escribiremos
+xn →x,
+lo que signi ca que ∥xn −x∥E →0.

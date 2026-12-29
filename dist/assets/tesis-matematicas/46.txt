@@ -1,0 +1,47 @@
+36
+Capítulo 2. Análisis funcional asimétrico
+Por otra parte, de (2.37) se sigue que
+∥x −vm+1| = ∥x −(α1 + · · · + αk) vm+1|
+= ∥α1vn1 + · · · + αkvnk −(α1 + · · · + αk) vm+1|
+= ∥α1vn1 + · · · + αkvnk −α1vm+1 −· · · −αkvm+1|
+= ∥α1 (vn1 −vm+1) + · · · + αk (vnk −vm+1) |.
+Ahora, ya que todos los αi > 0, para i = 1, . . . , k, resulta que
+∥x −vm+1| ≤α1∥vn1 −vm+1| + · · · + αk∥vnk −vm+1|
+≤α1 (Diam{vn}) + · · · + αk (Diam{vn})
+= (α1 + · · · + αk) Diam{vn}
+= Diam{vn}.
+De lo anterior, tenemos que
+d (vm+1, Conv {v1, . . . , vm}) ≤∥x −vm+1| ≤Diam{vn},
+(2.38)
+ya que {vn} es diametral hacia adelante, entonces de la definición (2.15) parte (b) se
+sigue que
+l´ım
+m→∞∥x −vm+1| = Diam{vn},
+para
+m ≥nk.
+(2.39)
+Ahora, veamos que Diam (Conv{vn}) = Diam{vn}.
+Como {vn} ⊂Conv{vn}, entonces Diam{vn} ≤Diam (Conv{vn}). Demostremos
+la desigualdad contraria. Sean z, w ∈D = Conv{vn} arbitrarios, entonces
+z = α1vm1 + · · · + αkvmk
+con
+k
+X
+i=1
+αi = 1
+y
+αi > 0
+para
+i = 1, . . . , k,
+w = β1vn1 + · · · + βlvnl
+con
+k
+X
+i=1
+βi = 1
+y
+βi > 0
+para
+i = 1, . . . , k.
+Observe que,
+(α1 + · · · + αk) (β1 + · · · + βi) = (β1 + · · · + βl) (α1 + · · · + αk) = 1.

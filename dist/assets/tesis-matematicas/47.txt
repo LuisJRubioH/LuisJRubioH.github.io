@@ -1,0 +1,58 @@
+2.2. Estructura normal en espacios asimétricos
+37
+Luego,
+∥w −z| = ∥(α1 + · · · + αk) w −(β1 + · · · + βi) z|
+=
+
+l
+X
+j=1
+k
+X
+i=1
+αiβj
+ vnj −vmi
+
+
+≤
+l
+X
+j=1
+k
+X
+i=1
+αiβj∥vnj −vmi|
+≤Diam{vn}
+
+
+l
+X
+j=1
+k
+X
+i=1
+αiβj
+
+
+= Diam{vn}.
+De donde se sigue que
+Diam (Conv{vn}) =
+sup
+z,w∈Conv{vn}
+∥w −z| ≤Diam{vn}.
+Por lo tanto, hemos probado que
+Diam (Conv{vn}) = Diam{vn}.
+(2.40)
+De (2.29) y (2.40) se sigue que
+rf
+x(D) ≤Diam (Conv{vn}) = Diam{vn}.
+Ahora, recordando que
+x = α1vn1 + · · · + αkvnk,
+donde
+n1 ≤n2 ≤· · · ≤nk.
+Luego, para todo m ≥nk, se tiene
+∥vm −x| ≤rf
+x(D) ≤Diam (Conv{vn}) = Diam{vn}.
+Así, tomando límite cuando m →+∞se tiene que
+Diam (Conv{vn}) = Diam{vn} ≤rf
+x(D) ≤Diam (Conv{vn}) = Diam{vn},

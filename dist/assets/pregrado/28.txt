@@ -1,0 +1,91 @@
+18
+Capítulo 1. Preliminares
+Demostración.
+∥u∥H1 =
+ Z b
+a
+|u′|2
+  1
+2
+y
+∥u∥H =
+ Z b
+a
+|u′|2 +
+Z b
+a
+u2
+  1
+2
+De la desigualdad de Wirtinger pra funciones en H1
+0[a, b] (Observación 1.12), tenemos que
+Z b
+a
+|u′|2 +
+Z b
+a
+u2 ≤
+Z b
+a
+|u′|2 + 1
+c2
+Z b
+a
+|u′|2,
+∀u ∈H1
+0[a, b].
+(1.27)
+De donde se sigue
+ Z b
+a
+|u′|2
+  1
+2
+≤
+ Z b
+a
+|u′|2 +
+Z b
+a
+u2
+  1
+2
+≤
+
+1 + 1
+c2
+  1
+2  Z b
+a
+|u′|2
+  1
+2
+.
+Así,
+∥u∥H1 ≤∥u∥H ≤C∥u∥H1,
+∀u ∈H1
+0[a, b],
+(1.28)
+con C =
+
+1 + 1
+c2
+  1
+2
+. Por lo tanto, ∥· ∥H y ∥· ∥H1 son normas equivalentes en H1
+0[a, b].
+1.5.
+Un teorema de minimización y el Teorema del Paso
+de la Montaña
+De nición 1.42 (Semicontinuidad inferior). Una función Φ : X −→R de nida en un espacio
+topológico X se dice semicontinua inferiormente (s.c.i), si la imagen inversa Φ−1(a, ∞) de
+cualquier intervalo abierto (a, ∞) es un abierto en X.
+Observación 1.14. Toda función continua es semicontinua inferiormente; además, la de ni-
+ción 1.42 es equivalente a:
+Sean E un espacio topológico y ϕ : E −→(−∞, +∞) una función, ϕ se dice semicontinua
+inferiormente (s.c.i) si para todo λ ∈R el conjunto
+ϕ−1(−∞, λ] = {x ∈E : ϕ(x) ≤λ},
+es cerrado en E.
+Teorema 1.43 (Teorema A). Sean X un espacio topológico compacto y Φ : X −→R una
+función real semicontinua inferiormente. Entonces, el ín mo de Φ existe y es alcanzado en
+un punto x0 ∈X.

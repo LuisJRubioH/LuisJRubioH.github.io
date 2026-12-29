@@ -1,0 +1,41 @@
+2.1
+Multiplicative families and polynomials
+If n and m are integers such that 1 ≤m ≤n, we deﬁne
+An(m) := {s ∈In : s ≡a (mod m) for some a ∈Am}
+= {a + jm : a ∈Am, 0 ≤j < n/m}.
+We call a family {An}n multiplicative, if whenever n = m1m2 with m1 and m2 relatively
+prime, the equality An = An(m1)∩An(m2) holds. This condition on the family of sets {An}n
+guaranties that the associated function α is multiplicative.
+Lemma 4. If {An}n is a multiplicative family, then the associated function α is multiplica-
+tive.
+Proof. Let n = m1m2 where m1 and m2 are relatively prime. We decompose An(m1) as the
+disjoint union of subsets B(a, m1) := {a + jm1 : 0 ≤j < m2}, where a ∈Am1. Similarly,
+An(m2) is the disjoint union of subsets B(b, m2) = {b + jm2 : 0 ≤j < m1}, where b ∈Am2.
+Then,
+An(m1) ∩An(m2) =
+[
+a∈Am1,b∈Am2
+(B(a, m1) ∩B(b, m2)).
+Note that c ∈B(a, m1) ∩B(b, m2) if and only if c ≡a (mod m1) and c ≡b (mod m2);
+moreover, by the Chinese remainder theorem, there is exactly one solution in In of the system
+of congruences x ≡a (mod m1), x ≡b (mod m2). This means that B(a, m1) ∩B(b, m2)
+has exactly one element. Since the sets B(a, m1) ∩B(b, m2), for a ∈Am1, b ∈Am2, are
+pairwise disjoint, we have |An(m1) ∩An(m2)| = |Am1| · |Am2|. Now, if the family {An}n is
+multiplicative, then we have α(n) = |An| = |An(m1)∩An(m2)| = |Am1|·|Am2| = α(m1)α(m2).
+Thus, the associated function α is multiplicative.
+Now we deﬁne two conditions on {An}n that will be suﬃcient to show that {An}n is
+multiplicative.
+MT1. For positive integers m and n, if m divides n and a ∈An, then a mod m ∈Am,
+where a mod m is the residue of a when a is divided by m.
+MT2. If n = m1m2 where m1 and m2 are relatively prime, and if a1 ∈Am1, a2 ∈Am2
+and a is the unique solution in In to the system of congruences x ≡a1 (mod m1), x ≡
+a2 (mod m2), then a ∈An.
+Note that if {An}n satisﬁes condition MT1 and m divides n, then An ⊆An(m).
+Lemma 5. If {An}n satisﬁes MT1 and MT2, then {An}n is multiplicative.
+Proof. Let us suppose that n = m1m2 for relatively prime m1 and m2. Since {An}n satisﬁes
+MT1, we have An ⊆An(m1) ∩An(m2).
+To prove the other inclusion, let us take a ∈
+An(m1) ∩An(m2). Then, there exist a1 ∈Am1 and a2 ∈Am2 such that a ≡a1 (mod m1)
+and a ≡a2 (mod m2) and, since {An}n satisﬁes MT2, it follows that a ∈An. This shows
+that An = An(m1) ∩An(m2). Hence, {An}n is multiplicative.
+4

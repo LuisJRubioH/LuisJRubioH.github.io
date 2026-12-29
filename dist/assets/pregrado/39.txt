@@ -1,0 +1,164 @@
+2.1. Problema lineal
+29
+y
+Φ(u0)
+=
+1
+2
+Z b
+a
+p(u′
+0)2 + 1
+2
+Z b
+a
+qu2
+0 −
+Z b
+a
+fu0
+=
+1
+2
+Z b
+a
+
+p(u′
+0)2 + qu2
+0 −2fu0
+
+.
+Luego,
+Φ(u0 + sv) −Φ(u0) =
+Z b
+a
+pu′
+0sv′ + 1
+2
+Z b
+a
+ps2(v′
+0)2 + 1
+2
+Z b
+a
+qu0sv + 1
+2
+Z b
+a
+qs2(v)2 −
+Z b
+a
+fsv.
+Dividiendo por s ̸= 0,
+Φ(u0 + sv) −Φ(u0)
+s
+=
+Z b
+a
+pu′
+0v′ + 1
+2
+Z b
+a
+ps(v′
+0)2 + 1
+2
+Z b
+a
+qu0v + 1
+2
+Z b
+a
+qs(v)2 −
+Z b
+a
+fv.
+Tomando límite cuando s →0
+l´ım
+s→0
+Φ(u0 + sv) −Φ(u0)
+s
+= l´ım
+s→0
+ Z b
+a
+pu′
+0v′ + 1
+2
+Z b
+a
+ps(v′
+0)2 + 1
+2
+Z b
+a
+qu0v + 1
+2
+Z b
+a
+qs(v)2 −
+Z b
+a
+fv
+
+.
+Como el dominio de integración es compacto y el integrando es continuo, podemos pasar el
+límete para adentro de la integral y así obtener
+Φ′(u0)v
+=
+l´ım
+s→0
+Φ(u0 + sv) −Φ(u0)
+s
+=
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v −
+Z b
+a
+fv.
+Lo que implica que dicho límite existe. Por lo tanto, Φ es Gˆateaux diferenciable
+Veamos que la derivada de Gˆateaux Φ′ es continua en u ∈H1
+0[a, b].
+Para mostrar que Φ′ es continuo en H1
+0[a, b], considere u ∈H1
+0[a, b], {un} ⊆H1
+0[a, b] tal que
+un −→u en H1
+0[a, b] cuando n −→∞. Veamos que Φ′(un)v −→Φ′(u)v, cuando n −→∞.
+De la desigualdad de Wirtinger para funciones de H1
+0[a, b] (Observación 1.12) se sigue
+∥un −u∥L2 ≤
+1
+√
+C
+∥un −u∥H1.
+De lo anterior se sigue que un −→u en L2[a, b], cuando n −→∞.
+Por otra parte, para v ∈H1
+0[a, b]  jo, tenemos
+i) Φ′(un)v =
+Z b
+a
+pu′
+nv′ +
+Z b
+a
+qunv −
+Z b
+a
+fv.
+ii) Φ′(u)v =
+Z b
+a
+pu′v′ +
+Z b
+a
+quv −
+Z b
+a
+fv.

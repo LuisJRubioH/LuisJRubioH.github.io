@@ -1,0 +1,35 @@
+28
+Capítulo 2. Análisis funcional asimétrico
+2. Si x0 es un punto en X con p(x0) > 0, entonces existe un funcional lineal
+continuo φ : X →R tal que
+∥φ|p = 1
+y
+φ(x0) = p(x0).
+(2.16)
+La condición (2,16) es equivalente a
+φ(x0) = p(x0)
+y,
+para todo
+x ∈X,
+φ(x) ≤p(x).
+(2.17)
+Un subconjunto Y de un espacio vectorial X, es llamado absorbente si para todo
+x ∈X, existe t > 0 tal que x ∈tY .
+Si Y es absorbente, entonces el funcional de Minkowski pY del conjunto Y está
+definido por
+pY (x) = ´ınf{t > 0 : x ∈tY }.
+Proposición 2.4. Sea E un espacio vectorial topológico, entonces toda vecindad de
+cero es absorbente.
+Demostración. Sea U una vecindad de cero y x ∈E fijo. La aplicación λ ∈R 7→λx ∈E
+es continua, en particular, es continua en cero, entonces existe δ > 0, tal que λx ∈U,
+para todo |λ| ≤δ. De modo que U es absorbente.
+2.1.2.
+Topología débil en espacios normados asimétricos
+Al igual que en espacios normados de dimensión finita, en [1] se proporciona una
+clase de espacios normados asimétricos de dimensión finita donde la topología débil
+coincide con la topología de la norma asimétrica. Sin embargo, esto no es necesa-
+riamente cierto para todo espacio asimétrico finito-dimensional. De hecho, se puede
+ver que la topología débil en un espacio normado asimétrico de dimensión infinita es
+estrictamente más gruesa que la topología de la norma asimétrica.
+Definición 2.6 (Alegre, C. [1]). Sea (X, ∥· |) un espacio normado asimétrico, la
+topología débil hacia adelante inducida por ∥· | en X, es la que tiene como base

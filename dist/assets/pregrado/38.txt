@@ -1,0 +1,87 @@
+28
+Capítulo 2. El método variacional
+Sin embargo, por el Teorema de Riesz (Teorema 1.3) la bola Br ⊂H1
+0[a, b] no es compacta,
+puesto que el espacio H1
+0[a, b] es de dimensión in nita.
+Recordar que la Proposición 1.39 garantiza que H1
+0[a, b] es Hilbert, de modo que si dotamos
+a este espacio con la topología débil, entonces Br ⊂H1
+0[a, b] es débilmente compacta, es decir
+compacta en la topología débil.
+Lema 2.5. El funcional Φ de nido en la ecuación (2.5) es convexo.
+Demostración. Debemos mostrar que
+Z b
+a
+qv2 y
+Z b
+a
+p|v′|2 son convexas, puesto que la tercera
+parte del funcional Φ, es decir,
+Z b
+a
+fv es convexa por la linealidad de la integral. Note que,
+la función g : R −→R dada por
+g(x) = x2,
+∀x ∈R,
+es convexa, ya que g′′(x) = 2 > 0.
+Así, de la linealidad de la integral y la derivada se sigue que
+Z b
+a
+qv2 y
+Z b
+a
+p|v′|2 son convexas.
+Por lo tanto, Φ es convexo.
+Lema 2.6. El funcional Φ de nido en la ecuación (2.5) es semicontinuo inferiormente en
+H1
+0[a, b] con la topología débil.
+Demostración. Por Lema 2.4 y el hecho de que C1
+0[a, b] es denso en H1
+0[a, b], tenemos que el
+funcional Φ es continuo en la topología de la norma de H1
+0[a, b]. Por lo tanto, Φ es simicontinuo
+en la topología de la norma de H1
+0[a, b].
+Además, del Lema 2.5 se sigue que Φ es convexo para todo v ∈H1
+0[a, b]. Así, por el Teorema
+B (Teorema 1.44) concluimos que Φ es semicontinuo inferiormente en la topología débil de
+H1
+0[a, b].
+Lema 2.7. El funcional Φ de nido en la ecuación (2.5) es Fréchet diferenciable en H1
+0[a, b].
+Demostración. Dados u0, v ∈H1
+0[a, b]. Por la de nición 1.17 podemos de nir Φ′(u0)v como
+sigue
+Φ′(u0)v = l´ım
+s→0
+Φ(u0 + sv) −Φ(u0)
+s
+.
+(2.10)
+Veamos que el límite en (2.10) existe.
+Φ(u0 + sv)
+=
+1
+2
+Z b
+a
+p(u′
+0 + sv′)2 + 1
+2
+Z b
+a
+q(u0 + sv)2 −
+Z b
+a
+f(u0 + sv)
+=
+1
+2
+Z b
+a
+
+p(u′
+0 + sv′)2 + q(u0 + sv)2 −2f(u0 + sv)
+
+.

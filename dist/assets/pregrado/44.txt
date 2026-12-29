@@ -1,0 +1,90 @@
+34
+Capítulo 2. El método variacional
+integrando obtenemos
+−
+Z b
+a
+(pu′)′ v +
+Z b
+a
+quv =
+Z b
+a
+f(t, u)v.
+(2.17)
+Luego, integrando por partes la ecuación (2.17) y usando v(a) = v(b) = 0
+Z b
+a
+pu′v′ +
+Z b
+a
+quv =
+Z b
+a
+f(t, u)v,
+∀v ∈H1
+0[a, b].
+(2.18)
+De nición 2.12. Una función u0 ∈H1
+0[a, b] es una solución débil de (2.15) si satisface la
+igualdad en la ecuación (2.18) y una solución clásica o fuerte es una función de clase C2[a, b]
+que satisface la ecuación (2.15) en el sentido usual.
+El funcional asociado al problema (2.15) es Φ : H1
+0[a, b] −→R tal que
+Φ(u) = 1
+2
+Z b
+a
+p|u′|2 + 1
+2
+Z b
+a
+qu2 −
+Z b
+a
+F(t, u),
+∀u ∈H1
+0[a, b],
+(2.19)
+donde
+F(t, u) =
+Z u
+0
+f(t, s)ds.
+(2.20)
+Observación 2.6. Recordar que H1
+0[a, b] ⊂C[a, b], entonces la función F(t, u(t)) es continua
+para todo u ∈H1
+0[a, b] y por lo tanto, el funcional Φ está bien de nido.
+Lema 2.13. La función F(t, u) es Lipschitz en la segunda variable
+Demostración. Sean u1, u2 ∈H1
+0[a, b]. Como la función f es acotada, existe una constante
+k > 0 tal que
+|f(t, s)| ≤k,
+∀t ∈[a, b], ∀s ∈R.
+(2.21)
+De las ecuaciones (2.20) y (2.21) se sigue
+|F(t, u2) −F(t, u1)|
+=
+
+Z u2
+0
+f(t, s)ds −
+Z u1
+0
+f(t, s)ds
+
+=
+
+Z u2
+u1
+f(t, s)ds
+
+≤
+Z u2
+u1
+|f(t, s)|ds
+≤
+k|u2 −u1|.
+Lema 2.14. El funcional Φ de nido en (2.19) es Fréchet diferenciable en H1
+0[a, b].

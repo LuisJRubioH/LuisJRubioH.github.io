@@ -1,0 +1,131 @@
+2.1. Problema lineal
+25
+Como q ≥0, entonces 1
+2
+Z b
+a
+qv2 ≥0, lo que implica
+Φ(v) ≥
+Z b
+a
+p0|v′|2 −
+Z b
+a
+fv,
+∀v ∈C1
+0[a, b].
+Aplicando la desigualdad de Cauchy-Schwarz a
+Z b
+a
+fv, tenemos
+−
+Z b
+a
+fv ≥−
+ Z b
+a
+f 2
+  1
+2  Z b
+a
+v2
+  1
+2
+.
+Así,
+Φ(v) ≥p0
+Z b
+a
+|v′|2 −
+ Z b
+a
+f 2
+  1
+2  Z b
+a
+v2
+  1
+2
+,
+∀v ∈C1
+0[a, b].
+De la desigualdad de Wirtinger (Teorema 1.21), se sigue
+Φ(v) ≥p0
+Z b
+a
+|v′|2 −
+ 1
+c
+Z b
+a
+f 2
+  1
+2  Z b
+a
+|v′|2
+  1
+2
+,
+∀v ∈C1
+0[a, b].
+(2.6)
+Ahora, haciendo δ(v) =
+ Z b
+a
+|v′|2
+  1
+2
+, de modo que
+Φ(v) ≥p0δ2(v) −
+ 1
+c
+Z b
+a
+f 2
+  1
+2
+δ(v).
+(2.7)
+Notar que la parte derecha de la ecuación (2.7) es una ecuación cuadrática en función de la
+variable δ(v). Luego,
+Φ(v)
+≥
+p0δ2(v) −
+ 1
+c
+Z b
+a
+f 2
+  1
+2
+δ(v)
+≥
+
+−
+
+1
+c
+R b
+a f 2  1
+2 2
+4p0
+≥
+−1
+4p0c
+Z b
+a
+f 2,
+∀v ∈C1
+0[a, b].
+Por lo tanto, el funcional Φ es acotado inferiormente.
+Nota. En la demostración el resultado anterior se usó el siguiente hecho: Si g(x) = ax2 + bx,
+entonces g(x) se puede escribir como
+g(x) = a
+
+x + b
+2a
+ 2
+−b2
+4a.
+Si a > 0, se sigue que g(x) ≥−b2
+4a.

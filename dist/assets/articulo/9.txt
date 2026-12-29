@@ -1,0 +1,67 @@
+(ii) If n ≡r (mod k) where 2 ≤r ≤k, then
+α(pn) = pn−1α(p) −pn−1 −pr−1
+pk −1
+k+1
+X
+j=2
+njpk−j+1 −
+r
+X
+j=2
+njpr−j.
+For the sets Npr with 2 ≤r ≤k + 1, we have the following result.
+Proposition 15. Consider the N-sets associated with the polynomial c1xk
+1 +c2xk
+2 +· · ·+ctxk
+t .
+Let p be a prime number that does not divide c1, . . . , ct and let ps be the highest power of p
+that divides k. If 2s + 2 ≤r ≤k + 1, then
+Npr ⊆{jpr−1 : 0 < j < p}.
+Moreover,
+Npk+1 ⊆{jpk : j /∈Ap, 0 < j < p},
+and if some exponent of p in c1xk
+1 + c2xk
+2 + · · · + ctxk
+t divides k, then
+Npk+1 = {jpk : j /∈Ap, 0 < j < p}.
+Proof. Recall that Apr ⊆Apr(pr−1) and Npr = Apr(pr−1)\Apr. We show that a+jpr−1 ∈Apr
+for any a ∈Apr−1 with a ̸= 0 and 0 ≤j < p. In fact, if a ∈Apr−1 and a ̸= 0, then there are
+integers m1, . . . , mt such that
+c1mk
+1 + c2mk
+2 + · · · + ctmk
+t ≡a (mod pr−1).
+If p divides all the mi, then pr−1 divides a, since r −1 ≤k.
+But 0 ≤a < pr−1 and
+a ≡0 (mod pr−1) imply a = 0, a contradiction. We conclude that some mi is not divisible
+by p. So, by Lemma 9, we have a + jpr−1 ∈Apr for any 0 ≤j < p.
+This implies that if a + jpr−1 ∈Npr, then a = 0; therefore, all elements in Npr have the
+form jpr−1, where 0 ≤j < p. Thus, we have Npr ⊆{jpr−1 : 0 ≤j < p}. Since 0 /∈Npr, we
+conclude that Npr ⊆{jpr−1 : 0 < j < p}.
+In the case where r = k+1, if j ∈Ap, 0 < j < p, then c1mk
+1+c2mk
+2+· · ·+ctmk
+t ≡j (mod p)
+for some integers m1, . . . , mt. Hence, c1(pm1)k +c2(pm2)k +· · ·+ct(pmt)k ≡jpk (mod pk+1),
+and this shows that jpk ∈Apk+1. Thus, Npk+1 ⊆{jpk : j /∈Ap, 0 < j < p}.
+Finally, if we have c1mk
+1 + c2mk
+2 + · · · + ctmk
+t ≡jpk (mod pk+1) for some m1, m2, . . . , mt,
+and (c1mk
+1 + c2mk
+2 + · · · + ctmk
+t )/pk = c1qk
+1 + c2qk
+2 + · · · + ctqk
+t for some integers q1, q2, . . . , qt,
+then c1qk
+1 +c2qk
+2 +· · ·+ctqk
+t ≡j (mod p), which shows that j ∈Ap if and only if jpk ∈Apk+1.
+Hence, Npk+1 = {jpk : j /∈Ap, 0 < j < p}.
+If p does not divide k in Proposition 15, then s = 0 and the inclusion Npr ⊆{jpr−1 : 0 <
+j < p} holds for 2 ≤r ≤k + 1.
+To determine the values α(pn) for all n ≥1 (if the conditions of Proposition 13 hold),
+our strategy is composed by the following steps:
+9

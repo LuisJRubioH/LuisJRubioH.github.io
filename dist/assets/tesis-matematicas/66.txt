@@ -1,0 +1,42 @@
+56
+Capítulo 3. Resultados de punto fijo
+Considere s0 = l´ım sup
+n→∞∥xn −y0| ≥0. y
+D =
+
+x ∈K : l´ım sup
+n→∞∥xn −x| ≤s0
+
+.
+(3.17)
+Note que D ̸= ∅, ya que y0 ∈D.
+Afirmación 1. D es f-cerrado. En efecto, sea {pm} ⊂D con pm
+f→p0. Luego, si
+m ≥1 y n ≥1, entonces
+∥xn −p0| ≤∥xn −pm| + ∥pm −p0|.
+Inicialmente, fijemos m ≥1 y tomando l´ım sup
+n→∞, se sigue
+l´ım sup
+n→∞∥xn −p0| ≤l´ım sup
+n→∞(∥xn −pm| + ∥pm −p0|)
+= l´ım sup
+n→∞(∥xn −pm|) + ∥pm −p0|
+≤s0 + ∥pm −p0|.
+Así,
+l´ım sup
+n→∞∥xn −p0| ≤s0 + ∥pm −p0|,
+para todo
+m ≥1.
+Luego, tomando límite cuando m →∞,
+l´ım
+m→∞
+
+l´ım sup
+n→∞∥xn −p0|
+
+≤l´ım
+m→∞(s0 + ∥pm −p0|)
+= s0 + l´ım
+m→∞∥pm −p0|
+= s0.
+Lo que muestra que p0 ∈D, Por lo tanto, D es f-cerrado.

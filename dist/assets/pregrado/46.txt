@@ -1,0 +1,125 @@
+36
+Capítulo 2. El método variacional
+donde, ˆq = m´ax {q(t) : t ∈[a.b]}.
+Solamente tenemos que mostrar que
+
+Z b
+a
+f(t, un)v −
+Z b
+a
+f(t, u)v
+
+=
+
+Z b
+a
+(f(t, un) −f(t, u)) v
+
+≤
+ Z b
+a
+|f(t, un) −f(t, u)|2
+  1
+2  Z b
+a
+|v|2
+  1
+2
+≤
+∥f(t, un) −f(t, u)∥
+L2 ∥v∥
+L2 −−−→
+n→∞0.
+Lo anterior muestra que Φ′(un)v −→Φ′(u)v. Por la Proposición 1.18 el funcional Φ es Fréchet
+diferenciable.
+Observación 2.7. u ∈H1
+0[a, b] es solución débil del problema (2.15) si es un punto crítico
+de Φ.
+Paso 2. Estableceremos la condiciones necesarias para garantizar la existencia de una solu-
+ción débil del problema (2.15).
+Lema 2.15. El funcional Φ de nido en (2.19) es acotado inferiormente.
+Demostración. Sea
+p0 = m´ın
+ 1
+2p(t) : t ∈[a, b]
+
+> 0.
+Recordemos que el funcional Φ está de nido por
+Φ(u) = 1
+2
+Z b
+a
+p|u′|2 + 1
+2
+Z b
+a
+qu2 −
+Z b
+a
+F(t, u).
+Como q(t) ≥0, entonces
+Z b
+a
+qu2 ≥0. Luego, de la desigualdad de Cauchy-Schwarz y del
+hecho de que |F(t, u)| ≤
+Z b
+a
+k|u| se sigue
+Φ(u)
+≥
+1
+2
+Z b
+a
+p|u′|2 −
+Z b
+a
+F(t, u)
+≥
+p0
+Z b
+a
+|u′|2 −
+Z b
+a
+k|u|
+≥
+p0
+Z b
+a
+|u′|2 −k (b −a)
+1
+2
+ Z b
+a
+u2
+  1
+2
+.
+Por la desigualdad de Wirtinger para funciones en H1
+0[a, b] (Observación 1.12)
+Φ(u)
+≥
+p0
+Z b
+a
+|u′|2 −k
+ b −a
+C
+  1
+2  Z b
+a
+|u′|2
+  1
+2
+(2.25)
+≥
+−k2
+ b −a
+4p0C
+
+,
+∀u ∈H1
+0[a, b].
+(2.26)

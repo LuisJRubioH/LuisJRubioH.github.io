@@ -1,0 +1,32 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+53
+La demostración del siguiente Proposición es análoga a la demostración del caso
+simétrico salvo por los cambios obvios
+Proposición 3.3. Sea X un espacio f-Banach y K subconjunto de X no vacío, con-
+vexo, débilmente f-compacto. Entonces, para cualquier aplicación T : K →K existe
+D ⊆K convexo y f-cerrado, el cual es minimal T-invariante.
+Demostración. Considere el conjunto
+M = {D ⊆K : D ̸= ∅, convexo y débilmente f-cerrado y T(D) ⊆D} .
+(3.14)
+Note que M ̸= ∅ya que K ∈M. Además, M es un conjunto parcialmente ordenado por
+el orden definido por la inclusión. Por la Proposición 3.2 se sigue que todo subconjunto
+de M totalmente ordenado tiene cota inferior. Luego, por el Lema de Zorn se tiene
+que existe D ∈M, el cual es el elemento minimal.
+Se define la clausura convexa de K como
+conv(K) =
+\
+{ B ⊆X :
+B es f-cerrado y convexo con K ⊆B}
+La demostración del siguiente Lema es análoga a la del caso simétrico.
+Lema 3.1. Sea X un espacio normado asimétrico y K un subconjunto de X no vacío,
+convexo, f-cerrado y T : K →K una aplicación. Si K es minimal T-invariante,
+entonces K = conv(T(K)).
+Demostración. Sea D = conv(T(K)). Note que D es no vacío, convexo y f-cerrado.
+Veamos que D es T-invariante.
+Como K es T-invariante, entonces T(K)
+⊆
+K, de donde se sigue que
+conv(T(K)) ⊆conv(K) = K, de modo que D ⊂K. Luego,
+T(D) ⊂T(K) ⊆conv(T(K)) = D.
+Por la minimalidad de K, se tiene que D no puede ser un subconjunto propio de K.
+Por lo tanto, K = conv(T(K)).

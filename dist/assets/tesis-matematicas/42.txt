@@ -1,0 +1,33 @@
+32
+Capítulo 2. Análisis funcional asimétrico
+lo que implica que φ(xn)
+f↛φ(x0) , lo cual es una contradicción. Por lo tanto, para
+todo ϵ > 0, existe y ∈M1 tal que ∥x0 −y| ≤ϵ.
+Definición 2.9 (Cobzaş, Ş. [3]). Sea (X, d) un espacio asimétrico. Un conjunto C ⊂
+X es débilmente f-cerrado si este es cerrado con respecto a la topología τ +
+w .
+Una definición análoga se tiene para los conjuntos débilmente b-cerrados.
+Como en el caso simétrico, los conjuntos cerrados y convexos son los mismos para
+la topologías inducida por la norma asimétrica y para la topología débil.
+Proposición 2.7 (Cobzaş, Ş. [3]). Sea C un subconjunto convexo de un espacio nor-
+mado asimétrico X. Entonces C es f-cerrado si, y sólo si, C f-cerrado en la topología
+débil τ +
+w .
+Para finalizar esta sección se presentará la definición de la compacidad débil en
+espacios normados asimétricos.
+Definición 2.10. Sea (X, d) un espacio asimétrico. Un conjunto C ⊂X es débilmente
+f-compacto si este es compacto con respecto a la topología τ +
+w .
+Una definición análoga se tiene para la b-compacidad débil.
+2.2.
+Estructura normal en espacios asimétricos
+En la teoría clásica, M. Brodski y D. Milman introdujeron una propiedad geomé-
+trica, llamada estructura normal, de subconjuntos convexos de un espacio de Banach,
+que resultó ser muy útil en la teoría de punto fijo de aplicaciones no-expansivas en
+espacios de Banach. En esta sección, se mostrarán algunos de estos conceptos y re-
+sultados adaptados y extendidos al marco de los espacios normados asimétricos, con
+base en la teoría presentada por [11], los cuales serán una parte fundamental en el
+resultado principal de este trabajo.
+Para cualquier subconjunto K del conjunto X, definimos el diámetro de K como
+Diam(K) = sup{∥v −u| : u, v ∈K}.
+(2.28)

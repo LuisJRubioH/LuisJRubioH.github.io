@@ -1,0 +1,108 @@
+2.2. Problema sublineal
+39
+Esta expresión muestra que u = pu′
+0 tiene derivada débil en L2[a, b], tal que
+u′ = (pu′
+0)′ = qu0 −f(t, u0)
+De la Proposición 1.33 se sigue que u = pu′
+0 es continua, lo que implica que u′
+0 es continua.
+Como p ∈C1
+0[a, b] y p > 0, entonces la función 1
+p es diferenciable.
+Luego, escribiendo u′
+0 = 1
+pu, se puede ver que u′
+0 es diferenciable, entonces de la regla del
+producto para la derivada tenemos
+u′′
+0
+=
+ 1
+pu
+ ′
+=
+−p′
+p2 u + 1
+pu′ = −p′
+p2 (pu′
+0) + 1
+p(pu′
+0)′
+=
+1
+p [−p′u′
+0 + (pu′
+0)′] = 1
+p [−p′u′
+0 + qu0 −f(t, u0)] .
+Así, pu′′
+0 = −p′u′
+0 + qu0 −f(t, u0), y nuevamente por la proposición 1.33 se sigue que u′′
+0 es
+continua. Por lo tanto, u0 ∈C2[a, b].
+Paso 4. Finalmente, mostraremos que toda solución débil del problema (2.15) es una solución
+clásica.
+Lema 2.19. Toda solución débil de clase C2 del problema (2.15) es solución clásica.
+Demostración. Sea u0 ∈H1
+0[a, b] de clase C2[a, b] una solución débil del problema (2.15).
+Luego,
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v =
+Z b
+a
+f(t, u0)v,
+v ∈H1
+0[a, b].
+(2.28)
+Ahora, integrando por parte a la integral
+Z b
+a
+pu′
+0v′ y sustituyendo en la ecuación (2.28),
+obtenemos
+−
+Z b
+a
+(pu′
+0)′v +
+Z b
+a
+qu0v =
+Z b
+a
+f(t, u0)v,
+v ∈H1
+0[a, b].
+De donde se sigue
+−
+Z b
+a
+(pu′
+0)′v +
+Z b
+a
+qu0v −
+Z b
+a
+f(t, u0)v = 0,
+v ∈H1
+0[a, b].
+y
+Z b
+a
+[−(pu′
+0)′ + qu0 −f(t, u0)] v = 0,
+v ∈H1
+0[a, b],
+del Lema 1.32 se sigue que
+−(pu′
+0)′ + qu0 = f(t, u0),
+c.t.p. en [a.b]
+(2.29)
+Como u0 ∈C2[a, b], entonces la igualdad en (2.29) ocurre en toda parte en [a, b].

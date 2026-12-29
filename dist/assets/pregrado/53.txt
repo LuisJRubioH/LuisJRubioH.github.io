@@ -1,0 +1,114 @@
+2.3. Problema superlineal
+43
+Lema 2.23.
+i) Sea u ∈H1
+0[a, b]. Si u = 0 entonces u es un mínimo local de Φ;
+ii) dado v ∈H1
+0[a, b], v ̸= 0 existe ρ0 > 0 tal que Φ(ρ0v) ≤0.
+Demostración. Sea Φ de nido en (2.32).
+i) Si u = 0, claramente Φ′(0)v = 0, es decir, u = 0 es un punto crítico de Φ.
+Veamos que u = 0 es mínimo local.
+Un procedimiento análogo para demostrar la desigualdad de Wirtinger (Teorema 1.21)
+prueba que para 1 < p < ∞existe una constante Cp tal que
+ Z b
+a
+|v|p
+  1
+p
+≤Cp
+ Z b
+a
+|v′|2
+  1
+2
+,
+∀v ∈H1
+0[a, b],
+de donde se sigue,
+ Z b
+a
+v3
+  1
+3
+≤C3
+ Z b
+a
+|v′|2
+  1
+2
+,
+∀v ∈H1
+0[a, b],
+equivalentemente,
+Z b
+a
+v3 ≤C3
+3
+ Z b
+a
+|v′|2
+  3
+2
+,
+∀v ∈H1
+0[a, b].
+(2.35)
+Luego, de la desigualdad (2.35) se sigue,
+Φ(u)
+=
+1
+2
+Z b
+a
+|u′|2 −1
+3
+Z b
+a
+u3
+≥
+1
+2
+Z b
+a
+|u′|2 −C3
+3
+3
+ Z b
+a
+|u′|2
+  3
+2
+=
+1
+2∥u∥2
+H1 −C
+3 ∥v∥3
+H1,
+donde C = C3
+3. Note que Φ(u) > 0 si 1
+2∥u∥2
+H1 −C
+3 ∥u∥3
+H1 > 0.
+Tomemos δ(u) = ∥u∥H1, entonces
+1
+2δ(u)2 −C
+3 δ(u)3 > 0
+⇔
+δ(u)2
+ 1
+2 −C
+3 δ(u)
+
+> 0
+⇔
+1
+2 −C
+3 δ(u) > 0
+⇔
+δ(u) < 3
+2C .
+Sea r =
+3
+2C > 0. Luego, Φ(u) > 0 = Φ(0) si 0 < ∥u∥H1 < r. Por lo tanto, u = 0 es un
+mínimo local.

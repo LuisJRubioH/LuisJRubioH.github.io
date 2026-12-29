@@ -1,0 +1,10 @@
+62
+Capítulo 3. Resultados de punto fijo
+supn∈N ∥xn −x0| < Diam(D). Luego,
+l´ım
+n→∞∥xn −x0| ≤sup
+n∈N
+∥xn −x0| < Diam(D),
+lo que contradice al Lema 3.3. Por tanto, D consiste solamente de un punto. Ahora,
+como D es T-invariante, es decir, T(D) ⊆D, entonces dicho punto es necesariamente
+el punto fijo de T.

@@ -1,0 +1,71 @@
+For r = 2, . . . , k + 1, we set nr = |Npr|. From Lemma 16 and (5) it follows that
+nr =
+(
+p −1,
+for r = 2, . . . , k;
+(d −1)(p −1)/d,
+for r = k + 1.
+By Proposition 13 and Corollary 14 we get our recurrence formula, and it is not diﬃcult
+to deduce the explicit formula in the following proposition.
+Proposition 17. Let p be a prime, n, k ≥1 and d = gcd(k, p −1). If α is the multiplicative
+function associated with the polynomial xk, then we have the following recurrence formula
+α(pn) =
+(
+pα(pn−1) −(d −1)(p −1)/d,
+if n ≡1 (mod k);
+pα(pn−1) −p + 1,
+if n ̸≡1 (mod k).
+Moreover, if n ≡r (mod k) where 1 ≤r ≤k, then
+α(pn) = pn+k−1 −pr−1
+d ·
+
+pk−1
+p−1
+
++ 1.
+(6)
+Remark 18. We can determine α(pn) in the general case (without the restriction that p does
+not divide k) in the following way. Let P(k, m) be the set of k-th power residues modulo
+m. We have that, for 0 < a < pn, the congruence xk ≡a (mod pn) is solvable if and only
+if there exist r ≥0 such that rk ≤n and b ∈P(k, pn−rk) such that a = prkb. To see this,
+if xk ≡a (mod pn) is solvable and p does not divide a, we take r = 0 and b = a. In case p
+divides a, we ﬁnd that p divides x and the congruence (x/p)k ≡a/pk (mod pn−k) is solvable.
+If p does not divide a/pk, we take r = 1 and b = a/pk. If we continue in this way we obtain
+the desired result. It follows that
+Apn = {0} ∪
+⌊n
+k ⌋
+[
+r=0
+prkP(k, pn−rk),
+and therefore,
+α(pn) = 1 +
+⌊n
+k ⌋
+X
+r=0
+|P(k, pn−rk)|.
+For instance, assume p is odd, k = ps where s ≥1 and k does not divide n. Then, for r ≥0
+we have
+|P(k, pn−rk)| =
+pn−rk−1(p −1)
+gcd(pn−rk−1(p −1), ps) =
+(
+p −1,
+if n −rk −1 ≤s;
+pn−rk−s−1(p −1),
+if n −rk −1 > s.
+See, for example, [5, Chapter 4, Sec. 2]. So, we can write
+α(pn) = 1 +
+X
+0≤r<⌈n−s−1
+k
+⌉
+pn−rk−s−1(p −1) +
+X
+⌈n−s−1
+k
+⌉≤r≤⌊n
+k ⌋
+(p −1).
+11

@@ -1,0 +1,102 @@
+54
+Capítulo 3. Resultados de punto fijo
+Otra consecuencia del Teorema 3.1 para aplicaciones no-expansivas es el siguiente
+Lema, el cual será una pieza fundamental en la demostración de los resultados que se
+siguen más adelante.
+Lema 3.2. Sea X un espacio f-Banach, K ⊆X no vacío, convexo, f-cerrado y f-
+acotado. Considere T : K →K una aplicación f-no-expansiva. Suponga que la f-
+convergencia implica la b-convergencia, entonces existe una sucesión {xn} ⊂K tal
+que
+l´ım
+n→∞∥xn −Txn| = 0.
+(3.15)
+Esta sucesión será llamada una sucesión de f-aproximación de punto fijo para T en
+K.
+Demostración. Sea a0 ∈K. Definamos la aplicación Sn : K →K, dada por
+Snx = a0
+n +
+
+1 −1
+n
+
+Tx,
+para
+n ≥2.
+Entonces,
+d(Snx, Sny) = ∥Snx −Sny| =
+
+a0
+n +
+
+1 −1
+n
+
+Tx −
+ a0
+n +
+
+1 −1
+n
+
+Ty
+
+=
+
+a0
+n +
+
+1 −1
+n
+
+Tx −a0
+n −
+
+1 −1
+n
+
+Ty
+
+=
+
+
+1 −1
+n
+
+Tx −
+
+1 −1
+n
+
+Ty
+
+=
+
+1 −1
+n
+
+∥Tx −Ty| ≤
+
+1 −1
+n
+
+∥x −y|
+=
+
+1 −1
+n
+
+d(x, y).
+Como 0 < 1 −1
+n < 1, entonces se tiene que Sn es una f-contracción para cada n ≥2.
+Luego, por el Teorema 3.1, se tiene que para cada n ≥2, la contracción hacia adelante
+Sn tiene un único punto fijo xn.
+Ahora, como Snxn = xn, entonces podemos escribir
+xn = Snxn = a0
+n +
+
+1 −1
+n
+
+Txn,
+para
+n ≥2.

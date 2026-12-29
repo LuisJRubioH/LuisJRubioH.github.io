@@ -1,0 +1,124 @@
+26
+Capítulo 2. El método variacional
+Observación 2.3. Asociamos al espacio X = C1
+0[a, b] el producto interior
+⟨u, v⟩X =
+Z b
+a
+u′v′,
+∀u, v ∈C1
+0[a, b],
+(2.8)
+el cual induce la norma
+∥u∥X =
+ Z b
+a
+|u′|2
+  1
+2
+.
+(2.9)
+Lema 2.4. El funcional Φ de nido en la ecuación (2.5) es semicontinuo inferiormente.
+Demostración. En realidad mostraremos que el funcional es continuo.
+Sea X = C1
+0[a, b]. Para mostrar que el funcional Φ es continuo en X, considere v ∈X,
+{vn} ⊆X tal que vn −→v en X, cuando n −→∞. Veamos que Φ(vn) −→Φ(v) cuando
+n −→∞.
+Mostremos inicialmente que vn −→v en L2[a, b], cuando n −→∞.
+Por la desigualdad de Wirtinger (Teorema 1.21) se tiene
+Z b
+a
+|v′|2 ≥C
+Z b
+a
+v2,
+∀v ∈C1
+0[a, b].
+Luego,
+1
+√
+C
+ Z b
+a
+(|vn −v|′)2
+  1
+2
+≥
+ Z b
+a
+(vn −v)2
+  1
+2
+= (⟨(vn −v), (vn −v)⟩L2)
+1
+2 = ∥vn −v∥L2.
+Así,
+∥vn −v∥L2 ≤
+1
+√
+C
+∥vn −v∥X.
+De lo anterior se sigue que vn −→v en L2[a, b], cuando n −→∞.
+Como vn −→v en X y en L2[a, b], entonces ∥vn + v∥X y ∥vn + v∥L2 son acotadas. Por otra
+parte,
+i) Φ(vn) = 1
+2
+Z b
+a
+p|v′
+n|2 + 1
+2
+Z b
+a
+qv2
+n −
+Z b
+a
+fvn.
+ii) Φ(v) = 1
+2
+Z b
+a
+p|v′|2 + 1
+2
+Z b
+a
+qv2 −
+Z b
+a
+fv.
+Además,
+
+Z b
+a
+p|v′
+n|2 −
+Z b
+a
+p|v′|2
+
+=
+
+Z b
+a
+p (v′
+n + v′) (v′
+n −v′)
+
+≤
+ Z b
+a
+p2|v′
+n + v′|2
+  1
+2  Z b
+a
+|v′
+n −v′|2
+  1
+2
+≤
+ˆp ∥vn + v∥
+X ∥vn −v∥
+X −−−→
+n→∞0,

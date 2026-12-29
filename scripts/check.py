@@ -49,10 +49,23 @@ for p in dist.glob('*.html'):
 if failures:raise SystemExit('\n'.join(failures))
 print(f'PASS: {len(docs)} HTML pages, local files and anchors, 8 complete case records, metadata, images and preserved mathematics.')
 
-for filename,digest in json.loads((root/"content/document-integrity.json").read_text()).items():
- assert hashlib.sha256((dist/"docs"/filename).read_bytes()).hexdigest()==digest,"Academic document altered"
 registry=json.loads((dist/"documents.json").read_text(encoding="utf-8"))
-assert set(registry)=={"pregrado","lms-parcial"}
+integrity=json.loads((root/"content/document-integrity.json").read_text())
+assert {k:v['pages'] for k,v in registry.items()} == {'pregrado':58,'maestria':75,'articulo':19,'lms-parcial':1}
+for key,item in registry.items():
+ folder=dist/item['folder']
+ digest=hashlib.sha256()
+ expected=set()
+ for i in range(1,item['pages']+1):
+  for ext in ('webp','txt'):
+   asset=folder/f'{i}.{ext}'
+   expected.add(asset)
+   digest.update(hashlib.sha256(asset.read_bytes()).digest())
+ if key in ('lms-parcial','articulo'):expected.add(folder/'vista.webp')
+ assert set(folder.iterdir())==expected,key
+ assert digest.hexdigest()==integrity[key],key
+for name in ('trabajo-pregrado','tesis-matematicas','lms-vista-parcial','borja3'):
+ assert not (dist/'docs'/f'{name}.pdf').exists(),name
 assert [p["activity"] for p in projects if p.get("activity")]==[1,2,3]
 assert len({p["id"] for p in projects})==8
-print("PASS: authorized academic PDF integrity, reader whitelist, ordered RPubs activities and unique cases.")
+print("PASS: authorized academic page integrity, reader whitelist, ordered RPubs activities and unique cases.")

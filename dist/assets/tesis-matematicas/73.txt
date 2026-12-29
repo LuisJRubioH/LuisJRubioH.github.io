@@ -1,0 +1,24 @@
+63
+Conclusiones
+Con base en el precedente establecido por [2], [13] y [15], entre otros, y a pesar
+de las dificultades inherentes a la falta de simetría en la definición de distancia, en
+este trabajo se estudió la extensión de algunos conceptos fundamentales de la topo-
+logía y el analisis funcional a los espacios asimétricos con el fin de obtener resultados
+preliminares para la demostración de algunos teoremas de punto fijo.
+Cabe señalar que la hipótesis de que la f-convergencia implica la b-convergencia
+es pieza clave en la construcción de las demostraciones de los resultados principales,
+pues permite garantizar la unicidad del límite en este nuevo contexto.
+Por otra parte, es de especial interés el teorema de punto fijo del tipo Kirk, pues
+requirió la extensión de algunas nociones de la teoria asociada a la estructura normal,
+de las cuales no existian precedentes similares en la literatura.
+Finalmente, teniendo en cuenta lo amplio de la teoría clásica de punto fijo en
+diferentes contextos y el trabajo de extensión de conceptos previos presentado en [3],
+[14], o [4], es pertinente considerar la posibilidad seguir extendiendo más resultados
+de punto fijo a espacios asimétrico. Por ejemplo, en la teoría clásica, existen otros
+resultados de punto fijo que utilizan ideas y tecnicas muy interesantes que podrían
+ser extendidas al contexto de los espacios asimétricos, se puede mencionar la medida
+de no compacidad y el teorema de punto fijo de Darbo y Sadovskii, que no serán
+desarrollados en este trabajo y pueden ser consultados en [AyDoLo]. También se tiene
+el caso de los espacios exteriores, los cuales son ejemplos de espacios asimétricos como
+se muestra en [AlKfBest], en los que se podría plantear la posibilidad de establecer
+resultados de punto fijo.

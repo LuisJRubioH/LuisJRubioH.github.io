@@ -1,0 +1,44 @@
+Proof. Suppose p = 2r + 1 and p divides m2
+1 −m2
+2 for integers m1 and m2. If (m2
+1 −m2
+2)/p
+is not a diﬀerence of two squares, then m2
+1 −m2
+2 = p(4k + 2) for some k, and m2
+1 −m2
+2 =
+(2r + 1)(4k + 2) = 4(2rk + r + k) + 2. This contradicts Theorem 25.
+Proposition 28. If p is an odd prime, then α(pn) = pn for all n ≥1.
+Proof. Let p be an odd prime. The proof that every element in Ip = {0, 1, . . . , p −1} is a
+diﬀerence of two squares modulo p is similar to the proof of Lemma 19. In particular, it
+follows that α(p) = p.
+By Proposition 15, we have Np2 ⊆{jp : 0 < j < p} and Np3 = ∅.
+We show that if 0 < j < p, then jp ∈Ap2. Since p is odd, p does not divide 4. This fact
+implies that there exists an integer b such that 4b ≡j (mod p). Then 4b = j + wp for some
+w and
+(p + b)2 −(p −b)2 = 4bp = jp + wp2,
+which shows that jp ∈Ap2.
+Thus, we have Np2 = ∅. It follows that Npn = ∅for all n ≥2 and α(pn) = pn for all
+n ≥1.
+We now determine all integers n ≥1 such that x2 −y2 is surjective on n. Again, if we
+write n = 2sm, where m is odd, then we have α(n) = α(2s)m. Therefore, α(n) = n if and
+only if α(2s) = 2s, which holds if and only if s ≤1. Thus, x2 −y2 is surjective on n if and
+only if n ̸≡0 (mod 4).
+Remark 29. For the function α associated with a polynomial of the form ±x2
+1 ± x2
+2 ± · · · ± x2
+t
+with t ≥2, diﬀerent from x2 + y2, x2 −y2 and x2 + y2 + z2, we have α(n) = n for all n. This
+is a consequence of Lagrange’s four-square theorem and the fact that every integer can be
+expressed in the form x2 + y2 −z2.
+4
+Acknowledgments
+The authors thank the referee for the useful suggestions that helped to improve this paper.
+References
+[1] D. M. Burton, Elementary Number Theory, 7th ed., McGraw-Hill, 2011.
+[2] K. Broughan, Characterizing the sum of two cubes, J. Integer Sequences 6 (2003),
+Article 03.4.6.
+[3] R. Burns, Representing numbers as the sum of squares and powers in the ring Zn,
+preprint, 2017. Available at https://arxiv.org/abs/1708.03930.
+18

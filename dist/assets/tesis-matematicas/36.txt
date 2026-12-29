@@ -1,0 +1,37 @@
+26
+Capítulo 2. Análisis funcional asimétrico
+3. El operador T es (p,q)-acotado.
+Denotaremos por Lp,q(X; Y ) al conjunto conformado por todos los operadores
+T : (X, p) →(Y, q) lineales y (p,q)-continuos.
+La Proposición 2.1 permite definir una norma asimétrica en Lp,q(X; Y ), como sigue
+∥T|p,q = sup {q(Tx) : p(x) ≤1, x ∈X} .
+(2.9)
+Proposición 2.2 (Cobzaş, Ş. [3]). Sean (X, p) y (Y, q) espacios normados asimétricos
+y un operador T ∈Lp,q(X; Y ). Entonces, el número ∥T|p,q es la menor constante M >
+0 para T y ∥· |p,q es un norma asimétrica en Lp,q(X; Y ) la cual puede ser calculada
+por
+∥T|p,q = sup
+ q(Tx)
+p(x)
+: p(x) > 0, x ∈X
+
+.
+(2.10)
+Un funcional lineal es un operador lineal f ∈L(X; R), es decir, es un operador
+lineal f : (X, p) →(R, | · |)), donde p es la norma asimétrica definida sobre X.
+Ejemplo 2.1.2 (Cobzaş, Ş. [3]). Sea ∥· |u : R →R+ definida por
+∥x|u = x ∨0 = m´ax {x, 0}
+(2.11)
+una norma asimétrica. Análogamente, se define
+| −x∥u = (−x) ∨0 = m´ax {−x, 0}
+(2.12)
+una norma asimétrica. Además, se puede ver que ∥x∥S = |x| es la norma euclidiana
+y se tiene el espacio euclidiano (R, ∥· ∥s) = (R, | · |).
+Si (X, ∥· |) es un espacio normado asimétrico, se define el espacio dual asimétrico
+X∗como sigue
+X∗= {f : (X, ∥· |) →(R, ∥· |u) : f es lineal y continua} .
+(2.13)
+f ∈X∗si, y sólo si, f es una función lineal (operador lineal) y semicontinuo superior-
+mente de (X, ∥· |) a (R, | · |).
+La siguiente proposición ofrece una caracterización de la continuidad que será de
+mucha utilidad.

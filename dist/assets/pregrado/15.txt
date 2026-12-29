@@ -1,0 +1,53 @@
+1.2. Nociones del cálculo diferencial para funcionales reales
+5
+Observación 1.3. Tengamos en cuenta lo siguiente:
+i) Si I es Fréchet diferenciable, entonces I es Gˆateaux diferenciable e I′(u) = I′
+G(u)
+ii) Si I es Gˆateaux diferenciable en u para todo u ∈U, entonces I es Gˆateaux diferenciable
+en U.
+iii) La función I′
+G : U −→X′ que envía a u ∈U a I′
+G(u) ∈X′ es llamada la derivada de
+Gˆateaux de I.
+Proposición 1.18. Suponga que U ⊆X abierto e I : U −→R un funcional. Si I es Gˆateaux
+diferenciable en U e I′
+G es continua en u ∈U. Entonces I es Fréchet diferenciable en u y
+I′(u) = I′
+G(u).
+Véase [2], pág. 14.
+De nición 1.19. Sean X un espacio de Banach, U ⊆X abierto e I : U −→R un funcional.
+Suponga que I es Fréchet diferenciable, entonces un punto crítico de I es un punto u ∈U tal
+que
+I′(u) = 0.
+Como I′(u) ∈X′, esto signi ca que
+I′(u)v = 0,
+∀v ∈X.
+Véase [2], pág. 15.
+Proposición 1.20. Sean X un espacio de Banach y Φ : X −→R un funcional diferenciable.
+Si existe u0 ∈X tal que
+Φ(u0) = m´ın
+u∈X Φ(u),
+entonces Φ′(u0) = 0.
+Demostración. Sea u0 ∈X tal que
+Φ(u0) = m´ın
+u∈X Φ(u),
+entonces
+Φ(u0) ≤Φ(u0 + tv),
+∀t ∈R ∀v ∈X.,
+de donde se sigue
+Φ(u0 + tv) −Φ(u0) ≥0,
+∀t ∈R ∀v ∈X..
+Luego,
+Φ′(u0)v = l´ım
+t→0+
+Φ(u0 + tv) −Φ(u0)
+t
+≥0 y Φ′(u0)v = l´ım
+t→0−
+Φ(u0 + tv) −Φ(u0)
+t
+≤0.
+Por lo tanto,
+Φ′(u0)v = 0,
+∀v ∈X.
+Lo que implica que Φ′(u0) = 0.

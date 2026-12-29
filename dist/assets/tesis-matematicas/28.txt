@@ -1,0 +1,35 @@
+18
+Capítulo 1. Espacios asimétricos
+Dados dos espacios asimétricos (X, dX) y (Y, dY ) y una función entre ellos, existen
+cuatro formas de definir continuidad como lo indica el siguiente enunciado:
+Definición 1.7 (Collins, J. and Zimmer, J. [4]). Sean (X, dX) y (Y, dY ) son espacios
+asimétricos. Diremos que una función f : (X, dX) →(Y, dY ) es ff-continua (resp.
+fb-continua) en x ∈X, si para todo ϵ > 0, existe δ > 0 tal que y ∈B+(x, δ) implica
+f(y) ∈B+(f(x), ϵ) (resp. f(y) ∈B−(f(x), ϵ)). Definiciones análogas son válidas para
+los otros conceptos de continuidad: bf-continua y bb-continua.
+En particular, si (Y, dY ) = (R, | · |), se tienen los siguientes tipos de continuidad.
+Definición 1.8 (Collins, J. and Zimmer, J. [4]). Sea (X, d) un espacio asimétrico.
+Una función f : (X, dX) →(R, | · |) se dice ser f-continua (resp. b-continua) en
+x ∈X, si para todo ϵ > 0, existe δ > 0 tal que d(x, y) < δ implica |f(x) −f(y)| < ϵ
+(resp. d(y, x) < δ implica |f(y) −f(x)| < ϵ).
+Es necesario mencionar que se puede definir continuidad secuencial en este contex-
+to, y, es de esperar que, al igual que la Definición 1.7, existan varias formas de definir
+continuidad secuencial dependiendo del sentido en el que se esté trabajando con la
+distacia asimétrica.
+Definición 1.9 (Secelean, N, et al, [15]). Sean (X, dX) y (Y, dY ) dos espacios asimé-
+tricos. Una función f : (X, dX) →(Y, dY ) se dice ser ff-secuencialmente con-
+tinua en x ∈X si, y solo si, xn
+f→x implica f(xn)
+f→f(x). Diremos que f es
+ff-secuencialmente continua en X, si f es ff-secuencialmente continua en todo
+x ∈X. Definiciones análogas son válidas para los otros conceptos de continuidad: fb-
+secuencialmente continua, bf-secuencialmente continua y bb-secuencialmente
+continua.
+También se puede dar la siguiente definición en el caso de que el conjunto de
+llegada sea el conjunto de los reales.
+Definición 1.10 (Secelean, N, et al, [15]). Sean (X, dX) un espacio asimétrico, Y =
+(R, | · |) y una función f : (X, dX) →(R, | · |). Diremos que f es f-secuencialmente
+continua en x0 ∈X si, y solo si, xn
+f→x0 implica f(xn) →f(x0). Diremos que f es
+f-secuencialmente continua en X si f es f-secuencialmente continua en todo x ∈
+X. Una definiciones análogas es válida para la b-secuencialmente continuidad.

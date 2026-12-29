@@ -1,0 +1,5 @@
+ix
+Cf(K)
+centro de Chebyshev hacia adelante de K.
+Cb(K)
+centro de Chebyshev hacia atrás de K.

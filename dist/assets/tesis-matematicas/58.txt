@@ -1,0 +1,72 @@
+48
+Capítulo 3. Resultados de punto fijo
+Por otro lado, suponiendo que existe otro punto fijo de T, digamos Ty = y con
+x0 ̸= y, entonces
+d(x0, y) = d(Tx0, Ty) < d(x0, y),
+lo cual es una contradicción. Así, el punto fijo es único.
+En el siguiente resultado, veremos que si T es una aplicación f-no-expansiva en es-
+pacios asimétrico, se necesitan más condiciones sobre el espacio, para poder garantizar
+la existencia de puntos fijos, ya que de manera análoga al caso clásico, una aplicación
+no-expansiva puede, o bien, tener infinitos puntos fijos o no tener niguno.
+Teorema 3.4 (Teorema del tipo Schauder). Sea X un espacio normado asimétrico
+y K ⊂X un subconjunto no vacío, f-compacto y convexo. Si T : K →K es f-no-
+expansiva, y la f-convergencia implica la b-convergencia, entonces T tiene un punto
+fijo.
+Demostración. Sea x0 ∈K. Definamos la siguiente sucesión de funciones
+Snx =
+
+1 −1
+n
+
+Tx + 1
+nx0,
+para cada
+n ∈N,
+x ∈K.
+(3.8)
+Como K es convexo, entonces Sn(K) ⊆K, para cada n ∈N. Además,
+∥Sny −Snx | =
+
+
+1 −1
+n
+
+Ty + 1
+nx0 −
+
+1 −1
+n
+
+Tx −1
+nx0
+
+=
+
+
+1 −1
+n
+
+Ty −
+
+1 −1
+n
+
+Tx
+
+=
+
+1 −1
+n
+
+∥Ty −Tx| .
+Sea C =
+ 1 −1
+n
+
+, note que 0 < C < 1. Como T es f-no-expansiva tenemos que
+∥Sny −Snx |= C ∥Ty −Tx| ≤C∥y −x | .
+(3.9)
+Esto implica que Sn : K →K es una f-contracción, para cada n ∈N. Como K
+es f-compacto, entonces por la Proposición 1.12 se tiene que K es f-completo y por
+hipótesis la f-convergencia implica la b-convergencia, entonces se sigue del Teorema 3.1
+que Sn tiene un punto fijo xn ∈K.

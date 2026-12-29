@@ -1,0 +1,29 @@
+Capítulo 2
+El método variacional
+En este capítulo estudiaremos la solución de tres problemas a través del siguiente procedi-
+miento, el cual describe los pasos principales del método variacional en la teoría de ecuaciones
+diferenciales ordinarias y parciales:
+Paso 1. Formulación variacional del problema. Para ello se utiliza una herramienta básica
+del análisis como la integración por partes. El procedimiento será similar para los problemas
+(2.1), (2.15) y (2.30). También se establecen los conceptos de solución débil y solución clásica
+para cada problema.
+Paso 2. Determinar la existencia de la solución débil. Para los problemas (2.1) y (2.15) la
+solución débil se obtendrá a través del Teorema A (Teorema 1.43). Veremos que el problema
+(2.1) tendrá solución débil única. La existencia de la solución débil del problema (2.30) será
+determinada a través del Teorema del Paso de la Montaña (Teorema 1.46).
+Paso 3. Probar que la solución obtenida en el Paso 2, es de clase C2. La regularidad de la
+solución débil para cada uno de los problemas será determinada utilizando la Proposición
+1.33.
+Paso 4. Mostrar que cualquier solución débil de clase C2, es una solución clásica. Para ello
+se utilizará la condición de regularidad en cada una de las soluciones débiles y el Lema 1.32.
+El procedimiento será similar para los tres problemas.
+2.1.
+Problema lineal
+Consideremos el problema lineal con valor en la frontera
+  Lu = f en [a, b],
+u(a) = u(b) = 0,
+(2.1)
+donde f ∈C[a, b] es una función dada y L : C2[a, b] −→C[a, b] un operador, dado por
+Lu = −(p(t)u′)′ + q(t)u,
+(2.2)
+23

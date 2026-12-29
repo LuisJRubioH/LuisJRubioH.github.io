@@ -1,0 +1,53 @@
+2.1. Espacios normados asimétricos
+31
+Demostración. Sea M1 = conv({xn}). Sin pérdida de generalidad, supongamos que
+0 ∈M1. Veamos que para todo ϵ > 0, existe y ∈M1 tal que ∥x0 −y| ≤ϵ. Si asumimos
+lo contrario, entonces existe ϵ0 > 0 tal que ∥x0 −y| > ϵ0, para todo y ∈M1.
+Considere el conjunto
+M =
+n
+v ∈X : ∥v −u| ≤ϵ0
+2 ;
+para algún
+u ∈M1
+o
+.
+(2.23)
+Note que M ̸= ∅, ya que 0 ∈M. Además, se tiene que M es convexo y M1 ⊂M.
+Ahora, para 0 < r < ϵ0/2, definamos el conjunto
+V = {x ∈X : ∥x| < r} .
+(2.24)
+Se puede ver que ∥x −0| = ∥x| < r < ϵ0/2, Así, M es una vecindad b-abierta del
+cero, lo que implica que M es un conjunto absorbente. Además, x0 /∈M, pero existe
+v0 ∈M y β ∈(0, 1) tal que v0 = βx0, de donde se sigue que x0 = β−1v0.
+Consideremos ahora el funcional de Minkowski p = pM : X →R definido por
+p(z) = ´ınf{t > 0 : z ∈tM}.
+Luego, para v0 ∈M, tenemos que p(v0) = 1 y p(x0) ≥β−1 > 1.
+Sea f0 : Rv0 →R dada por f0(tv0) = t. Note que f0(x) ≤p(x). Como f0 es
+un funcional lineal continuo en Rv0, y dado que Rv0 es un subespacio de X tal que
+(Rv0, p|Rv0) es un espacio seminormado asimétrico, entonces por el Teorema 2.4, existe
+φ : X →R tal que
+φ(x) ≤p(x),
+para todo
+x ∈X.
+(2.25)
+De la desigualdad (2,25) y, del hecho de que M1 ⊆M y p(x0) ≥β−1 > 1, se tiene que
+sup
+x∈M1
+φ(x) ≤sup
+x∈M
+φ(x) ≤sup
+x∈M
+p(x) = 1 < β−1 = φ
+ β−1v0
+
+= φ (x0)
+(2.26)
+Como {xn} ⊂X es una sucesión débilmente f-convergente a x0 ∈X, entonces
+ϕ(xn)
+f⇀ϕ(x0) para todo funcional ϕ ∈X∗.
+Dado que, {xn} ⊂M1, se tiene que
+sup
+m∈N
+φ(xm) < φ (x0)
+(2.27)

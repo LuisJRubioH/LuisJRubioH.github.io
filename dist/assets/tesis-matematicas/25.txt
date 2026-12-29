@@ -1,0 +1,60 @@
+1.2. Sucesiones
+15
+d(xn, y0) < ϵ
+2,
+para todo
+n ≥N.
+Sea
+
+xnj
+
+una subsucesión de {xn}. Luego, si j ≥N, dado que nj ≥j, se tiene
+d(xn, xnj) < ϵ
+2.
+Por lo tanto, xnj
+b→y0.
+Mostramos la siguiente Proposición, la cual será usada en el Capítulo 3 en uno de
+los resultados principales de este trabajo
+Proposición 1.7. Sea (X, d) un espacio asimétrico y {xn} una sucesión de b-Cauchy
+en X. Si {xn} tiene una subsucesión f-convergente, entonces {xn} f-converge.
+Demostración. Supongamos que {xnk} ⊂{xn} tal que xnk
+f→x0. Luego, dado ϵ > 0,
+existe N1 ∈N tal que
+d(x0, xnk) < ϵ
+2,
+para todo
+k ≥N1.
+(1.10)
+Como {xn} es una sucesión de b-Cauchy, existe N2 ∈N tal que
+d(xnk, xn) < ϵ
+2,
+para todo
+nk ≥n ≥N2.
+(1.11)
+Si N = m´ax {N1, N2} y k ≥N, entonces nk ≥N. Así, de (1.10) y (1.11), se tiene que
+d(x0, xk) ≤d(x0, xnk) + d(xnk, xk) < ϵ
+2 + ϵ
+2 = ϵ.
+Por lo tanto, xn
+f→x0.
+En [12], se verifica que dado un espacio asimétrico (X, d), una sucesión f-convergente
+no necesariamente es una sucesión de f-Cauchy, la cual es otra diferencia entre los es-
+pacios métricos y los espacios asimétricos. Otro ejemplo en el que se puede ver que
+una sucesión f-convergente no necesariamente es una sucesión de f-Cauchy, es el que
+sigue
+Ejemplo 1.2.2. Sea d la distancia dada en el Ejemplo 1.1.3. Considere la sucesión
+{xn} en X definida por
+xn =
+
+
+
+
+
+1
+n,
+si
+n es impar;
+1
+2n,
+si
+n es par.

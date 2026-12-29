@@ -1,0 +1,12 @@
+2
+en [11] para el caso clásico. Este enfoque está basado en el estudio realizado por Ş,
+Cobzaş, en [3].
+Para finalizar, en el Capítulo 3, mostraremos los resultados principales obtenidos en
+este trabajo. Se inicia dando las definiciones de las contracciones, aplicaciones con-
+tractivas y aplicaciones no-expansivas en espacios asimétricos, así como la relación
+entre éstas. Se toma como punto de partida el Principio de Contracción de Banach
+en espacios asimétricos [13], para dar otra versión de éste, el cual es el Teorema 3.2
+y el Corolario 3.1. También, se presentan versiones asimétricas de teoremas clásicos
+de la teoría de punto fijo como son: un Teorema del tipo Edelstein (Teorema 3.3), un
+Teorema del tipo Schauder (Teorema 3.4) y un Teorema de punto fijo del tipo Kirk
+(Teorema 3.6).

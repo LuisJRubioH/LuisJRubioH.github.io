@@ -1,0 +1,52 @@
+1
+3
+5
+7
+1
+1
+3
+5
+7
+3
+3
+1
+7
+5
+5
+5
+7
+1
+3
+7
+7
+5
+3
+1
+Table 1: Multiplication modulo 8
+Recall that, by Theorem 2, a nonnegative integer is representable as the sum of three
+squares if and only if it is not of the form 4a(8b + 7). From Table 1, we can deduce the
+following facts:
+1. Dividing a number that is not of the form 4a(8b + 7) by a prime of the form 8k + 1,
+gives a number that is not of the form 4a(8b + 7). That is, if p is a prime of the form
+8k + 1, then 1 is an exponent of p in x2 + y2 + z2.
+2. Dividing a number that is not of the form 4a(8b + 7) by the square of a prime of the
+form 8k+3, 8k+5 or 8k+7 gives a number that is not of the form 4a(8b+7). Thus, if p
+is a prime of the form 8k +3, 8k +5 or 8k +7, then 2 is an exponent of p in x2 +y2 +z2.
+Lemma 23. If p is an odd prime and m is a sum of three squares, then there exists c ∈Z
+such that pm −cp2 is the sum of three squares.
+Proof. If pm is a sum of three squares, then we can take c = 0. Suppose that pm is not the
+sum of three squares. Then one of the following cases holds:
+1. p is of the form 8k + 3 and m is of the form 4a(8b + 5),
+2. p is of the form 8k + 5 and m is of the form 4a(8b + 3),
+3. p is of the form 8k + 7 and m is of the form 4a(8b + 1).
+We will show that in any case, pm−2p2 is not of the form 4a(8b+7). If a > 0, then pm−2p2
+is not divisible by 4, so pm −2p2 is not of the form 4a(8b + 7). Therefore, pm −2p2 is a sum
+of three squares.
+Now, assume that a = 0. In case 1 we have pm −2p2 = (8k + 3)(8b + 5) −2(8k + 3)2 =
+(8k + 3)[8(b −2k −1) + 7], which is a number of the form 8k + 5 and it is the sum of three
+squares. In case 2, pm −2p2 = (8k + 5)(8b + 3) −2(8k + 5)2 = (8k + 5)[8(b −2k −1) + 1],
+which is a number of the form 8k + 5 and it is also the sum of three squares. In case 3,
+pm −2p2 = (8k + 7)(8b + 1) −2(8k + 7)2 = (8k + 7)[8(b −2k −2) + 3], which is a number
+of the form 8k + 5 and it is the sum of three squares.
+Proposition 24. Let p be an odd prime number. Then α(pn) = pn for all n ≥1.
+16

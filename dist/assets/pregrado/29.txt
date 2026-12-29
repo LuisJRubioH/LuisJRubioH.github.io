@@ -1,0 +1,68 @@
+1.5. Un teorema de minimización y el Teorema del Paso de la Montaña
+19
+Demostración. Considere la colección A = {(−n, ∞)}n∈N la cual cubre a R, es decir
+R =
+∞
+[
+n=1
+(−n, ∞).
+Luego,
+∞
+[
+n=1
+Φ−1(−n, ∞) = Φ−1
+ ∞
+[
+n=1
+(−n, ∞)
+!
+= Φ−1(R) = X.
+Note que Φ−1(−n, ∞) es abierto en X para todo n ∈N, pues la función Φ es semicontinua
+inferiormente.
+Por lo tanto, X está cubierto por la colección de abiertos {Φ−1(−n, ∞)}n∈N.
+Como X es compacto, existe n0 ∈N tal que
+X =
+n0
+[
+n=1
+Φ−1(−n, ∞),
+lo que implica que
+Φ(x) > −n0,
+∀x ∈X.
+Por lo tanto, Φ está acotado inferiormente.
+Sea
+I = ´ınf
+x∈X Φ(x).
+Veamos que I es alcanzado. Supongamos lo contrario, es decir, no existe x0 ∈X tal que
+Φ(x0) = I.
+Como Φ es acotado inferiormente, entonces
+Φ : X −→Φ(X) = (I, ∞).
+Note que la colección {(I + 1
+n, ∞)}n∈N cubre a (I.∞), esto es
+∞
+[
+n=1
+(I + 1
+n, ∞) = (I, ∞).
+Además,
+∞
+[
+n=1
+Φ−1(I + 1
+n, ∞) = Φ−1
+ ∞
+[
+n=1
+(I + 1
+n, ∞)
+!
+= Φ−1(I, ∞) = Φ−1(Φ(X)) = X.
+Así, X esta cubierto por la colección de abiertos {Φ−1(I + 1
+n, ∞)}n∈N. Como X es compacto,
+existe n1 ∈N tal que
+X =
+n1
+[
+n=1
+Φ−1(I + 1
+n, ∞).

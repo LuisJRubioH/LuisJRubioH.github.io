@@ -1,0 +1,10 @@
+[4] J. Harrington, L. Jones, and A. Lamarche, Representing integers as the sum of two
+squares in the ring Zn, J. Integer Sequences 17 (2014), Article 14.7.4.
+[5] K. Ireland and M. Rosen, A Classical Introduction to Modern Number Theory, Second
+Edition, Springer-Verlag, 1990.
+2010 Mathematics Subject Classiﬁcation: Primary 11A07; Secondary 11B13, 11B37, 11B83.
+Keywords: polynomial congruence, recurrence formula, sum of squares.
+Received February 21 2019; revised version received August 13 2019; September 11 2019.
+Published in Journal of Integer Sequences, September 23 2019.
+Return to Journal of Integer Sequences home page.
+19

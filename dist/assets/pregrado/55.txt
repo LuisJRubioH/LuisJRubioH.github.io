@@ -1,0 +1,89 @@
+2.3. Problema superlineal
+45
+Entonces,
+Z b
+a
+u3
+n = 1
+2
+Z b
+a
+|u′
+n|2 −3Φ(un)
+(2.40)
+Reemplazando (2.40) en (2.39)
+1
+2
+Z b
+a
+|u′
+n|2 = 3Φ(un) −Φ′(un)un.
+1
+2∥u′
+n∥2
+H1
+=
+3Φ(un) −Φ′(un)un ≤|Φ(un) −Φ′(un)un|
+≤
+Φ(un) + Φ′(un)un ≤3C + εn∥un∥H1.
+Lo que implica que ∥un∥H1 es acotado. Como H1
+0[a, b] es Banach re exivo y {un} es una
+sucesión acotada, se sigue del Teorema 1.13 que existe una subsucesión {unj} tal que unj ⇀u
+en H1
+0[a, b] y por la proposición 1.38 la inyección de H1
+0[a, b] en C[a, b] es compacta, entonces
+unj ⇀u en C[a, b].
+Si tomamos v = unj −u y reemplazamos en (2.37) obtenemos,
+
+Z b
+a
+u′
+nj(u′
+nj −u′) −
+Z b
+a
+u2
+nj(unj −u)
+     ≤εn∥unj −u∥H1.
+(2.41)
+Como ∥unj −u∥H1 es acotado y εn →0, entonces el lado derecho de (2.41) tiende a cero.
+Como ya se mostró anteriormente podemos ver que
+0 ≤∥unj −u∥L2 ≤
+1
+√
+C
+∥unj −u∥H1.
+De donde se sigue
+Z b
+a
+u2
+nj(unj −u) ≤∥u2
+nj∥L2∥unj −u∥L2 →0.
+(2.42)
+Lo que implica
+l´ım
+Z b
+a
+u′
+nj(u′
+nj −u′) = 0.
+(2.43)
+Como unj ⇀u en H1
+0[a, b], entonces
+⟨unj, v⟩→⟨u, v⟩
+∀v ∈H1
+0[a, b].
+Haciendo v = u, tenemos ⟨unj −u, u⟩→0.
+Por tanto,
+l´ım
+Z b
+a
+u′(u′
+nj −u′) = 0.
+(2.44)
+De (2.43) y (2.44) obtenemos
+l´ım
+Z b
+a
+|u′
+nj −u′|2 = 0.

@@ -1,0 +1,43 @@
+30
+Capítulo 2. Análisis funcional asimétrico
+La f-convergencia fuerte, la denotaremos por xn
+f→x0. De manera análoga se puede
+definir la b-convergencia fuerte.
+A continuación, se presentará la definición de la convergencia débil en espacios
+normados asimétricos.
+Definición 2.8 (Alegre, C. [1]). Sea (X, ∥· |) es un espacio normado asimétrico. La
+sucesión {xn} ⊂X se dice ser débilmente f-convergente
+(o convergente en la
+topología débil) τ +
+w a x0 ∈X, si la sucesión {φ(xn)} es f-convergente a φ(x0) para
+todo f ∈X∗, es decir,
+{∥φ(xn) −φ(x0)|u} →0,
+∀φ ∈X∗.
+(2.22)
+La f-convergencia débil la denotaremos por xn
+f⇀x0.
+Proposición 2.6 (Alegre, C. [1]). Sea (X, ∥·|) un espacio normado asimétrico y {xn}
+una sucesión en X. Si {xn} es fuertemente f-convergente a x0 ∈X, entonces {xn} es
+débilmente f-convergente a x0 ∈X.
+El recíproco de la Proposición 2.6 no es cierto, pues al igual que en el caso clá-
+sico, para espacios de dimensión infinita se pueden encontrara sucesiones que sean
+débilmente convergentes, pero no fuertemente convergente. Por ejemplo, considere la
+sucesión {en}, la base estándar de lp con 1 < p < ∞, se tiene que {en} es débilmente
+convergente a cero, pero no es fuertemente convergente a cero.
+De la teoría clásica sabemos que en espacios de dimensión finita la convergencia
+débil y la convergencia fuerte coinciden, pero esto no es cierto en espacios normados
+asimétricos de dimensión finita. Para ver esto considere el siguiente ejemplo.
+Ejemplo 2.1.4 (Alegre, C. [1]). Sea (R2, ∥· |) el espacio asimétrico presentado en el
+Ejemplo 2.1.3 y sea {xn} una sucesión en R2 dada por xn = (n, n2). Entonces xn
+f⇀0,
+pero xn
+f↛0.
+A continuación presentaremos una versión asimétrica del teorema de Mazur cuya
+demostración resulta muy similar a la versión clásica que se puede consultar en [18].
+Teorema 2.2 (Teorema del tipo Mazur). Sea X un espacio normado asimétrico y
+{xn} ⊂X una sucesión débilmente f-convergente a x0 ∈X. Entonces, para todo ϵ > 0,
+existe una combinación convexa ym =
+m
+X
+j=1
+αjxnj tal que ∥x0 −ym| ≤ϵ.

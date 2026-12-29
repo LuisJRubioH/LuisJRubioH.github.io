@@ -1,0 +1,32 @@
+44
+Capítulo 3. Resultados de punto fijo
+A continuación, enunciaremos sin demostración la extensión del Principio de Con-
+tracción de Banach a espacios asimétricos, el cual al igual que en el caso simétrico,
+resulta ser una herramienta fundamental en la teoría de punto fijo.
+Teorema 3.1 ([13]). Sean (X, d) un espacio f-completo y T : X →X una contracción
+hacia adelante. Suponga que la f-convergencia implica la b-convergencia. Entonces, T
+tiene un único punto fijo.
+El siguiente resultado es consecuencia del Teorema 3.1.
+Corolario 3.1. Sea X un espacio asimétrico f-completo y T : X →X una aplicación
+tal que T k es una f-contracción para algún k ∈Z+. Suponga que la f-convergencia
+implica la b-convergencia. Entonces T tiene un único punto fijo.
+Demostración. Por el Teorema 3.1, existe un único x0 ∈X, tal que T kx0 = x0. Luego,
+Tx0 = T
+
+T kx0
+
+= T k (Tx0) .
+Así que, Tx0 es también un punto fijo de T k. Por unicidad se tiene que Tx0 = x0, lo
+que implica que x0 es un punto fijo de T.
+Para la unicidad del punto fijo de T, suponga y ∈X es tal que Ty = y. Luego,
+y = Ty = T (Ty) = T 2y = T 2 (Ty) = T 3y = · · · = T ky.
+De aquí se sigue que y es un punto fijo de T k y, debido a que, el punto fijo de T k
+es único, entonces necesariamente y = x0. Lo que implica que el punto fijo de T es
+único.
+En [13], se presenta otra versión del Teorema 3.1 en espacios asimétricos. Sin em-
+bargo, la demostración que se encuentra allí presenta algunos inconvenientes, debido
+al uso de argumentos que no están lo suficientemente claros. Por tal motivo, presen-
+taremos en este trabajo una demostración para tal resultado.
+Teorema 3.2 (Teorema del tipo punto fijo de Banach). Sean (X, d) un espacio
+f-compacto secuencialmente y T : X →X una b-contracción. Suponga que la f-
+convergencia implica la b-convergencia. Entonces, T tiene un único punto fijo.

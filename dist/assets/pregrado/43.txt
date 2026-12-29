@@ -1,0 +1,74 @@
+2.2. Problema sublineal
+33
+Ahora, integrando por parte a la integral
+Z b
+a
+pu′
+0v′ y sustituyendo en la ecuación (2.13),
+obtenemos
+−
+Z b
+a
+(pu′
+0)′v +
+Z b
+a
+qu0v =
+Z b
+a
+fv,
+v ∈H1
+0[a, b].
+De donde se sigue
+−
+Z b
+a
+(pu′
+0)′v +
+Z b
+a
+qu0v −
+Z b
+a
+fv = 0,
+v ∈H1
+0[a, b].
+y
+Z b
+a
+[−(pu′
+0)′ + qu0 −f] v = 0,
+v ∈H1
+0[a, b],
+del Lema 1.32 se sigue que
+−(pu′
+0)′ + qu0 = f,
+c.t.p. en [a.b]
+(2.14)
+Como u0 ∈C2[a, b], entonces la igualdad en (2.14) ocurre en toda parte en [a, b].
+Así, tenemos que
+  Lu0 = f, en [a, b]
+u0(a) = u0(b) = 0,
+Por lo tanto, u0 es la solución clásica del problema (2.1).
+2.2.
+Problema sublineal
+Considere el problema sublineal con valor en la frontera
+  Lu = f(t, u), en [a, b]
+u(a) = u(b) = 0,
+(2.15)
+Donde f : [a, b] × R −→R es una función continua y acotada, y L : C2[a, b] −→C[a, b] un
+operador, dado por
+Lu = −(p(t)u′)′ + q(t)u,
+(2.16)
+con las siguientes condiciones sobre los coe cientes:
+p ∈C1[a, b],
+q ∈C[a, b];
+p(t) > 0,
+q(t) ≥0
+∀t ∈[a, b].
+Paso 1. Debemos asociar un funcional adecuado al problema (2.15).
+Considere v ∈H1
+0[a, b]. Luego
+(Lu)v = f(t, u)v.
+Reemplazando la ecuación (2.16) en la última igualdad
+−(pu′)′v + quv = f(t, u)v,

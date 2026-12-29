@@ -1,0 +1,42 @@
+1.1. Topología de un espacio asimétrico
+7
+ii) Sea U un conjunto f-abierto, entonces, para todo x ∈U, existe ϵ > 0 tal que
+B+(x, ϵ) ⊂U, por la parte (i) se tiene que Bm(x, ϵ) ⊂B+(x, ϵ) ⊂U, lo que
+implica que U es abierto en la topología τ m. Así que, τ + ⊂τ m.
+Similarmente, si V es un conjunto b-abierto, entonces por la parte (i) se tiene que
+Bm(x, ϵ) ⊂B−(x, ϵ) ⊂U, lo que implica que V es abierto en la topología τ m.
+Así que, τ −⊂τ m. Por lo tanto, la topología τ m es más fina que las topologías
+τ + y τ −.
+A continuación, presentamos algunos ejemplos usuales de espacios asimétricos.
+Ejemplo 1.1.1 (Khorshidvandpour, S, et al, [13]). Sea α > 0 y d : R × R →[0, ∞)
+definida por
+d(x, y) =
+
+
+
+
+
+x −y,
+si
+x ≥y;
+α(y −x),
+si
+y > x.
+Veamos que la distancia d es asimétrica.
+i) Es claro que d(x, y) ≥0, para todo x, y ∈R.
+ii) Tome x, y ∈R. Si x = y, entonces x ≥y, lo que implica que c(x, y) = x −y = 0.
+Ahora, supongamos que d(x, y) = 0. Si y > x, dado que α > 0, entonces
+d(x, y) = α(y −x) > 0, lo que contradice nuestra suposición. De modo que
+x ≥y. De igual forma d(y, x) = 0, implica y ≥x. Así,
+d(x, y) = d(y, x) = 0,
+implica
+x ≥y
+y
+y ≥x
+implica
+x = y.
+iii) Veamos que d(x, z) ≤d(x, y) + d(y, z) para x, y, z ∈R. Para verificar la des-
+igualdad triangular, debemos considerar los siguientes casos:
+Caso 1. Si x ≥y ≥z, entonces tenemos que,
+d(x, z) = x −z = (x −y) + (y −z) = d(x, y) + d(y, z).
+Caso 2. Si z > x ≥y, entonces z > y. Luego, se sigue que

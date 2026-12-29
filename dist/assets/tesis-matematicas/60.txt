@@ -1,0 +1,31 @@
+50
+Capítulo 3. Resultados de punto fijo
+Consideremos la sucesión de números positivos {tn} dada por tn =
+n
+n+1. Note que
+0 < tn < 1 y tn →1. Definamos la aplicación Tn : K →K como Tnx = tnTx. Veamos
+que Tn es una contracción hacia adelante. En efecto, como 0 < tn < 1 para todo n ∈N
+y T es f-no-expansiva, entonces, para todo x, y ∈K,
+d(Tnx, Tny) = ∥Tny −Tnx| = ∥tnTy −tnTx|
+= ∥tn(Ty −Tx)| = tn∥Ty −Tx|
+≤tn∥y −x| = tnd(x, y).
+Como K es f-completo y Tn es una contracción hacia adelante, se sigue del Teorema 3.1
+que para cada n ∈N existe xn ∈K el cual es el único punto fijo de Tn, esto es,
+Tnxn = xn.
+Por otra parte, sea {yn} una sucesión en (T −I)(K) donde yn = (T −I)(xn).
+Veamos que yn
+f→0.
+d(0, yn) = d(0, (T −I)(xn)) = d(0, (Txn −Ixn)) = d(0, (Txn −xn)).
+Luego,
+d(0, (Txn −xn)) = ∥(Txn −xn) −0| = ∥Txn −Tnxn| = ∥Txn −tnTxn|
+= ∥(1 −tn) Txn| = (1 −tn) ∥Txn|
+= (1 −tn) ∥Txn −Tx0 + Tx0|
+≤(1 −tn) (∥Txn −Tx0| + ∥Tx0|)
+≤2 (1 −tn) m´ax {r, ∥Tx0|} .
+Como tn →1, entonces yn
+f→0. Como {yn} es una sucesión en (T −I)(K) y (T −I)(K)
+es f-cerrado, entonces 0 ∈(T −I)(K), lo que implica que existe z ∈K tal que
+(I −T)(z) = 0. Luego,
+0 = (T −I)(z) = Tz −Iz = Tz −z.
+Así que Tz = z, esto es, T tiene un punto fijo en K.
+El resultado que puede ser considerado como el principal de este trabajo, requiere

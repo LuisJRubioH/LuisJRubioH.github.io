@@ -1,0 +1,40 @@
+1.4. Continuidad para funciones
+17
+Un subconjunto K ⊂X es totalmente f-acotado, si para cada ϵ > 0, el conjunto
+K puede ser cubierto por finitas bolas hacia adelante de radio ϵ.
+Una definición análoga se tiene para el caso hacia atrás.
+Proposición 1.9 (Collins, J. and Zimmer, J. [4]). Un espacio asimétrico (X, d) es
+f-completo si toda sucesión de f-Cauchy tiene una subsucesión f-convergente.
+Demostración. Sea {xn} una sucesión de f-Cauchy con una subsucesión {xnk} f-
+convergente a x ∈X.
+Sea ϵ > 0, elegimos N ∈N, tal que
+d(xn, xm) < ϵ
+2,
+para todo
+m ≥n ≥N.
+Ahora, se tiene que
+d(x, xnk) < ϵ
+2,
+para todo
+nk ≥N.
+Entonces, para n ≥nk ≥N tenemos que
+d(x, xn) ≤d(x, xnk) + d(xnk, xn) ≤ϵ
+2 + ϵ
+2 = ϵ.
+Así que xn
+f→x. Por lo tanto, (X, d) es f-completo.
+Las siguientes Proposiciones (1.10) y (1.11) tiene demostraciones similares al caso
+simétrico, sin embargo, el enunciado se divide en dos proposiciones, ya que una parte,
+la Proposición 1.11, implica una condición genuina de los espacios asimétricos.
+Proposición 1.10 (Collins, J. and Zimmer, J. [4]). Si (X, d) es secuencialmente
+f-compacto y totalmente f-acotado , entonces X es f-compacto.
+Proposición 1.11 (Collins, J. and Zimmer, J. [4]). Si (X, d) es secuencialmente
+f-compacto y la f-convergencia implica la b-convergencia, entonces X es totalmente
+f-acotado.
+Proposición 1.12 (Collins, J. and Zimmer, J. [4]). Un espacio asimétrico (X, d) es
+f-compacto si, y sólo si, X es f-completo y totalmente f-acotado.
+1.4.
+Continuidad para funciones
+Los resultados presentados en esta sección que involucran la continuidad en espa-
+cios asimétricos son resultados adaptados y extendidos en este tarbajo, con el objetivo
+de poder aplicarlos en uno de los resultados principales del Capítulo 3

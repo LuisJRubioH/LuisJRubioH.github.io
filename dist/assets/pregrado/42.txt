@@ -1,0 +1,110 @@
+32
+Capítulo 2. El método variacional
+Demostración. Sea u0 ∈H1
+0[a, b] la solución débil del problema (2.15), entonces
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v =
+Z b
+a
+fv,
+∀v ∈H1
+0[a, b].
+Luego,
+Z b
+a
+pu′
+0v′
+=
+Z b
+a
+fv −
+Z b
+a
+qu0v
+=
+Z b
+a
+[fv −qu0v]
+=
+−
+Z b
+a
+[qu0 −f] v,
+∀v ∈H1
+0[a, b].
+Tomando u = pu′
+0 y ϕ = v, tenemos
+Z b
+a
+uϕ′ = −
+Z b
+a
+[qu0 −f] ϕ,
+∀ϕ ∈H1
+0[a, b].
+Esta expresión muestra que u = pu′
+0 tiene derivada débil en L2[a, b], tal que
+u′ = (pu′
+0)′ = qu0 −f
+De la proposición 1.33 se sigue que u = pu′
+0 es continua, lo que implica que u′
+0 es continua.
+Como p ∈C1
+0[a, b] y p > 0, entonces la función 1
+p es diferenciable.
+Luego, escribiendo u′
+0 = 1
+pu, se puede ver que u′
+0 es diferenciable, entonces de la regla del
+producto para la derivada tenemos
+u′′
+0
+=
+ 1
+pu
+ ′
+=
+−p′
+p2 u + 1
+pu′ = −p′
+p2 (pu′
+0) + 1
+p(pu′
+0)′
+=
+1
+p [−p′u′
+0 + (pu′
+0)′] = 1
+p [−p′u′
+0 + qu0 −f] .
+Así, pu′′
+0 = −p′u′
+0 +qu0 −f, y nuevamente por la proposición 1.33 se sigue que u′′
+0 es continua.
+Por lo tanto, u0 ∈C2[a, b].
+Paso 4. Finalmente, mostraremos que la solución débil del problema (2.1) es una solución
+clásica.
+Lema 2.11. Sea u0 ∈H1
+0[a, b] la solución débil del problema (2.1), si u0 es de clase C2[a, b],
+entonces u0 es la solución clásica del problema (2.1).
+Demostración. Sea u0 ∈H1
+0[a, b] de clase C2[a, b] la solución débil del problema (2.1). Luego,
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v =
+Z b
+a
+fv,
+v ∈H1
+0[a, b].
+(2.13)

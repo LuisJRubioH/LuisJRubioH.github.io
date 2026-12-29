@@ -1,0 +1,39 @@
+2.2. Estructura normal en espacios asimétricos
+33
+Para cualquier subconjunto K del conjunto X y u ∈X, definimos el radio de K como
+rf
+u(K) = sup{∥v −u| : v ∈K};
+radio hacia adelante de K
+(2.29)
+rb
+u(K) = sup{∥u −v| : v ∈K};
+radio hacia atrás de K
+(2.30)
+Ahora, daremos la definición de punto diametral en espacios normados asimétricos.
+Definición 2.11. Un punto u ∈K es llamado diametral hacia adelante si
+rf
+u(K) = Diam(K),
+(2.31)
+en caso contrario, es decir, si rf
+u(K) < Diam(K), entonces se dice ser no-diametral
+hacia adelante.
+En la teoría clásica, la siguiente definición se refiere a una propiedad geométrica
+de los espacios de Banach, la cual es llamada la estructura normal. Presentaremos una
+definición similar en el contexto de los espacios normados asimétricos.
+Definición 2.12. Sea X un espacio de f-Banach y K un subconjunto convexo de
+X. Decimos que K tiene estructura normal hacia adelante, si todo subconjunto
+convexo y f-acotado H de K con Diam(H) > 0 contiene un punto no-diametral hacia
+adelante de H, es decir, existe u ∈H tal que
+rf
+u(H) := sup{∥v −u| : v ∈H} < Diam(H).
+(2.32)
+En otras palabras, los conjuntos de X con estructura normal hacia adelante no
+contienen subconjuntos acotados compuestos únicamente por puntos diametrales hacia
+adelante, excepto los de cardinalidad uno.
+Lema 2.2. La sucesión {vn} ⊂X es f-acotada si, y sólo si existe M > 0 tal que
+∥vn| < M, para todo n ∈N.
+Demostración. Como {vn} es una sucesión f-acotada, existe z ∈X tal que
+N = sup
+n∈N
+∥vn −z| < ∞.
+(2.33)

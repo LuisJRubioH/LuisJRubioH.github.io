@@ -1,0 +1,118 @@
+2.2. Estructura normal en espacios asimétricos
+39
+Como S es convexo, entonces x1 + x2
+2
+∈S. El punto x1 + x2
+2
+es, también, diametral
+hacia adelante, por lo tanto d −ϵ < d, así existe x3 ∈S tal que
+
+x1 + x2
+2
+−x3
+     > d −ϵ
+22 = d −ϵ
+4.
+Como x3 ∈S y x1 + x2
+2
+∈S y S es convexo, entonces
+2
+3
+ x1 + x2
+2
+
++ 1
+3x3 = x1 + x2 + x3
+3
+∈S.
+El punto x1 + x2 + x3
+3
+, también es diametral hacia adelante, luego de la definición del
+supremo, existe x4 ∈S tal que
+
+x1 + x2 + x3
+3
+−x4
+     > d −ϵ
+32 = d −ϵ
+9.
+Así, podemos construir una sucesión recurrente {xn} ⊂S, tal que
+∥yn −xn+1| > d −ϵ
+n2 ,
+donde,
+yn =
+n
+X
+i=1
+xi
+n = n −1
+n
+ x1 + · · · + xn−1
+n −1
+
++ 1
+nxn ∈S.
+Ahora, tomemos x ∈Conv {x1, . . . , xn}, y sea 0 < αi < 1 para 1 ≤l ≤n, donde
+x =
+n
+X
+i=1
+αixi, con αi + · · · + αn = 1 y αi > 0.
+Entonces, si α = m´axi αi tenemos 0 < α < 1, así
+yn =
+n
+X
+i=1
+xi
+n =
+n
+X
+i=1
+xi
+n + x
+nα −x
+nα =
+n
+X
+i=1
+xi
+n −
+n
+X
+i=1
+αixi
+nα
++ x
+nα
+=
+n
+X
+i=1
+  1
+n −αi
+nα
+
+xi + x
+nα.
+Por otra parte, observemos que
+n
+X
+i=1
+  1
+n −αi
+nα
+
++ 1
+nα =
+n
+X
+i=1
+1
+n −1
+αn
+n
+X
+1
+αi + 1
+nα = n
+n = 1.

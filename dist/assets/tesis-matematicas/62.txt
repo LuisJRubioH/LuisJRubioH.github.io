@@ -1,0 +1,35 @@
+52
+Capítulo 3. Resultados de punto fijo
+Corolario 3.2. Sea X un espacio de f-Banach y K es un conjunto débilmente f-
+compacto, entonces toda colección de subconjuntos débilmente f-cerrados de K con la
+P.I.F tiene intersección no vacía.
+Demostración. Sea K un conjunto débilmente f-compacto. Por la Proposición 3.1 se
+tiene que toda colección de subconjuntos débilmente f-cerrados de K con la P.I.F tiene
+intersección no vacía.
+Un resultado similar se tiene para un conjunto débilmente b-compacto.
+Proposición 3.2. Sea K no vacío, convexo y débilmente f-compacto. Considere la
+colección {Cα}α∈∆de subconjuntos de K tal que Cα es no vacío, convexo y débilmente
+f-cerrado, para todo α ∈∆. Además, si α1, α1 ∈∆, entonces se tiene que Cα1 ⊆Cα2
+o Cα2 ⊆Cα1. Entonces
+\
+α∈∆
+Cα ̸= ∅.
+Demostración. Sea K no vacío, convexo y débilmente f-compacto. Considere una co-
+lección {Cα}α∈∆de subconjuntos de K, tal que cada Cα es no vacío, convexo y débil-
+mente f-cerrado. Veamos que {Cα}α∈∆tiene la P.I.F. Sean α1, α2, . . . , αm ∈∆, pode-
+mos considerar los Cαi, con 1 ≤i ≤m con el siguiente orden Cα1 ⊂Cα2 ⊂· · · ⊂Cαm,
+ya que en otro caso, se hace un reordenamiento debido a que ellos son comparables
+por pares. Así, tenemos que
+m
+\
+i=1
+Cαi = Cα1 ̸= ∅.
+Luego, por el Corolario 3.2 se tiene que
+\
+α∈∆
+Cα ̸= ∅.
+Considere D un subconjunto de un conjunto K y T : K →K una aplicación. El
+conjunto D se dice ser T-invariante si T(D) ⊆D.
+Definición 3.2. Sea K no vacío, f-cerrado y convexo subconjunto de X y T : K →K
+una aplicación. Se dice que K es minimal T-invariante si T(K) ⊆K y K no tiene
+un subconjunto propio no vacío, f-cerrado y convexo el cual es T-invariante.

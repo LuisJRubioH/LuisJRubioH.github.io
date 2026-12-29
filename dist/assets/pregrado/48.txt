@@ -1,0 +1,100 @@
+38
+Capítulo 2. El método variacional
+Lema 2.17. El problema (2.15) tiene solución débil.
+Demostración. Considere la bola Br con la topología débil de H1
+0[a, b].
+Br =
+
+v ∈H1
+0[a, b] :
+∥v∥H1 ≤r
+
+.
+y el funcional Φ|Br : Br −→R
+Como Φ|Br es semicontinuo inferiormente en la topología débil de H1
+0[a, b] y Br es compacta
+en la topología débil de H1
+0[a, b], entonces por el Teorema A (Teorema 1.43), existe u0 ∈Br,
+tal que
+Φ(u0) = m´ın
+v∈Br Φ|Br(v).
+Por el Lema 2.14 se tiene que Φ|Br es Fréchet diferenciable y de la de nición 1.19 y la
+proposición 1.8 se sigue
+Φ′|Br(u0) = 0.
+Además,
+0 = Φ′(u0)v =
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v −
+Z b
+a
+f(t, u0)v,
+v ∈H1
+0[a, b].
+Esto es,
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v =
+Z b
+a
+f(t, u0)v,
+v ∈H1
+0[a, b].
+Por lo tanto, u0 es solución débil del problema (2.15).
+Paso 3. Aquí, veremos la regularidad de las soluciones débiles del problema (2.15).
+Lema 2.18. Toda solución débil del problema (2.15) es de clase C2[a, b].
+Demostración. Sea u0 ∈H1
+0[a, b] una solución débil del problema (2.15), entonces
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v =
+Z b
+a
+f(t, u0)v,
+∀v ∈H1
+0[a, b].
+Luego,
+Z b
+a
+pu′
+0v′
+=
+Z b
+a
+f(t, u0)v −
+Z b
+a
+qu0v
+=
+Z b
+a
+[f(t, u0)v −qu0v]
+=
+−
+Z b
+a
+[qu0 −f(t, u0)] v,
+∀v ∈H1
+0[a, b].
+Tomando u = pu′
+0 y ϕ = v, tenemos
+Z b
+a
+uϕ′ = −
+Z b
+a
+[qu0 −f(t, u0)] ϕ,
+∀ϕ ∈H1
+0[a, b].

@@ -1,0 +1,53 @@
+60
+Capítulo 3. Resultados de punto fijo
+Así, r0 ∈F.
+Afirmación 5. F es convexo. Sean a, b ∈F, definamos γ(t) = at + (1 −t)b con
+t ∈[0, 1]. Luego,
+∥γ(t) −x| = ∥at + (1 −t)b −x|
+= ∥at + (1 −t)b −(xt + (1 −t)x)|
+= ∥(a −x)t + (1 −t)(b −x)|
+≤∥(a −x)t| + ∥(1 −t)(b −x)|
+= t∥a −x| + (1 −t)∥b −x|
+≤ts′ + (1 −t)s′ = s′.
+Lo que muestra que γ(t) ∈F, para todo t ∈[0, 1].
+Afirmación 6. F es T-invariante. Tome v1 ∈F. Por el Lema 3.1, tenemos que
+K = conv(T(K)). Sea v ∈K, y ϵ > 0, elegimos v0 =
+m
+X
+i=1
+λiTyi, con yi ∈K, λi > 0,
+m
+X
+i=1
+λi = 1 y ∥v0 −v| < ϵ. Entonces
+∥Tv1 −v| = ∥Tv1 −v + v0 −v0|
+≤∥Tv1 −v0| + ∥v0 −v|
+=
+     Tv1 −
+m
+X
+i=1
+λiTyi
+      + ∥v0 −v|
+≤
+m
+X
+i=1
+λi∥Tv1 −Tyi| + ∥v0 −v|
+≤
+m
+X
+i=1
+λi∥v1 −yi| + ∥v0 −v|
+≤
+m
+X
+i=1
+λis′ + ∥v0 −v|
+= s′ + ∥v0 −v| < s′ + ϵ.
+Como ϵ > 0 fue arbitrario, se tiene que Tv1 ∈F, lo que muestra que F es T-invariante.
+Hemos mostrado que F es un subconjunto de K no vacío, f-cerrado, convexo y
+T-invariante. Por la minimalidad de K, se tiene que F = K.
+Ahora, supongamos que s′ < d = Diam(K). Defina δ = s + d
+2
+, luego, s′ < δ < d.

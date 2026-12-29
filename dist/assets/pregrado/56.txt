@@ -1,0 +1,56 @@
+46
+Capítulo 2. El método variacional
+Concluimos que
+∥unj −u∥2
+H1 →0.
+Así, unj converge a u en la norma de H1
+0[a, b]. Por lo tanto, el funcional Φ satisface la condición
+de Palais-Smale.
+Lema 2.25. El problema (2.30) tiene solución débil no trivial.
+Demostración. Hemos mostrado que Φ : H1
+0[a, b] −→R de nido en (2.32) es de clase C1 y
+satisface la condición de Palais-Smale.
+Por otro lado, en la demostración del Lema 2.23 se mostró que existe r > 0 tal que 0 <
+∥u∥H1 < r, tomando en la Proposición 2.23 parte (ii)
+ρ0 > r y e = ρ0v,
+se sigue que
+∥e∥H1 > r.
+Además, por Proposición 2.23 tenemos que
+Φ(0) = 0 y e = Φ(e) ≤0,
+de modo que
+b = ´ınf{Φ(u) : ∥u∥H1 = r} > m´ax{Φ(0), Φ(e)} = a.
+Ahora, considere
+Γ = {γ ∈C([0, 1]; H1
+0) : γ(0) = 0 y γ(1) = e}
+y de na
+c = ´ınf
+γ∈Γ m´ax
+t∈[0,1] Φ(γ(t)).
+Entonces por el Teorema del Paso de la Montaña (Teorema 1.46), se sigue que c ≥b y c es
+un valor crítico de Φ, esto es, existe u0 ∈H1
+0[a, b] tal que Φ′(u0) = 0 y Φ(u0) = c. Lo que
+implica que Φ′(u0)v = 0, esto es,
+Φ′(u0)v =
+Z b
+a
+u′
+0v′ −
+Z b
+a
+u2
+0v = 0.
+Por lo tanto, u0 es una solución débil del problema (2.30).
+Paso 3. Vamos a determinar la regularidad de las soluciones débiles del problema (2.30).
+Lema 2.26. Toda solución débil u0 del problema (2.30) es de clase C2[a, b].
+Demostración. Sea u0 ∈H1
+0[a, b] una solución débil del problema (2.30), entonces
+Z b
+a
+u′
+0v′ −
+Z b
+a
+u2
+0v = 0,
+∀v ∈H1
+0[a, b].

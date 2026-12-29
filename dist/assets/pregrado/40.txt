@@ -1,0 +1,120 @@
+30
+Capítulo 2. El método variacional
+Luego,
+
+Z b
+a
+pu′
+nv′ −
+Z b
+a
+pu′v′
+
+=
+
+Z b
+a
+p (u′
+n −u′) v
+
+≤
+ Z b
+a
+p2|u′
+n −u′|2
+  1
+2  Z b
+a
+|v|2
+  1
+2
+≤
+ˆp ∥un −u∥
+H1 ∥v∥
+H1 −−−→
+n→∞0,
+donde, ˆp = m´ax {p(t) : t ∈[a.b]}
+
+Z b
+a
+qunv −
+Z b
+a
+quv
+     =
+
+Z b
+a
+q (un −u) v
+
+=
+
+Z b
+a
+q (un −u) v
+
+≤
+ Z b
+a
+q2|un −u|2
+  1
+2  Z b
+a
+|v|2
+  1
+2
+≤
+ˆq ∥un −u∥
+L2 ∥v∥
+L2 −−−→
+n→∞0,
+donde, ˆq = m´ax {q(t) : t ∈[a.b]}
+
+Z b
+a
+fv −
+Z b
+a
+fv
+     = 0.
+Lo anterior muestra que Φ′(un)v −→Φ′(u)v. Por la Proposición 1.18, el funcional Φ es Fréchet
+diferenciable.
+De nición 2.8. Sea u0 ∈H1
+0[a, b], diremos que u0 es una solución débil del problema (2.1)
+si satisface la siguiente igualdad
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v =
+Z b
+a
+fv,
+∀v ∈H1
+0[a, b].
+(2.11)
+Observación 2.5. Notar que u0 ∈H1
+0[a, b] es una solución débil del problema (2.1) si es
+un punto crítico de Φ. Es necesario tener en cuenta que en H1
+0[a, b] vamos a trabajar con la
+derivada en el sentido débil.
+Lema 2.9. La solución débil del problema (2.1) existe y es única.
+Demostración.
+Existencia. Considere la bola Br con la topología débil de H1
+0[a, b].
+Br =
+
+v ∈H1
+0[a, b] : ∥v∥H1 ≤r
+
+.
+y el funcional Φ|Br : Br −→R.
+Como Φ|Br es semicontinuo inferiormente en la topología débil de H1
+0[a, b] y Br es compacta
+en la topología débil de H1
+0[a, b], entonces por el Teorema A (Teorema 1.43), existe u0 ∈Br,
+tal que
+Φ(u0) = m´ın
+v∈Br Φ|Br(v).

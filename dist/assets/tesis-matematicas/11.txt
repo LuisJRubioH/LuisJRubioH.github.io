@@ -1,0 +1,29 @@
+1
+Introducción
+Los espacios asimétricos fueron introducidos por primera vez por Wilson en [17],
+como espacios cuasimétricos y luego estudiados por muchos autores, como en [3],
+[4], [13], [15], entre otros. Un espacio asimétrico es una generalización de un espacio
+métrico donde la distancia no cumple el axioma de simetría. En este caso se cuenta
+con dos topologías definidas sobre el mismo espacio, la topología hacia adelante y la
+topología hacia atrás, como se puede encontrar en [12], por lo que, para nociones como
+convergencia, completitud y compacidad, se consideran dos versiones, a saber hacia
+adelante y hacia atrás. Estos conceptos fueron estudiados en el contexto asimétrico en
+[4], y complementados en [5, 6, 7, 8, 9] donde se presentan los resultados básicos sobre
+espacios normados asimétricos y cuyos resultados fueron posteriormente ampliados en
+[3].
+El estudio de los puntos fijos para distintos tipos de aplicaciones, en diferentes ti-
+pos de espacios con ciertas propiedades geométricas y topológicas en la teoría clásica,
+como los presentados en [11], han sido extendidos a espacios asimétricos, por ejem-
+plo, en [13], se introdujo la noción de una contracción hacia adelante y hacia atrás
+para demostrar el Principio de Contracción de Banach en espacios asimétricos; en
+[15], se presentaron algunos resultados de punto fijo para aplicaciones del tipo ψF
+contracciones y aplicaciones a la teoría de fractales.
+En este trabajo, el Capítulo 1 de preliminares consta de cuatro secciones donde se
+hace referencia a algunos teoremas importantes del análisis matemático extendidos a
+espacios asimétricos; dichos resultados son fundamentales para llevar a cabo el objetivo
+del mismo, el cual es estudiar algunos resultados sobre punto fijo de aplicaciones no-
+expansivas en el contexto de los espacios asimétricos.
+Luego, en el Capítulo 2, se presentan las definiciones y resultados del análisis funcional
+asimétrico, iniciando con la definición de espacios normados asimétricos, así como las
+nociones de la topología débil y la estructura normal en estos espacios, siendo esta
+última una propiedad geométrica de los espacios de Banach ampliamente estudiada

@@ -1,0 +1,36 @@
+Capítulo 2
+Contextualización del Proyecto
+2.1
+Definición del Problema
+2.1.1
+Planteamiento del Problema
+La deserción estudiantil en educación superior representa la interrupción de una trayectoria for-
+mativa y plantea dificultades para la permanencia y el acompañamiento académico. Su medición
+depende del nivel analizado, de la definición de salida y del tiempo de seguimiento; por ello, no deben
+compararse directamente tasas anuales, porcentajes acumulados por cohorte y proporciones de no
+graduación. En Colombia, el Ministerio de Educación Nacional reportó una tasa de deserción anual
+de 8,97 % para 2023, con cierre estadístico de 2024. El indicador considera la ausencia de matrícula
+durante dos o más periodos consecutivos y excluye al SENA del cálculo tecnológico señalado en la
+publicación [Min25]. Esta cifra sitúa el problema en el contexto nacional, pero no mide el retiro de
+un curso de OULAD ni constituye una prevalencia transferible a este estudio.
+En modalidades virtuales o mediadas por plataformas digitales, el seguimiento dispone de re-
+gistros de participación que permiten examinar señales anteriores a una salida. Sin embargo, los
+estudios sobre MOOC, cursos universitarios a distancia y programas de educación superior no nece-
+sariamente comparten población, compromiso de matrícula ni definición de abandono. La revisión
+de esos trabajos permite reconocer factores y métodos de predicción, pero sus tasas y desempeños
+requieren interpretarse dentro del diseño de cada investigación [CFZX24, JGM19]. En consecuen-
+cia, la delimitación del evento y del instante de observación debe preceder a la comparación de
+resultados.
+En los entornos de aprendizaje virtual o mediados por Sistemas de Gestión de Aprendizaje
+(LMS), las plataformas registran de manera continua las interacciones de los estudiantes con los
+recursos educativos, las evaluaciones, los foros, los contenidos y las actividades del curso. Estos
+registros permiten observar señales de participación, como la frecuencia de acceso; de continuidad,
+como la regularidad de interacción, el tiempo transcurrido desde la última actividad y la variación
+semanal de la participación; de intensidad de uso, como el número de clics y el uso de recursos
+educativos; y de participación académica, como la entrega de evaluaciones, que pueden anteceder al
+retiro formal [KHZ17, JGM19]. Sin embargo, la sola disponibilidad de datos no garantiza su aprove-
+chamiento para la toma de decisiones educativas; por el contrario, muchas instituciones continúan
+actuando de forma reactiva, cuando la pérdida de participación ya se ha convertido en retiro, fracaso
+académico o desvinculación definitiva [KM23].
+Desde la perspectiva de la analítica de aprendizaje y la minería de datos educativos, el com-
+portamiento en un LMS se describe mediante patrones observables de interacción: cómo, cuándo,

@@ -1,0 +1,91 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+49
+Note que
+Sn(xn) =
+
+1 −1
+n
+
+Txn + 1
+nx0 = xn.
+(3.10)
+Como K es f-compacto y T(K) ⊂K, entonces existe una subsucesión {Txnj} y u ∈K
+con Txnj
+f→u, cuando j →∞. Más aún,
+  xnj −u
+   ≤
+
+
+1 −1
+nj
+
+Txnj −1
+nj
+x0 −u
+
+≤
+  Txnj −u
+   + 1
+nj
+  Txnj
+   + 1
+nj
+∥x0|
+=
+  Txnj −u
+   + 1
+nj
+  Txnj + u −u
+   + 1
+nj
+∥x0|
+≤
+  Txnj −u
+   + 1
+nj
+  Txnj −u
+   + 1
+nj
+∥u| + 1
+nj
+∥x0|
+=
+
+1 + 1
+nj
+    Txnj −u
+   + 1
+nj
+(∥x0| + ∥u|) .
+Así que
+xnj =
+
+1 −1
+nj
+
+Txnj + 1
+nj
+x0
+f→u,
+j →∞.
+(3.11)
+Como T es f-continua, entonces Txnj
+f→Tu, cuando j →∞. Lo que implica que
+Tu = u por la unicidad del límite. Así, T tiene un punto fijo en K.
+Otro resultado interesante sobre aplicaciones no-expansivas en espacios asimétricos
+es el siguiente
+Teorema 3.5. Sea X un espacio f-Banach, K un subconjunto no vacío, convexo, f-
+cerrado y f-acotado de X. Suponga que T : K →K es f-no-expansiva, (T −I)(K) es
+un subconjunto f-cerrado de X y la f-convergencia implica la b-convergencia. Entonces
+T tiene un punto fijo en K.
+Demostración. Supongamos que x0 ∈K. Luego, existe r > 0 tal que K ⊆B+(x0, r)
+ya que K es f-acotado. De modo que
+∥x −x0| < r,
+para todo
+x ∈K.
+(3.12)
+Como T es f-no-expansiva, tenemos
+∥Tx −Tx0| ≤∥x −x0| < r,
+para todo
+x ∈K.
+(3.13)

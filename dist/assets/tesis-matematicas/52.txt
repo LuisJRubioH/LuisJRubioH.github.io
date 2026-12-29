@@ -1,0 +1,49 @@
+42
+Capítulo 3. Resultados de punto fijo
+Análogamente, una aplicación T : X →X se dice ser Lipschitz hacia atrás si
+existe un número real no negativo l tal que
+d(Tx, Ty) ≤ld(y, x),
+para todo
+x, y ∈X.
+(3.2)
+El valor más pequeño de l en (3,2) será llamado la b-constante de Lipschitz de T
+y la denotaremos por lb.
+De acuerdo a lo anterior
+• La aplicación T se dirá no-expansiva hacia adelante si 0 < kf ≤1 y/o
+no-expansiva hacia atrás si 0 < kb ≤1.
+• La aplicación T se dirá contracción hacia adelante si 0 < kf < 1 y/o se dirá
+contracción hacia atrás si 0 < kb < 1.
+Además, la aplicación T : X →X es llamada contractiva hacia adelante si, se
+tiene que
+d(Tx, Ty) < d(x, y);
+para todo
+x, y ∈X,
+con
+x ̸= y.
+(3.3)
+De manera similar, T : X →X es llamada contractiva hacia atrás si, se tiene que
+d(Tx, Ty) < d(y, x);
+para todo
+x, y ∈X,
+con
+x ̸= y.
+(3.4)
+En la Figura 3.1 se muestra el diagrama de la relación entre las aplicaciones no-
+expansivas, las contracciones y las aplicaciones contractivas en espacios asimétricos.
+El siguiente ejemplo se muestra que no toda contracción hacia adelante es una
+contracción hacia atrás.
+Ejemplo 3.1.1 ([13]). Consideremos el espacio asimétrico (X, d) con distancia asi-
+métrica d : R × R →[0, ∞) definida por
+d(x, y) =
+
+
+
+
+
+y −x,
+si
+y ≥x;
+1
+4(x −y),
+si
+x > y.

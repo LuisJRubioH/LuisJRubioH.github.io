@@ -1,0 +1,42 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+55
+Como K es f-acotado, entonces existe b ∈K y M > 0 tal que d(b, x) = ∥x −b| < M,
+para todo x ∈K. Además,
+∥Txn −xn| =
+
+1
+nTxn −1
+na0
+     = 1
+n ∥Txn −a0| .
+Siendo K T-invariante, podemos elegir a0 de tal manera que a0 = Tb. Luego, ya que
+T es f-no expansiva, se tiene
+∥Txn −xn| = 1
+n ∥Txn −a0| = 1
+n ∥Txn −Tb|
+≤1
+n ∥xn −b| ≤
+  1
+n
+
+M.
+Así, ∥Txn −xn| →0 cuando n →∞. Ahora, considerando la sucesión siguiente
+{zn = Txn −xn} ⊆X, y la hipótesis de que la f-convergencia implica la b-convergencia,
+se logra mostrar (3.15).
+A continuación, presentamos una versión asimétrica del Lema de Goebel-Karlovitz,
+que en conjunto con el Lema 3.2, constituyen la parte central de la demostración del
+Teorema 3.6.
+Lema 3.3 (Lema del tipo Goebel-Karlovitz). Sea X un espacio f-Banach, K ⊂X
+no vacío, convexo, f-cerrado, débilmente f-compacto, f-acotado. Considere T : K →K
+una aplicación f-no-expansiva. Suponga que la f-convergencia implica la b-convergencia.
+Si K es minimal T-invariante, entonces
+l´ım
+n→∞∥xn −x| = Diam(K),
+para todo
+x ∈K,
+donde {xn} es una sucesión de f-aproximación de punto fijo para T en K.
+Demostración. Como K es f-acotado, existe y0 ∈K, M > 0 tal que ∥x −y0| < M,
+para todo x ∈K. Por el Lema 3.2, existe {xn} ⊆K tal que
+l´ım
+n→∞∥xn −Txn| = 0.
+(3.16)

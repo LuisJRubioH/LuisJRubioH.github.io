@@ -1,0 +1,18 @@
+Bibliografía
+[1] Ambrosetti, A. and Rabinowitz, P. H. (1973). Dual variational methods in critical point
+theory and applications. J. Funct. Anal., 14(4), 349-381.
+[2] Badiale, M. and Serra, E. (2010). Semilinear Elliptic Equations for Beginners. Springer-
+Verlag. Nueva York.
+[3] Brezis, H. (2010). Functional Analysis, Sobolev Spaces and Partial Di erential Equations.
+Springer-Verlag. Nueva York.
+[4] Costa, D. G. (2010). An invitation to variational methods in di erential equations
+Springer-Verlag.
+[5] de Figueiredo, D. G.(1988). Métodos variacionais em equações diferenciais. Mat. Univ. 7,
+21-47.
+[6] Hewitt, E. and Stromberg, K. (1965). Real and Abstract Analysis: a modern treatment of
+the theory of functions of a real variable. Springer-Verlag.
+[7] Rabinowitz, P. H. (1983). Some aspects of critical point theory. MRC Technical Report
+# 2465, Madison.
+[8] Royden, H. L. and Fitzpatrick, P. (1968). Real Analysis. McMillan Publishing Co. Inc,
+New York.
+48

@@ -1,0 +1,88 @@
+12
+Capítulo 1. Preliminares
+tomando límite en la igualdad anterior
+Z b
+a
+uϕ′ = −
+Z b
+a
+vϕ,
+∀ϕ ∈C1
+C[a, b],
+lo que implica que u ∈H1[a, b] y u′ = v. Así, tenemos que {un} ⊂H1[a, b] converge en
+H1[a, b].
+Como {un} es arbitraria, entonces H1[a, b] es completo.
+Observación 1.7. Sean X = C1
+0[a, b] y X la clausura de X en H1[a, b]. Considere {un} ⊂X
+una sucesión de Cauchy. Por la desigualdad de Wirtinger tenemos
+Z b
+a
+|u′|2 +
+Z b
+a
+u2 ≤
+Z b
+a
+|u′|2 + 1
+c
+Z b
+a
+|u′|2,
+∀u ∈X,
+luego,
+ Z b
+a
+|u′|2 +
+Z b
+a
+u2
+  1
+2
+≤
+r
+1 + 1
+c
+ Z b
+a
+|u′|2
+  1
+2
+,
+∀u ∈X,
+esto muestra que {un} ⊂H1[a, b] es también una sucesión de Cauchy y al ser H1[a, b] com-
+pleto, entonces el límite de un está en H1[a, b]. Por lo tanto, X ⊂H1[a, b]. Lo que nos permite
+identi car a X como un subespacio de H1[a, b].
+De nición 1.29. Sean X = C1
+0[a, b] y X la clausura del espacio C1
+0[a, b] en H1[a, b] con la
+norma (1.22), denotaremos al subespacio X ⊂H1[a, b] como H1
+0[a, b] = X.
+Teorema 1.30. Sea u ∈H1[a, b]. Entonces u ∈H1
+0[a, b] si y sólo si u = 0 en ∂I, donde
+I=[a,b].
+Demostración. Véase [3], pág. 218.
+Observación 1.8. Por el Teorema 1.30, el espacio H1
+0[a, b] se puede de nir como:
+H1
+0[a, b] =
+
+u ∈H1[a, b] : u(a) = u(b) = 0
+
+.
+(1.23)
+Teorema 1.31 (Teorema Fundamental del Cálculo para la Integral de Lebesgue). Sea f una
+función de valor complejo, absolutamente continua en el intervalo [a, b]. Entonces f ′ ∈L1[a, b]
+y
+f(x) = f(a) +
+Z x
+a
+f ′(t),
+∀x ∈[a, b].
+Demostración. Véase [6], pág. 285.
+Lema 1.32. Sea u ∈L2[a, b] tal que
+Z b
+a
+uϕ′ = 0,
+∀ϕ ∈C1
+C[a, b].
+Entonces u es constante en casi toda parte (c.t.p) en [a, b].

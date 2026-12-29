@@ -1,0 +1,60 @@
+Proof. If b ∈Npn, then b ∈Apn(pn−1) and thus, b = c+jpn−1 for some c ∈Apn−1 and 0 ≤j <
+p. Since c ∈Apn−1, there are integers m1, . . . , mt such that c1mk
+1 +· · ·+ctmk
+t ≡c (mod pn−1).
+Note that if ps is the highest power of p that divides k, then k ≥ps ≥2s ≥2s; thus, if
+n > k + 1, then n −1 ≥2s + 1. Therefore, if some mi is not divisible by p, then by Lemma
+9, b = c + jpn−1 ∈Apn, a contradiction. It follows that all the mi are divisible by p. Since
+n −1 > k, we have pk divides c and we get the congruence c1(m1/p)k + · · · + ct(mt/p)k ≡
+c/pk (mod pn−k−1). Hence c/pk ∈Apn−k−1.
+We claim that c/pk + jpn−k−1 ∈Npn−k. On the contrary, if c1qk
+1 + · · · + ctqk
+t ≡c/pk +
+jpn−k−1 (mod pn−k) for some integers q1, . . . , qt, then by multiplying by pk we obtain that
+c1(pq1)k + · · · + ct(pqt)k ≡c + jpn−1 (mod pn), that is, b = c + jpn−1 ∈Apn, a contradiction.
+Thus, if a := c/pk + jpn−k−1, then a ∈Npn−k and b = c + jpn−1 = pka. This ends the
+proof.
+We now deﬁne a condition on the prime p and the polynomial, in such a way that the
+reverse inclusion in Lemma 10 holds. Most of the cases we are interested in satisfy this
+condition. When this condition fails, we must ﬁnd another way to tackle the problem of
+ﬁnding α(pn) for n ≥1.
+Let p be a prime and f(x1, . . . , xt) be any polynomial with coeﬃcients in Z. We say
+that a non-negative integer e is an exponent of p in f(x1, . . . , xt), if whenever pe divides an
+integer of the form f(m1, . . . , mt), then the quotient f(m1, . . . , mt)/pe is also of the form
+f(q1, . . . , qt) for some integers q1, . . . , qt.
+Lemma 11. The following statements are true.
+1. For every prime number p and k ≥1, k is an exponent of p in xk.
+2. If p = 2 or p is prime with p ≡1 (mod 4), then 1 is an exponent of p in the polynomial
+x2 + y2.
+3. If p is prime and p ≡3 (mod 4), then 2 is an exponent of p in the polynomial x2 + y2.
+4. The integer 2 is an exponent of the prime number 2 in the polynomial x2 + y2 + z2.
+Proof. (1) If pk divides mk, then p divides m and mk/pk = (m/p)k.
+(2) If p divides an integer of the form x2 + y2, then (x2 + y2)/p is a sum of two squares
+by Theorem 1.
+(3) If p ≡3 (mod 4) divides an integer of the form x2 + y2, then (x2 + y2)/p2 is a sum of
+two squares by Theorem 1.
+(4) Suppose 4 divides m2
+1 + m2
+2 + m2
+3 for integers m1, m2 and m3. Then m2
+1 + m2
+2 + m2
+3 is
+even, which implies that two out of the three integers m1, m2 and m3 are odd and one is even,
+or the three, m1, m2 and m3 are even. In the ﬁrst case, say m1 = 2w1 + 1, m2 = 2w2 + 1 and
+m3 = 2w3. Then, we have m2
+1+m2
+2+m2
+3 = 4(w2
+1+w2
+2+w1+w2+w2
+3)+2, which is not divisible
+by 4. Hence, m1, m2 and m3 are even. So, we can write m1 = 2w1, m2 = 2w2, m3 = 2w3 and,
+therefore, m2
+1 + m2
+2 + m2
+3 = 4(w2
+1 + w2
+2 + w2
+3). This ends the proof.
+7

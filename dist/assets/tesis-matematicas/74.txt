@@ -1,0 +1,33 @@
+64
+Bibliografía
+[1]
+C. Alegre. «The weak topology in finite dimensional asymmetric normed spa-
+ces». En: Topology and its Applications 264 (jun. de 2019). doi: 10.1016/j.
+topol.2019.06.047.
+[2]
+Ş. Cobzaş. «Completeness in quasi-metric spaces and Ekeland Variational Prin-
+ciple». En: Topology and its Applications 158.8 (2011), págs. 1073-1084. doi:
+10.1016/j.topol.2011.03.003.
+[3]
+Ş. Cobzaş. Functional Analysis in Asymmetric Normed Spaces. Springer, 2013.
+url: https://doi.org/10.1007/978-3-0348-0478-3.
+[4]
+J. Collins y J. Zimmer. «An asymmetric Arzelà-Ascoli theorem». En: Topology
+and its Applications 154 (2007), págs. 2312-2322. doi: 10.1016/j.topol.2007.
+03.006.
+[5]
+L. M. García-Raffi. «Compactness and finite dimension in asymmetric normed
+linear spaces». En: Topology and Its Applications - TOPOL APPL 153 (dic. de
+2005). doi: 10.1016/j.topol.2005.01.014.
+[6]
+L. M. García-Raffi, S. Romaguera y E. Sanchez Perez. «On Hausdorff asymme-
+tric normed linear spaces». En: Houston Journal of Mathematics 29 (ene. de
+2003).
+[7]
+L. M. García-Raffi, S. Romaguera y E. Sanchez Perez. «The bicompletion of an
+asymmetric normed linear space». En: Acta Mathematica Hungarica - ACTA
+MATH HUNG 97 (nov. de 2002), págs. 183-191. doi: 10.1023/A:1020823326919.
+[8]
+L. M. García-Raffi, S. Romaguera y E. Sanchez Perez. «The Dual Space of an
+Asymmetric Normed Linear Space». En: Quaestiones Mathematicae 26 (mar. de
+2003). doi: 10.2989/160736003094860469.

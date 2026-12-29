@@ -1,0 +1,52 @@
+viii
+Lista de Símbolos
+Símbolo
+Nombre
+B+(x0, ϵ)
+f-bolas abiertas.
+B−(x0, ϵ)
+b-bolas abiertas.
+B+(x, ϵ)
+bola cerrada hacia adelante.
+B−(x, ϵ)
+bola cerrada hacia atrás.
+τ +
+f-topología generada por f-bolas abiertas.
+τ −
+b-topología generada por las b-bolas abiertas.
+xn
+f→x0
+f-convergencia al punto x0.
+xn
+b→x0
+b-convergencia al punto x0.
+∥· |
+norma asimétrica.
+X∗
+espacio dual asimétrico.
+XS∗
+espacio dual.
+τ +
+w
+topología débil hacia adelante inducida por ∥· |.
+τ −
+w
+topología débil hacia atrás inducida por | · ∥.
+xn
+f⇀x0
+convergencia débil hacia adelante al punto x0.
+xn
+b⇀x0
+convergencia débil hacia adelante al punto x0.
+Diam(K)
+diámetro del conjunto K.
+rf
+u(K)
+radio hacia adelante del conjunto K.
+rb
+u(K)
+radio hacia atrás del conjunto K.
+rf(K)
+radio de Chebyshev hacia adelante de K.
+rb(K)
+radio de Chebyshev hacia atrás de K.

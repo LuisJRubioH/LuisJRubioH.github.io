@@ -1,0 +1,44 @@
+34
+Capítulo 2. Análisis funcional asimétrico
+Luego, para todo n ∈N
+∥vn| = ∥vn −z + z| ≤∥vn −z| + ∥z| ≤N + ∥z| = M.
+Por lo tanto, {vn} ⊂X es f-acotada.
+Para verificar el recíproco, sea z ∈X arbitrario, entonces
+∥vn −z| ≤∥vn| + ∥z| ≤N + ∥z| = M.
+De aquí se sigue que,
+sup
+n∈N
+∥vn −z| < ∞.
+lo que muestra el resultado deseado.
+Para una sucesión considerada como conjunto, la noción de acotado y f-acotado
+son equivalentes.
+Recordemos las siguientes definiciones:
+Definición 2.13. Sea H ⊂X, entonces la envolvente convexa de H, denotada Conv(H)
+es la intersección de todos los subconjuntos convexos que contiene a H, es decir,
+Conv(H) =
+\
+{S ⊆H | S es convexo} .
+(2.34)
+Para todo H ⊂X, denotaremos
+Hc =
+(
+α1h1 + α2h2 + · · · + αkhk | αk > 0, hk ∈H con
+k
+X
+i=1
+α1 = 1
+)
+.
+(2.35)
+Proposición 2.8. Sea H ⊂X, entonces Conv(H) = Hc.
+Definición 2.14. Sea (X, ∥· |) un espacio normado asimétrico. Considere S ⊂X y
+z ∈X. La distancia de z a S se define de la siguiente forma
+d(z, S) = ´ınf
+v∈S ∥v −z|
+y
+d(S, z) = ´ınf
+v∈S ∥z −v|.
+(2.36)
+Definición 2.15 (Sucesión diametral hacia adelante). Una sucesión no constante
+{vn} ⊂X es llamada diametral hacia adelante si
+a) {vn} y {−vn} son acotadas,

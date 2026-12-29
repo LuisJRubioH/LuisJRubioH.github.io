@@ -1,0 +1,20 @@
+Abstract
+In this work, initially, we introduce a preliminar chapter with  ve sections which are very
+important for its develpment. We talk about some importants theorems from Mathematical
+Analysis, Measure Theory and Functional Analysis; besides the main theorems related to the
+general purpose of this work, which is sttudying some results about variational methods and
+showing some applications to boundary value problems with a variational formulation, that
+is to say, we present a functional minimization theorem that will be called Theorem A, and
+the well known Mountain Pass Theorem by Ambrosetti and Rabinowitz.
+Following the chapter 2, we deal a linear problem through functional minimization method,
+where Theorem A will be applied. Once this part is  nished, we continue with a sublinear
+problem which will be easier due to the linear case.
+Finally, there will be shown a superlinear case. This is di erent from the two previous because
+the asociated fuctional is not bounded neither upperly nor lowly, for that reason we have to
+use the Mountain Pass Iheorem, wich is an important tool in the study of nonlinear analysis
+problems.
+Keywords: Banach space, boundary value problem, clasic solution, Fréchet derivative, fuc-
+tional, functional minimization method, Gâteaux derivative, Hilbert space, lower semiconti-
+nuity, Mountain Pass Theorem, Palais-Smale's condition, Sobolev space, variational methods,
+weak derivative, weak solution, weak tolopogy, Wirtinger inequality.
+iv

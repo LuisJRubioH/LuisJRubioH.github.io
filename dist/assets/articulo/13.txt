@@ -1,0 +1,42 @@
+Remark 20. By applying our method we obtain explicit descriptions of the sets A2n for all
+n ≥1, as follows. First of all, we determine N2n for all n ≥2. Note that N22 = {3 · 22−2}
+and N23 = {3 · 23−2}. For n > 3, we can write n = 2q + r, where r ∈{2, 3}. It follows by (3)
+that N2n = {22qa : a ∈N2r} = {2n−ra : a ∈N2r}. Then, it is easy to see that
+N2n = {3 · 2n−2} = {2n−2 + 2n−1}
+for all n ≥2.
+We recall that
+A2n = {a + an−12n−1 : a ∈A2n−1, an−1 ∈{0, 1}} \ N2n.
+By an induction argument on n, it is not diﬃcult to show that for all n ≥1, A2n consists of
+all elements of the form
+a0 + a1 · 2 + a2 · 22 + · · · + an−1 · 2n−1
+(7)
+where
+1. a0, a1, a2, . . . , an−1 ∈{0, 1},
+2. a0 + a1 · 2 + a2 · 22 + · · · + ai−1 · 2i−1 ∈A2i, i = 1, . . . , n −1.
+Now, assume that an element of the form (7) is not in A2n. Then there is some i, 2 ≤i ≤n,
+such that a0 + a1 · 2 + a2 · 22 + · · · + ai−1 · 2i−1 ∈N2i. Since N2i = {2i−2 + 2i−1}, we see that
+a0 = · · · = ai−3 = 0 and ai−2 = ai−1 = 1. So,
+a0 + a1 · 2 + a2 · 22 + · · · + an−1 · 2n−1 = 2i−2 + 2i−1 + ai2i + · · · + an−12n−1.
+Conversely, all elements of the form 2i−2+2i−1+ai2i+· · ·+an−12n−1, where ai, . . . , an−1 ∈
+{0, 1} are not in A2n. Therefore, A2n is the set of all integers of the form (7) such that the
+ﬁrst two nonzero coeﬃcients are not consecutive.
+With this description of A2n, we can also calculate α(2n).
+In fact, there are 2n−i−2
+elements of the form 2i−2 + 2i−1 + ai2i + · · · + an−12n−1 for 2 ≤i ≤n. So,
+α(2n) = 2n −
+n
+X
+i=2
+2n−i = 2n −(2n−1 −1) = 2n−1 + 1.
+Now, we compute α(pn) where p is an odd prime. In this case, the highest power of p
+that divides 2 is p0, so by Proposition 15 we have Np2 ⊆{jp : 0 < j < p} and Np3 = ∅,
+since Ap = Ip by Lemma 19.
+Proposition 21. Let p be a prime such that p ≡3 (mod 4) and n ≥2. Then Np2 = {jp :
+0 < j < p} and Np3 = ∅. The recurrence formula for α(pn) is given by
+α(pn) =
+(
+pα(pn−1),
+if n is odd;
+pα(pn−1) −p + 1,
+if n is even.
+13

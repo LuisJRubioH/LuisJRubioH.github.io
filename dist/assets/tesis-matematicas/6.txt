@@ -1,0 +1,38 @@
+vi
+Índice general
+Resumen
+iii
+Agradecimientos
+v
+1. Espacios asimétricos
+3
+1.1. Topología de un espacio asimétrico . . . . . . . . . . . . . . . . . . . .
+3
+1.2. Sucesiones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+10
+1.3. Completitud y compacidad
+. . . . . . . . . . . . . . . . . . . . . . . .
+16
+1.4. Continuidad para funciones
+. . . . . . . . . . . . . . . . . . . . . . . .
+17
+2. Análisis funcional asimétrico
+22
+2.1. Espacios normados asimétricos
+. . . . . . . . . . . . . . . . . . . . . .
+22
+2.1.1.
+La norma asimétrica de un operador lineal continuo
+. . . . . .
+25
+2.1.2.
+Topología débil en espacios normados asimétricos . . . . . . . .
+28
+2.2. Estructura normal en espacios asimétricos . . . . . . . . . . . . . . . .
+32
+3. Resultados de punto fijo
+41
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos . . . .
+41
+Bibliografía
+64

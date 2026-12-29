@@ -1,0 +1,33 @@
+2.2. Estructura normal en espacios asimétricos
+35
+b)
+l´ım
+n→∞d(vn+1, Conv{v1, . . . , vn}) = Diam{vn}.
+Note que una sucesión diametral hacia adelante {vn} tiene diámetro finito. En
+efecto, si {vn} es diametral hacia adelante, entonces
+∥vn −vm| ≤∥vn| + ∥−vm| ≤M1 + M2.
+Luego,
+sup
+m,n ∥vn −vm| ≤K,
+con
+K > 0.
+Definición 2.16. Un conjunto D ⊂X es llamado diametral hacia adelante si
+todos su puntos son diametrales hacia adelante.
+Lema 2.3. Sea {vn} una sucesión diametral hacia adelante. Si D = Conv{vn}, en-
+tonces D es un conjunto diametral hacia adelante.
+Demostración. Debemos probar que todo punto x ∈D es diametral hacia adelante.
+Sea x ∈D arbitrario, entonces
+x = α1vn1 + · · · + αkvnk, donde
+k
+X
+i=1
+αi = 1.
+(2.37)
+Como la combinación (2.37) es finita, podemos asumir sin pérdida de generalidad que
+n1 ≤n2 ≤· · · ≤nk, de donde se sigue que, si m ≥nk, entonces se tiene
+x ∈Conv {v1, · · · , vm} .
+Luego,
+d (vm+1, Conv {v1, . . . , vm}) =
+´ınf
+z∈Conv{v1,··· ,vm} ∥z −vm+1|
+≤∥x −vm+1|.

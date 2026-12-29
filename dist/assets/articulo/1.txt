@@ -1,0 +1,39 @@
+23
+11
+Article 19.6.7
+Journal of Integer Sequences, Vol. 22 (2019),
+2
+3
+6
+1
+47
+Counting Integers Representable as Images
+of Polynomials Modulo n
+Fabi´an Arias
+Facultad de Ciencias B´asicas
+Universidad Tecnol´ogica de Bol´ıvar
+Colombia
+farias@utb.edu.co
+Jerson Borja and Luis Rubio
+Departamento de Matem´aticas y Estad´ıstica
+Universidad de C´ordoba
+Colombia
+jersonborjas@correo.unicordoba.edu.co
+lrubiohernandez@correo.unicordoba.edu.co
+Abstract
+Given a polynomial f(x1, x2, . . . , xt) in t variables with integer coeﬃcients and
+a positive integer n, let α(n) be the number of integers 0 ≤a < n such that the
+polynomial congruence f(x1, x2, . . . , xt) ≡a (mod n) is solvable. We describe a method
+that allows us to determine the function α associated with polynomials of the form
+c1xk
+1 +c2xk
+2 +· · ·+ctxk
+t . Then, we apply this method to polynomials that involve sums
+and diﬀerences of squares, mainly to the polynomials x2 +y2, x2 −y2, and x2 +y2 +z2.
+1
+Introduction
+For a polynomial f(x1, x2, . . . , xt) in t variables with integer coeﬃcients, consider the poly-
+nomial congruence
+f(x1, x2, . . . , xt) ≡a (mod n)
+(1)
+1

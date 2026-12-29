@@ -1,0 +1,46 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+45
+Demostración. Iniciamos construyendo una sucesión en X de la siguiente manera:
+Tome x0 ∈X. Definimos
+x1 = Tx0,
+x2 = T 2x0,
+x3 = T 3x0,
+. . .
+, xn = T nx0.
+Como T es una b-contracción, existe k = kb, tal que 0 < k < 1. Luego, se tiene que
+d(xm+1, xm) = d(Txm, Txm−1)
+≤kd(xm−1, xm) = kd(Txm−2, Txm−1)
+≤k2d (xm−1, xm−2) = k2d (Txm−2, Txm−3)
+≤k3d (xm−3, xm−2) = k3d (Txm−4, Txm−3)
+≤k4 (d(xm−3, xm−4)) = k4d (Txm−4, xm−5)
+≤· · · ≤λkm.
+donde λ = m´ax {d (x1, x0) , d (x0, x1)}. Ahora, mostraremos que la sucesión es de b-
+Cauchy, para ello consideremos m ≤n, entonces se debe seguir el siguiente orden
+Figura 3.2: Orden de los subíndices para una sucesión de b-Cauchy
+De acuerdo al orden mostrado en la Figura 3.2, se tiene que
+d(xn, xm) ≤d(xn, xn−1) + d(xn−1, xn−2) + · · · + d(xm+1, xm)
+≤kn−1λ + kn−2λ + . . . + kmλ
+=
+ kn−1 + kn−2 + . . . + km+1 + km
+λ
+=
+ km + km+1 + · · · + kn−2 + kn−1
+λ
+=
+ km −kn
+1 −k
+
+λ ≤λ
+  km
+1 −k
+
+.
+Como 0 < k < 1, entonces
+km
+1 −k →0, cuando m es lo suficientemente grande. De
+modo que
+d(xn, xm) ≤λ
+  km
+1 −k
+
+→0.

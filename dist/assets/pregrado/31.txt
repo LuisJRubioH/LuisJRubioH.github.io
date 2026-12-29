@@ -1,0 +1,38 @@
+1.5. Un teorema de minimización y el Teorema del Paso de la Montaña
+21
+esto es, V ⊂Φ−1(a, ∞). Luego, Φ−1(a, ∞) es abierto en la topología débil σ(X, X′).
+Así, Φ−1(−∞, a] es cerrado en la topología débil. Por lo tanto, Φ es débilmente semicontinuo
+inferiormente.
+De nición 1.45 (Condición de Palais-Smale). Sean E un espacio de Hilbert y Φ : E →R un
+funcional de clase C1. Diremos que Φ satisface la condición de Palais-Smale si toda sucesión
+{un} ⊂E tal que
+Φ(un) es acotado
+y
+∇Φ(un) →0,
+(1.30)
+posee una subsucesión convergente con la norma de E.
+Observación 1.15. Por la desigualdad de Cauchy-Schwarz
+|⟨∇Φ(un), v⟩| = ∥∇Φ(un)∥E∥v∥E;
+∀v ∈E.
+(1.31)
+Luego, la segunda condición en (1.30) es equivalente a decir que
+|⟨∇Φ(un), v⟩| = εn∥v∥E;
+∀v ∈E,
+(1.32)
+cuando εn →0.
+Teorema 1.46 (Teorema del Paso de la Montaña). Sean E un espacio de Hilbert y Φ : E →R
+un funcional de clase C1, que satisface la condición de Palais-Smale. Suponga que existen
+r > 0, e ∈E, con ∥e∥E > r tales que
+b = ´ınf{Φ(u) : ∥u∥E = r} > m´ax{Φ(0), Φ(e)} = a.
+(1.33)
+Sea
+Γ = {γ ∈C([0, 1]; E) : γ(0) = 0 y γ(1) = e},
+(1.34)
+y de na
+c = ´ınf
+γ∈Γ m´ax
+t∈[0,1] Φ(γ(t)),
+(1.35)
+entonces c ≥b y c es un valor crítico de Φ, esto es, existe u0 ∈E tal que Φ′(u0) = 0 y
+Φ(u0) = c.
+Demostración. Véase [4], pág. 31.

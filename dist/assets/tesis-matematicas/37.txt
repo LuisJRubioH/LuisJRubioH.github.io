@@ -1,0 +1,35 @@
+2.1. Espacios normados asimétricos
+27
+Proposición 2.3 (Alegre, C. [1]). Si (X, ∥· |) es un espacio normado asimétrico,
+entonces f ∈X∗si, y sólo si, existe M > 0 tal que
+f(x) ≤M∥x|,
+para todo x ∈X.
+(2.14)
+Si (X, ∥·|) es un espacio normado asimétrico, definimos el dual del espacio normado
+(X, ∥· ∥S) como sigue:
+XS∗=
+
+f : (X, ∥· ∥S) →(R, ∥· |u) : f es lineal y continua
+
+.
+(2.15)
+A diferencia del caso simétrico, el espacio X∗no necesariamente es un espacio vectorial,
+de hecho, X∗es un cono del espacio normado XS∗donde (XS∗, ∥· ∥S) es el espacio
+dual del espacio normado (X, ∥· ∥S).
+En los espacios normados asimétricos, se tienen resultados importantes como el
+Teorema de Hanh Banach, entre otros que son de gran relevancia en la teoría clásica
+del análisis funcional.
+Dado X un espacio vectorial real. Un funcional p : X →R es llamado sublineal si
+i) Para cada λ ≥0 y cada x ∈X, p(λx) = λp(x).
+ii) Para cada x, y ∈X, p(x + y) ≤p(x) + p(y).
+En particular, si p(x) ≥0, entonces p es llamado una seminorma asimétrica.
+En [3], se presenta una versión asimétrica del Teorema de extensión de funcionales
+lineales de Hahn Banach.
+Teorema 2.1 (Cobzaş, Ş. [3]). Sea X un espacio vectorial sobre R y p : X →R un
+funcional sublineal.
+1. Si Y es un subespacio de X y φ0 : Y →R es un funcional lineal continua en
+el espacio seminormado asimétrico (Y, p|Y ), entonces existe un funcional lineal
+continuo φ : X →R tal que
+φ|Y = φ0
+y
+∥φ|p = ∥φ0|p.

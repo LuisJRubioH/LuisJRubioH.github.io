@@ -1,0 +1,24 @@
+vii
+Lista de abreviaciones
+f-abierto
+abierto hacia adelante.
+b-abierto
+abierto hacia atrás.
+f-cerrado
+cerrado hacia adelante.
+b-cerrado
+cerrado hacia atrás.
+f-convergente
+convergente hacia adelante.
+b-convergente
+convergente hacia atrás.
+f-compacto
+compacto hacia adelante.
+b-compacto
+compacto hacia atrás.
+f-Banach
+espacio normado asimétrico f-completo.
+b-Banach
+espacio normado asimétrico b-completo.
+biBanach
+espacio normado asimétrico f-completo y b-completo.

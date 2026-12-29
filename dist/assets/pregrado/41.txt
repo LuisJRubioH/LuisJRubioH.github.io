@@ -1,0 +1,113 @@
+2.1. Problema lineal
+31
+Por el Lema 2.7 se tiene que Φ|Br es Fréchet diferenciable; de la de nición 1.19 y la proposición
+1.8 se sigue
+Φ′|Br(u0) = 0.
+Además,
+0 = Φ′(u0)v =
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v −
+Z b
+a
+fv,
+∀v ∈H1
+0[a, b].
+Esto es,
+Z b
+a
+pu′
+0v′ +
+Z b
+a
+qu0v =
+Z b
+a
+fv,
+∀v ∈H1
+0[a, b].
+(2.12)
+Por lo tanto, u0 es una solución débil del problema (2.1).
+Unicidad. Supongamos que existen u1, u2 ∈H1
+0[a, b] dos soluciones débiles del problema
+(2.1), entonces u1 y u2 satisfacen la igualdad (2.11), esto es
+Z b
+a
+pu′
+1v′ +
+Z b
+a
+qu1v =
+Z b
+a
+fv,
+y
+Z b
+a
+pu′
+2v′ +
+Z b
+a
+qu2v =
+Z b
+a
+fv,
+∀v ∈H1
+0[a, b].
+Luego,
+Z b
+a
+p (u′
+1 −u′
+2) v′ +
+Z b
+a
+q (u1 −u2) v = 0,
+∀v ∈H1
+0[a, b].
+Tomando v = u1 −u2, entonces v′ = u′
+1 −u′
+2. Como por hipótesis q ≥0 y (u1 −u2)2 ≥0,
+entonces
+Z b
+a
+q (u1 −u2) v =
+Z b
+a
+q(u1 −u2)2 ≥0. De modo que
+Z b
+a
+p (u′
+1 −u′
+2)2 = 0.
+Lo que implica u′
+1 = u′
+2, puesto que p > 0 por hipótesis.
+Como u1, u2 ∈H1
+0[a, b], entonces existen u′
+1, u′
+2 ∈L2[a, b], tal que, para i = 1, 2
+Z b
+a
+u′
+iϕ = −
+Z b
+a
+uiϕ′,
+∀ϕ ∈C1
+C[a, b].
+De donde se sigue
+Z b
+a
+(u1 −u2) ϕ′ = 0,
+∀ϕ ∈C1
+C[a, b].
+Entonces, por el Lema 1.32 tenemos u1 −u2 = k en c.t.p. donde k es una constante, además
+por la condición de frontera u(a) = u(b) = 0, tenemos que u1 −u2 = 0 en c.t.p. esto es
+u1 = u2 en c.t.p.
+Paso 3. Aquí, veremos la regularidad de la solución débil.
+Lema 2.10. La solución débil es de clase C2.

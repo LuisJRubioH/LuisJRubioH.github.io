@@ -1,0 +1,25 @@
+Capítulo 1
+Preliminares
+En este capítulo introduciremos algunas de niciones y teoremas que son de gran importancia
+en el análisis matemático, teoría de la medida y otras ramas de las matemáticas, que nos
+serán de gran ayuda en el desarrollo de este trabajo, puesto que serán utilizados en las
+demostraciones de algunas proposiciones y teoremas planteados en las siguientes secciones.
+1.1.
+Algunos elementos del análisis funcional
+De nición 1.1 (Hiperplano). Un hiperplano afín en un espacio de Banach E es un subcon-
+junto de E de la forma
+[f = α] = {x ∈E : f(x) = α},
+(1.1)
+donde f es un funcional lineal (no necesariamente continuo) y α ∈R es una constante dada.
+Es fácil ver que [f = α] es cerrado si y sólo si f es continua.
+Teorema 1.2 (Hahn-Banach, segunda forma geométrica). Sean A ⊂E y B ⊂E dos subcon-
+juntos convexos no vacíos tales que A ∩B = ∅. Suponga que A es cerrado y B es compacto.
+Entonces existe un Hiperplano cerrado [f = α] que separa estrictamente a A y B, es decir,
+existe ϵ > 0 tal que
+f(x) ≤α −ϵ ∀x ∈A y f(x) ≥α + ϵ ∀x ∈B.
+(1.2)
+Demostración. Véase [3], pág. 7.
+Teorema 1.3 (Riesz). La bola unitaria cerrada de un espacio vectorial normado X es com-
+pacta si y sólo si X es de dimensión  nita.
+Demostración. Véase [8], pág. 261.
+1

@@ -1,0 +1,31 @@
+46
+Capítulo 3. Resultados de punto fijo
+Por lo tanto, {xn} es de b-Cauchy. Como (X, d) es f-compacto secuencialmente, en-
+tonces existe una subsucesión {xnk} de {xn} la cual es convergente hacia adelante,
+digamos que xnk
+f→x. Luego, por la Proposición 1.7, se tiene que xn
+f→x, esto es,
+d(x, xn) →0. Veamos que x es un punto fijo de T.
+d(x, Tx) ≤d(x, xn) + d(xn, Tx) = d(x, xn) + d(Txn−1, Tx)
+≤d(x, xn) + kd(x, xn−1).
+Luego, haciendo n →∞, tenemos que d(x, Tx) = 0.
+Por otra parte, como la f-convergencia implica la b-convergencia, entonces d(xn, x) →0.
+Luego, tenemos que
+d(Tx, x) ≤d(Tx, xn) + d(xn, x) = d(Tx, Txn−1) + d(xn, x)
+≤kd(xn−1, x) + d(x, xn).
+Así que haciendo n →∞, tenemos que d(Tx, x) = 0. Por lo tanto, se tiene que
+d(x, Tx) = d(Tx, x) = 0, lo que implica que Tx = x.
+Para la unicidad, supongamos que existe y ∈X un punto fijo de T con y ̸= x. En-
+tonces, d(x, y) ̸= 0 o d(y, x) ̸= 0. Sin pérdida de generalidad, supongamos d(x, y) ̸= 0.
+Entonces
+d(x, y) = d(Tx, Ty) ≤kd(y, x) = kd(Ty, Tx) ≤k2d(x, y).
+Lo que implica que 1 < k2 < 1, lo cual conlleva una contradicción.
+Ahora, presentaremos una versión asimétrica del Teorema de Edelstein, que al
+igual que en el caso simétrico, al cambiar la hipótesis de T ser una f-contracción por
+T una aplicación f-contractiva en el Teorema 3.1, también se hace necesario cambiar
+la hipótesis de la completitud hacia adelante por la compacidad hacia adelante.
+Teorema 3.3 (Teorema del tipo Edelstein). Sea (X, d) un espacio asimétrico f-
+compacto y T : X →X una aplicación f-contractiva. Si la f-convergencia implica
+la b-convergencia entonces, T tiene un único punto fijo.
+Demostración. Sea h : X →R la función definida por
+h(x) = d(x, Tx).

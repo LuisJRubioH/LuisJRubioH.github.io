@@ -1,0 +1,110 @@
+40
+Capítulo 2. Análisis funcional asimétrico
+Además, 1
+n −α1
+nα ⩾0 para i = 1, . . . , n. Así, y ∈Conv {x1, . . . , xn}, por consiguiente
+d −ϵ
+n2 < ∥yn −xn+1|
+=
+
+n
+X
+i=1
+  1
+n −xi
+nα
+
+xi + x
+nα −xn+1
+
+=
+
+n
+X
+n=1
+  1
+n −αi
+nα
+
+xi + x
+nα −
+ n
+X
+i=1
+  1
+n −αi
+nα
+
++ 1
+nα
+!
+xn+1
+
+=
+
+n
+X
+n=1
+  1
+n −αi
+nα
+
+(xi −xn+1) +
+  x
+nα −xn+1
+nα
+
+≤
+n
+X
+i=1
+  1
+n −αi
+nα
+
+∥xi −xn+1| + 1
+nα ∥x −xn+1|
+≤d
+ n
+X
+i=1
+1
+n −
+Pn
+i=1 αi
+nα
+!
++ 1
+nα∥x −xn+1 |
+= d
+
+1 −1
+nα
+
++ 1
+nα ∥x −xn+1| .
+Así que
+d −ϵ
+n2 ≤1
+αn ∥x −xn+1| + d
+
+1 −1
+nα
+
+.
+De aquí se sigue que
+d
+nα −∥x −xn+1∥
+nα
+⩽ϵ
+n2 ,
+entonces,
+d −∥x −xn+1 |≤α ϵ
+n < ϵ.
+Ahora, como x ∈Conv {x1, . . . , xn},
+d −d (xn+1, Conv {x1,..., xn}) ≤d −∥x −xn+1| < ϵ.
+Como ϵ puede ser tan pequeño como uno quiera y el lado derecho no depende n,
+entonces
+l´ım
+n→∞d (xn+1, Conv {x1,..., xn}) = d,
+lo que implica que la sucesión {xn} es diametral hacia adelante.

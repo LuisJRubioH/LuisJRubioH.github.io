@@ -1,0 +1,35 @@
+3.1. Punto fijo de aplicaciones no-expansivas en espacios asimétricos
+47
+Veamos que h es f-continua en X. Sea {xn} tal que xn
+f→x. Luego, como T es
+f-contractiva, entonces por la desigualdad (3.3) se tiene que Txn
+f→Tx. Como la
+f-convergencia implica la b-convergencia, entonces xn
+b→x y Txn
+b→Tx.
+Dado ϵ > 0, existe N ∈N tal que, si n ≥N,
+d(x, xn) < ϵ/2,
+d(Tx, Txn) < ϵ/2,
+d(xn, x) < ϵ/2
+y
+d(Txn, Tx) < ϵ/2.
+Luego,
+d (x, Tx) ⩽d (x, xn) + d (xn, Txn) + d (Txn, Tx) ,
+de donde se sigue
+h(x) −h(xn) = d (x, Tx) −d (xn, Txn) ⩽d (x, xn) + d (Txn, Tx) < ϵ.
+(3.5)
+Por otro lado,
+d (xn, Txn) ⩽d (xn, x) + d (x, Tx) + d (Tx, Txn) .
+Reorganizando, adecuadamente, tenemos que
+−ϵ < −(d (x, xn) + d (Txn, Tx)) < d (x, Tx) −d (xn, Txn) = h(x) −h(xn).
+(3.6)
+De las desigualdades en (3,5) y (3,6) tenemos que
+|h(x) −h(xn)| = |d (x, Tx) −d (xn, Txn)| < ϵ.
+(3.7)
+Por lo tanto, h es f-continua.
+Como X es f-compacto, entonces por la Proposición 1.16 se tiene que h alcanza su
+valor mínimo m en x0 ∈X. Veamos que x0 es un punto fijo de T. En caso contrario
+x0 ̸= Tx0. Luego, la condición de mínimo y la desigualdad (3,3) implican
+m = d(x0, Tx0) = h(x0) ≤h(Tx0) = d(Tx0, T 2x0) < d(x0, Tx0) = m,
+lo cual es una contradicción. Por lo tanto, Tx0 = x0, esto es T tiene un punto fijo en
+X.

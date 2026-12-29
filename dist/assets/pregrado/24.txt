@@ -1,0 +1,87 @@
+14
+Capítulo 1. Preliminares
+Por la desigualdad de Cauchy-Schwarz tenemos
+|w(t2) −w(t1)| ≤
+ Z t2
+t1
+|u′|2 +
+Z t2
+t1
+u2
+  1
+2
+|t2 −t1|
+1
+2 = ∥u∥H |t2 −t1|
+1
+2 .
+Así, si |t2 −t1| < δ, entonces |t2 −t1|
+1
+2 <
+ϵ
+∥u∥H
+, luego
+|w(t2) −w(t1)| ≤∥u∥H |t2 −t1|
+1
+2 < ∥u∥H
+ϵ
+∥u∥H
+< ϵ,
+de donde podemos concluir que w es diferenciable c.t.p en [a, b] y w′ = u′ c.t.p en [a, b].
+Para todo ϕ ∈C1
+C[a, b] tenemos que wϕ es diferenciable c.t.p en [a, b] y por la regla del
+producto para la derivada
+(wϕ)′ = w′ϕ + wϕ′.
+Por otro lado, el Teorema Fundamental del Cálculo para la Integral de Lebesgue (Teorema
+1.31) nos asegura
+0 = (wϕ)(b) −(wϕ)(a) =
+Z b
+a
+(wϕ)′ =
+Z b
+a
+w′ϕ +
+Z b
+a
+wϕ′.
+Así, para todo ϕ ∈C1
+C[a, b] tenemos que
+Z b
+a
+w′ϕ = −
+Z b
+a
+wϕ′ y
+Z b
+a
+u′ϕ = −
+Z b
+a
+uϕ′.
+Como w′ = u′ c.t.p, tenemos
+Z b
+a
+wϕ =
+Z b
+a
+uϕ,
+por tanto
+Z b
+a
+(w −u)ϕ = 0
+ψ ∈C1
+C[a, b].
+Por el lema 1.32, existe una constante k tal que w−u = k, luego haciendo ˜u = w−k, tenemos
+que ˜u es una función continua y ˜u = u c.t.p.
+Observación 1.9. Por la Proposición 1.33 tenemos que H1[a, b] ⊂C[a, b], entonces existe
+una inyección i : H1[a, b] →C[a, b] que asocia a cada u ∈H1[a, b] una función ˜u ∈C[a, b]; es
+decir, toda función u ∈H1[a, b] admite un (y sólamente un) representante continuo en [a, b],
+de modo que existe una función continua en [a, b] que pertenece a la clase de equivalencia de
+u (v ∼u si v = u c.t.p). Cuando es útil reemplazamos u por su representante continuo. Para
+simpli car la notación, también escribimos u para su representante continuo.
+Proposición 1.34. Existe una constante C > 0 tal que para todo u ∈H1[a, b] se cumple
+∥u∥∞≤C∥u∥H.
+Donde
+∥u∥∞= m´ax{|u(t)| : t ∈[a, b]}.
+(1.24)
+La norma ∥· ∥∞es llamada la norma del máximo.

@@ -1,0 +1,63 @@
+8
+Capítulo 1. Preliminares
+1.4.
+El espacio H1[a, b]
+De nición 1.22. Sea p ∈R con 1 < p < ∞; el conjunto Lp[a, b] se de ne como:
+Lp[a, b] =
+
+u : [a, b] →R : u es medible en [a, b] y |u|p ∈L1[a, b]
+
+; 1 < p < ∞
+(1.14)
+Teorema 1.23. Lp[a, b] es un espacio vectorial y ∥· ∥Lp es una norma para cualquier p,
+1 ≤p < ∞. Donde
+∥u∥Lp =
+ Z b
+a
+|u|p
+  1
+p
+.
+(1.15)
+Demostración. Véase [3], pág. 93.
+Teorema 1.24 (Fischer-Riesz). Lp con la norma ∥u∥Lp es un espacio de Banach para cual-
+quier p, 1 ≤p < ∞.
+Demostración. Véase [3], pág. 93.
+Observación 1.4. Recordar que le espacio Ck
+C[a, b] se de ne de la siguiente manera
+Ck
+C[a, b] =
+
+u ∈Ck[a, b] : u tiene soporte compacto en [a, b], k ≥0
+
+Para el caso k = 0, escribiremos CC[a, b] en vez de C0
+C[a, b].
+Teorema 1.25. El espacio CC[a, b] es denso en Lp[a, b], 1 ≤p < ∞.
+Demostración. Véase [3], pág. 97.
+Observación 1.5. El espacio L2[a, b] con el producto interior
+⟨u, v⟩L2 =
+Z b
+a
+uv,
+(1.16)
+es un espacio de Hilbert. Además, el producto interior de nido en (1.16) induce la norma en
+L2[a, b]
+∥u∥L2 =
+ Z b
+a
+|u|2
+  1
+2
+.
+(1.17)
+De nición 1.26 (Derivada débil). Sea u ∈L2[a, b], diremos que u tiene derivada débil en
+L2[a, b] si existe v ∈L2[a, b] tal que
+Z b
+a
+vϕ = −
+Z b
+a
+uϕ′,
+∀ϕ ∈C1
+C[a, b].
+(1.18)

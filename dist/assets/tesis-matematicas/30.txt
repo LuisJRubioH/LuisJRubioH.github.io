@@ -1,0 +1,47 @@
+20
+Capítulo 1. Espacios asimétricos
+Como V es abierto en R, entonces f−1(V ) es abierto en X. Luego, existe δ > 0 tal
+que B+(x0, δ) ⊂f−1(V ), esto es, d(x0, x) < δ implica x ∈f−1(V ), de modo que
+f(x) ∈V , y por la forma de V se tiene que |f(x0) −f(x)| < ϵ. Por lo tanto, f es
+f-continua en x0 y como x0 es arbitrario, entonces f es f-continua en X.
+Será de gran utilidad contar con un resultado como el que sigue:
+Proposición 1.15. Sean (X, d) un espacio asimétrico f-compacto y R con la métrica
+usual. Si f : X →R es f-continua en X, entonces f(X) es compacto en R.
+Demostración. Sean f(X) ⊂R y {Vα} un cubrimiento abierto de f(X). Como Vα es
+abierto en R para cada α, entonces, por la Proposición 1.13 se tiene que f−1(Vα) es
+f-abierto en X para cada α, de modo que la colección {f−1(Vα)} es un cubrimiento
+abierto de X. Como X es f-compacto, existen finitos índices α1, α2, . . . , αn tal que
+X ⊂
+n[
+i=1
+f−1(Vαi) = f−1
+ n[
+i=1
+Vαi
+!
+.
+De donde se sigue que f(X) ⊂
+n[
+i=1
+Vαi. Por lo tanto, f(X) es compacto.
+Otras definiciones y resultados análogos al caso clásico, son las siguientes:
+Definición 1.11 ([15]). Un conjunto A ⊂X es f-acotado (resp. b-acotado), si
+existe x ∈X tal que
+sup
+y∈A
+d(x, y) < ∞,
+(resp. si existe y ∈X tal que sup
+x∈A
+d(x, y) < ∞).
+Note que si A es totalmente f-acotado, entonces A es f-acotado. A continuación,
+veremos un resultado que caracteriza a los conjuntos compactos.
+Si (X, d) es un espacio asimétrico, una función f : X →R es acotada en X, si
+existe un número real M > 0 tal que
+|f(x)| ≤M,
+para todo
+x ∈X.
+Con la definición anterior, la Proposición 1.15 indicaría que para (X, d) un espacio
+asimétrico f-compacto y R con la métrica usual, si f : X →R es f-continua en X,
+entonces f es acotada en X.
+Proposición 1.16. Sean (X, d) un espacio asimétrico f-compacto y R con la métrica
+usual. Si f : X →R es f-continua en X y

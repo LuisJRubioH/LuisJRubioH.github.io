@@ -1,0 +1,39 @@
+1.4. Continuidad para funciones
+19
+La siguiente proposición establece la equivalencia entre la continuidad y la conti-
+nuidad secuencial en espacios asimétricos.
+Proposición 1.13 (Collins, J. and Zimmer, J. [4]). Sean (X, dX) y (Y, dY ) espacios
+asimétricos. La función g : X →Y es ff-continua en x ∈X si, y sólo si g es ff-
+secuencialmente continua.
+Demostración. (⇒) Sea g una función ff-continua en x ∈X, entonces, dado ϵ > 0,
+existe δ0 > 0, tal que si y ∈B+(x, δ0), se tiene que g(y) ∈B+(g(y), ϵ). Sea {xn} una
+sucesión en X, tal que xn
+f→x. Para este δ0 > 0, existe N ∈N tal que si n ≥N,
+se tiene xn ∈B+(x, δ0), lo que implica que g(xn) ∈B+(g(x), ϵ). Es decir, para todo
+ϵ > 0, existe N ∈N tal que g(xn) ∈B+(g(x), ϵ), siempre que n ≥N, esto es,
+g(xn)
+f→g(x) en Y .
+(⇐). Razonado por reducción al absurdo, suponga que g no es ff-continua en
+x ∈X, entonces existe ϵ0 > 0 tal que para cada δ > 0, existe y ∈X tal que
+dX(x, y) < δ y dY (g(x), g(y)) ≥ϵ0.
+Así, para cada n ≥1, considere δn = 1/n, podemos elegir una sucesión {xn} ⊂X
+tal que dX(x, xn) < δn y dY (g(x), g(xn)) ≥ϵ0. Así, g(xn)
+f
+̸→g(x) en Y , a pesar de
+que xn
+f→x en X. Por lo tanto, g debe ser ff-continua.
+Note que en la Definición 1.10, la condición f(xn) →f(x) en (R, | · |), se puede
+reemplazar por f(xn)
+f→f(x0), o bien por f(xn)
+b→f(x0), debido a la simetría de la
+métrica euclidiana en R, esto es |f(xn) −f(x0)| = |f(x0) −f(xn)| < ϵ.
+Proposición 1.14. Sean (X, d) un espacio asimétrico y R con la métrica usual. La
+función f : X →R es f-continua si, y sólo si, la preimagen f−1(V ) es un conjunto
+f-abierto en X, para todo V abierto de R.
+Demostración. (⇒) Considere V ⊂R abierto, y x0 ∈f−1(V ). Como f es f-continua
+en x0 ∈X, entonces existe δ > 0 tal que d(x0, x) < δ implica |f(x0) −f(x)| < ϵ, de
+modo que f(x) ∈V . Así, se tiene que x ∈f−1(V ) siempre que d(x0, x) < δ, esto es,
+B+(x0, δ) ⊂f−1(V ). Por lo tanto, f−1(V ) es f-abierto en X.
+(⇐) Supongamos que f−1(V ) es f-abierto en X, para todo V abierto de R. Sea
+x0 ∈X fijo, ϵ > 0 y considere
+V = {y ∈R : |f(x0) −y| < ϵ}.

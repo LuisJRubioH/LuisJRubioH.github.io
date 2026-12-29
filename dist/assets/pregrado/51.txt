@@ -1,0 +1,90 @@
+2.3. Problema superlineal
+41
+Paso 2. La idea ahora, es garantizar las condiciones necesarias para minimizar al funcional
+Φ. Sin embargo. el problema aquí radica en el hecho de que Φ de nido en (2.32) no es acotado
+inferiormente, más aún, tampoco es acotado superiormente.
+Para veri car lo dicho arriba,
+i) Tome v ∈H1
+0[a, b] tal que v > 0 en (a, b) y considere la sucesión vn = nv para todo n ∈N.
+Luego,
+Φ(vn) = n2
+2
+Z b
+a
+|v′|2 −n3
+2
+Z b
+a
+v3,
+Φ(vn) →−∞, cuando n →∞. Por tanto, Φ no es acotado inferiormente.
+ii) Considere a = 0, b = π y vn = sen(nt). Luego,
+Φ(vn) = n2
+2
+Z π
+0
+cos(nt)2 −n3
+2
+Z π
+0
+sen(nt)3,
+Φ(vn) →∞, cuando n →∞. Por tanto, Φ no es acotado superiormente.
+Observación 2.9. Es inútil intentar encontrar un punto crítico u ̸≡0 a través del Teorema
+A. De modo que solo nos queda tratar de encontrar un punto crítico tipo silla, dicho punto
+crítico será determinado a través del Teorema del Paso de la Montaña (Teorema 1.46).
+Lema 2.22. El funcional Φ de nido en (2.32) es de clase C1.
+Demostración. Dados u0, v ∈H1
+0[a, b]. Por la de nición 1.17 podemos de nir Φ′(u0)v como
+sigue
+Φ′(u0)v = l´ım
+s→0
+Φ(u0 + sv) −Φ(u0)
+s
+.
+(2.33)
+Veamos que el límite en (2.33) existe.
+Φ(u0 + sv) = 1
+2
+Z b
+a
+|(u0 + sv)′|2 −1
+3
+Z b
+a
+(u0 + sv)3,
+y
+Φ(u0) = 1
+2
+Z b
+a
+|u′
+0|2 −1
+3
+Z b
+a
+u3
+0.
+Es fácil ver que
+l´ım
+s→0
+Φ(u0 + sv) −Φ(u0)
+s
+=
+Z b
+a
+u′
+0v′ −
+Z b
+a
+u2
+0v.
+Así,
+Φ′(u0)v =
+Z b
+a
+u′
+0v′ −
+Z b
+a
+u2
+0v.
+(2.34)

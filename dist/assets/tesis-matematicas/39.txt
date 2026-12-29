@@ -1,0 +1,45 @@
+2.1. Espacios normados asimétricos
+29
+de vecindades del cero, los siguientes conjuntos
+Vφ1,φ2,...,φn(0, ϵ) = {x ∈X : φ1(x) < ϵ, φ2(x) < ϵ, . . . , φn(x) < ϵ}
+(2.18)
+con φ1, φ2, . . . , φn ∈X∗, ϵ > 0 y n ∈N.
+Una base de vecindades para un elemento x0 ∈X es obtenida por
+Vφ1,φ2,...,φn(x0, ϵ) = x0 + Vφ1,φ2,...,φn(0, ϵ)
+(2.19)
+La topología débil hacia adelante inducida por ∥· | será denotada por τ +
+w y la
+topología débil hacia atrás inducida por | · ∥será denotada por τ −
+w .
+De la definición, es claro que τ +
+w ⊂τ + y τ −
+w ⊂τ −. Más aún, τ +
+w es la topología
+más gruesa en X bajo la cual todos los elementos de X∗son funciones semicontinuas
+superiormente, como se expone en el siguiente ejemplo.
+Ejemplo 2.1.3 (Alegre, C. [1]). En R2 se define la norma asimétrica,
+∥x| = −y +
+p
+4x2 + y2
+2
+,
+(2.20)
+donde x = (x, y). En este ejemplo se puede verificar que τ +
+w es estrictamente más
+gruesa que τ +, esto es, τ +
+w ⊂τ +.
+Lema 2.1 (Alegre, C. [1]). Sea X un espacio vectorial real, si φ, g1, g2, . . . , gn son
+funciones lineales de X, entonces, φ es una combinación lineal de g1, g2, . . . , gn o
+existe un elemento a ∈X con φ(a) = 1 y g1(a) = g2(a) = · · · = gn(a) = 0.
+Proposición 2.5 (Alegre, C. [1]). Si (X, ∥· ∥) es un espacio normado asimétrico de
+dimensión infinita, entonces τ +
+w es estrictamente más gruesa que τ +.
+Similarmete al al caso simétrico podemos definir la convergencia fuerte en espacios
+normados asimétrica
+Definición 2.7 (Convergencia fuerte). Sea (X, ∥· |) un espacio normado asimétrico.
+La sucesión {xn} ⊂X se dice ser fuertemente f-convergente (o convergente en la
+norma asimétrica que induce la distancia hacia adelante), si existe x0 ∈X tal que
+ρ(x0, xn) = ∥xn −x0| →0
+cuando
+n →∞,
+(2.21)

@@ -1,0 +1,34 @@
+Índice general
+Resumen
+iii
+Abstract
+iv
+Algunas notaciones y convenciones
+vii
+Introducción
+viii
+1. Preliminares
+1
+1.1. Algunos elementos del análisis funcional
+. . . . . . . . . . . . . . . . . . . .
+1
+1.2. Nociones del cálculo diferencial para funcionales reales
+. . . . . . . . . . . .
+4
+1.3. La desigualdad de Wirtinger . . . . . . . . . . . . . . . . . . . . . . . . . . .
+6
+1.4. El espacio H1[a, b] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8
+1.5. Un teorema de minimización y el Teorema del Paso de la Montaña . . . . . .
+18
+2. El método variacional
+23
+2.1. Problema lineal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+23
+2.2. Problema sublineal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+33
+2.3. Problema superlineal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+40
+Bibliografía
+48
+ix

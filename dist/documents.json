@@ -1,7 +1,6 @@
 {
   "pregrado": {
     "title": "Introducción a los Métodos Variacionales y Aplicaciones a Problemas con Valor en la Frontera",
-    "url": "docs/trabajo-pregrado.pdf",
     "back": "trabajo-pregrado.html",
     "outline": [
       [
@@ -40,11 +39,12 @@
         "Bibliografía",
         58
       ]
-    ]
+    ],
+    "folder": "assets/pregrado",
+    "pages": 58
   },
   "lms-parcial": {
     "title": "Vista parcial de una investigación en desarrollo",
-    "url": "docs/lms-vista-parcial.pdf",
     "back": "plataformas.html#lms",
     "outline": [
       [
@@ -52,6 +52,68 @@
         1
       ]
     ],
-    "note": "Fragmento autorizado de una página. El documento completo y los resultados inéditos no se ofrecen desde este portafolio."
+    "note": "Fragmento autorizado de una página. El documento completo y los resultados inéditos no se ofrecen desde este portafolio.",
+    "folder": "assets/lms-parcial",
+    "pages": 1
+  },
+  "maestria": {
+    "title": "Estudio de puntos fijos de aplicaciones no-expansivas en espacios asimétricos",
+    "back": "tesis-matematicas.html",
+    "outline": [
+      [
+        "Portada",
+        1
+      ],
+      [
+        "Resumen",
+        3
+      ],
+      [
+        "Índice",
+        6
+      ],
+      [
+        "Introducción",
+        11
+      ],
+      [
+        "Espacios asimétricos",
+        13
+      ],
+      [
+        "Análisis funcional en espacios asimétricos",
+        32
+      ],
+      [
+        "Resultados de punto fijo",
+        51
+      ],
+      [
+        "Conclusiones",
+        73
+      ],
+      [
+        "Bibliografía",
+        74
+      ]
+    ],
+    "folder": "assets/tesis-matematicas",
+    "pages": 75
+  },
+  "articulo": {
+    "title": "Counting Integers Representable as Images of Polynomials Modulo n",
+    "back": "investigacion.html",
+    "outline": [
+      [
+        "Artículo y resumen",
+        1
+      ],
+      [
+        "Referencias",
+        19
+      ]
+    ],
+    "folder": "assets/articulo",
+    "pages": 19
   }
 }

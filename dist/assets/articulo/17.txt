@@ -1,0 +1,58 @@
+Proof. First of all, by Lemma 19, every element in Ip = {0, 1, . . . , p −1} is the sum of two
+squares modulo p and so, every element in Ip is the sum of three squares. This means that
+Ap = {0, 1, . . . , p −1} and α(p) = p.
+By Proposition 15, we have Np2 ⊆{jp : 0 < j < p} and Np3 = ∅.
+We show that jp ∈Ap2 for all 0 < j < p. In fact, since j ∈Ap, there are integers
+w1, w2, w3 and w4 such that w2
+1 + w2
+2 + w2
+3 = j + w4p. By Lemma 23, there exists c ∈Z
+such that p(w2
+1 + w2
+2 + w2
+3) −cp2 = u2
+1 + u2
+2 + u2
+3 for some integers u1, u2 and u3. Hence,
+u2
+1 +u2
+2 +u2
+3 = p(w2
+1 +w2
+2 +w2
+3)−cp2 = pj +w4p2 −cp2 = jp+(w4 −c)p2, and this shows that
+jp ∈Ap2. Thus, Np2 = ∅and, consequently, Npn = ∅for all n ≥2. From this, it follows
+that α(pn) = pn for all n ≥1.
+Now we can determine all integers n such that x2 + y2 + z2 is surjective on n. If we write
+n = 2sm, where m is odd, then we have α(n) = α(2s)α(m) = α(2s)m. Thus, α(n) = n if
+and only if α(2s) = 2s, and this last equality holds if and only if s ≤2. Then, x2 + y2 + z2
+is surjective on n if and only if n ̸≡0 (mod 8).
+3.3
+The polynomial x2 −y2
+We make the computations of α(pn) for the function associated with the polynomial x2 −y2.
+We will use the following result [1, Theorem 13.4].
+Theorem 25. A positive integer n can be represented as the diﬀerence of two squares if and
+only if n is not of the form 4k + 2.
+By Theorem 25, each element a ∈In that is not of the form 4k + 2 belongs to An. So the
+only elements in In that possibly do not belong to An are those that have the form 4k + 2.
+It is easy to see that A2 = {0, 1}. So, α(2) = 2.
+Proposition 26. For any integer n ≥2, A2n is the set of all elements in I2n that are not
+of the form 4k + 2. Moreover, for each n ≥2
+α(2n) = 3 · 2n−2.
+(9)
+Proof. Let n ≥2. By Theorem 25, it only remains to prove that no element of the form
+4k + 2 is in A2n. Suppose, on the contrary, that 4k + 2 ∈A2n for some k. Then there are
+integers m1, m2, w such that m2
+1 −m2
+2 = 4k + 2 + w2n. It follows that m2
+1 −m2
+2 is even.
+Then, m1 and m2 are even or both of them are odd. In any case we obtain that m2
+1 −m2
+2 is
+divisible by 4. This yields that 4 divides 2, which is absurd.
+Now, we determine the size of A2n. The elements in I2n of the form 4k+2 are 2, 6, . . . , 2n−
+2. Then, there are 2n−2 elements in I2n of the form 4k + 2. Thus, α(2n) = 2n −2n−2 =
+3 · 2n−2.
+Lemma 27. If p is an odd prime, then p has exponent 1 in x2 −y2.
+17

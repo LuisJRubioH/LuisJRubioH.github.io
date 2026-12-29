@@ -1,0 +1,45 @@
+58
+Capítulo 3. Resultados de punto fijo
+Para y ∈K, considere el conjunto
+P(y) = {∥xn −y| | n ∈N} ⊂R.
+(3.18)
+Denotemos P(y)′ al conjunto de puntos límites de P(y). Luego, considere s′ ∈P(y)′,
+así, existe {βm(y)} ⊂P(y) tal que βm(y) →s′, esto es,
+βm(y) = ∥xnm −y| →s′.
+Veamos que βm(z) →s′ para todo z ∈K. Supongamos lo contrario, de modo que,
+existe z0 ∈K tal que βm(z0) ↛s′. Entonces, existe {mj} tal que βmj(z0) →t, con
+t ̸= s′.
+Ahora, consideremos el conjunto
+E =
+(
+w ∈K : l´ım sup
+j→∞
+∥xmj −w| ≤m´ın
+
+t, s′
+)
+.
+(3.19)
+Note que z0 ∈E, de modo que E ̸= ∅. Con procedimientos análogos a los utilizados pa-
+ra mostrara que el conjuto D, definido en (3.17), es f-cerrado, convexo y T-invariante,
+se muestra que el conjunto E también es f-cerrado, convexo y T-invariante. Luego,
+por la minimalidad de K, se tinene que E = K. Lo que implica que y, z0 ∈E.
+Como t ̸= s′, entonces s′ < t o t < s′. Luego, si suponemos que t < s′ y dado que
+y ∈E, tenemos que
+s′ = l´ım sup
+j→∞
+∥xmj −y| ≤m´ın
+
+t, s′
+= t < s′.
+lo cual es una contradicción.
+Si suponemos que s′ < t y dado que z0 ∈E, tenemos que
+t = l´ım sup
+j→∞
+∥xmj −z0| ≤m´ın
+
+t, s′
+= s′ < t.
+lo cual es una contradicción.
+Por lo tanto, t = s′, así que l´ım
+m→∞∥xnm −z| = s′, para todo z ∈K.

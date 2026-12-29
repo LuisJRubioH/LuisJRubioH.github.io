@@ -1,0 +1,78 @@
+2.3. Problema superlineal
+47
+Luego,
+Z b
+a
+u′
+0v′
+=
+−
+Z b
+a
+ −u2
+0
+
+v.
+Por la de nición de derivada débil se tiene que
+(u′
+0)′ = −u2
+0.
+De la Proposición 1.33 se sigue u0 ∈C[a, b], de modo que −u2
+0 ∈C[a, b]. Por tanto u′′
+0 ∈C[a, b],
+luego u0 ∈C2[a, b].
+Paso 4. Finalmente e igual que en los problemas (2.1) y (2.15), veremos que toda solución
+débil u0 ∈H1
+0[a, b] de clase C2[a, b] de (2.30) es solución clásica del problema (2.30).
+Lema 2.27. Toda solución débil u0 de clase C2[a, b] del problema (2.30) es solución clásica.
+Demostración. Sea u0 ∈H1
+0[a, b] de clase C2[a, b], una solución débil del problema (2.30).
+Luego,
+Z b
+a
+u′
+0v′ −
+Z b
+a
+u2
+0v = 0,
+v ∈H1
+0[a, b].
+(2.45)
+Ahora, integrando por parte a
+Z b
+a
+u′
+0v′ y sustituyendo en la ecuación (2.45), obtenemos
+−
+Z b
+a
+u′′
+0v −
+Z b
+a
+u2
+0v = 0,
+v ∈H1
+0[a, b].
+De donde se sigue
+Z b
+a
+(−u′′
+0 −u2
+0)v = 0,
+v ∈H1
+0[a, b],
+del Lema 1.32 se sigue que
+−u′′
+0 = u2
+0,
+c.t.p en [a.b].
+(2.46)
+Como u0 ∈C2[a, b], entonces la igualdad en (2.46) ocurre en toda parte en [a, b].
+Así, tenemos
+  −u′′
+0 = u2
+0, en [a, b]
+u0(a) = u0(b) = 0,
+Por lo tanto, u0 es una solución clásica del problema (2.30).

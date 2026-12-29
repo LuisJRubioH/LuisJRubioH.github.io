@@ -1,0 +1,14 @@
+1.4. Continuidad para funciones
+21
+M = sup
+p∈X
+f(p),
+m = ´ınf
+p∈X f(p).
+(1.12)
+Entonces, existen p, q ∈X tal que f(p) = M y f(q) = m.
+Demostración. Por la Proposición 1.15, tenemos que f(X) es cerrado y acotado en R.
+Luego, M = sup
+p∈X
+f(p) ∈f(X) y m = ´ınf
+p∈X f(p) ∈f(X).

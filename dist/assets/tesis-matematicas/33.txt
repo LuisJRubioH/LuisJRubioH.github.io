@@ -1,0 +1,35 @@
+2.1. Espacios normados asimétricos
+23
+Una norma asimétrica en un espacio vectorial real (X, ∥· |), naturalmente induce una
+distancia asimétrica de la siguiente manera:
+ρ(x, y) = ∥y −x|,
+para todo
+x, y ∈X.
+(2.2)
+La distancia (2.2) inducida por la norma asimétrica ∥·| es la distancia hacia adelante.
+Además, la distancia asimétrica ρ induce la topología τ +
+ρ
+la cual será llamada la
+topología hacia adelante de la norma asimétrica.
+También, se puede definir la distancia ρ(x, y) = ρ(y, x) llamada la conjugada de
+ρ, dada por
+ρ(x, y) = ∥x −y| = ∥−(y −x)| = |x −y∥.
+para todo
+x, y ∈X.
+(2.3)
+La distancia (2.3) inducida por la norma asimétrica | · ∥es la distancia hacia atrás y
+τ −
+ρ será llamada la topología hacia atrás de la norma asimétrica.
+Ejemplo 2.1.1 (Vivero Luis, A. [16]). La función ∥· | : R2 →R definida por
+∥(x, y)| = m´ax {0, y −x, y + x} ,
+(2.4)
+es una norma asimétrica en R2. En efecto,
+i) Por definición, para todo (x, y) ∈R2
+∥(x, y)| = m´ax {0, y −x, y + x} ≥0.
+ii) Sea λ > 0, para todo (x, y) ∈R2, tenemos que λ(x, y) = (λx, λy). Luego,
+∥λ(x, y)| = ∥(λx, λy)| = m´ax {0, λy −λx, λy + λx}
+= m´ax {0, λ(y −x), λ(y + x)} = λ m´ax {0, y −x, y + x}
+= λ∥(x, y)|.
+iii) Note que
+∥(x, y)| = ∥−(x, y)| = 0 ⇔m´ax {0, y −x, y + x} = m´ax {0, −y + x, −y −x} = 0
+⇔(x, y) = (0, 0).

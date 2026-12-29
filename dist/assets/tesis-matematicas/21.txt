@@ -1,0 +1,37 @@
+1.2. Sucesiones
+11
+n →∞. Luego, por la desigualdad triangular
+d(x, y) ≤d(x, xn) + d(xn, y).
+(1.5)
+Tomando n →∞en la desigualdad (1.5), obtenemos que d(x, y) = 0.
+Análogamente, si xn
+b→x, entonces por (1.3) se tiene que d(x, xn) →0, cuando
+n →∞. Como xn
+f→y, entonces por (1.4), se tiene que d(xn, y) →0, cuando
+n →∞. Luego, por la desigualdad triangular
+d(y, x) ≤d(y, xn) + d(xn, x).
+(1.6)
+Tomando n →∞en la desigualdad (1.6), obtenemos que d(y, x) = 0.
+ii) Supongamos que xn
+f→x, entonces por (1.3) se tiene que d(x, xn) →0, cuando
+n →∞. Así, de la desigualdad triangular y del hecho que d(y, x) = 0 tenemos
+d(y, xn) ≤d(y, x) + d(x, xn) = 0 + d(x, xn) = d(x, xn).
+(1.7)
+Tomando n →∞en la desigualdad (1.7), obtenemos que d(y, xn) →0, lo que
+implica que xn
+f→y.
+Análogamente, si xn
+b→x, entonces por (1.3) se tiene que d(xn, x) →0, cuando
+n →∞. Entonces, de la desigualdad triangular y del hecho que d(x, y) = 0
+tenemos
+d(xn, y) ≤d(xn, x) + d(x, y) = d(xn, x) + 0 = d(xn, x).
+(1.8)
+Tomando n →∞en la desigualdad (1.8), obtenemos d(xn, y) →0, lo que implica
+que xn
+b→y.
+En los espacios asimétricos, una sucesión puede tener varios límites hacia adelante
+y/o límites hacia atrás.
+Debido al axioma (ii) en la definición de espacios asimétricos, nos vemos en la
+necesidad de presentar los siguientes lemas
+Lema 1.1. Sea (X, d) un espacio asimétrico, {xn} una sucesión en X que f-converge
+a x y f-converge a y. Si la f-convergencia implica la b-convergencia, entonces x = y.

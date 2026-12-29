@@ -1,0 +1,116 @@
+2.2. Problema sublineal
+35
+Demostración. Sea u ∈H1
+0[a, b], denotaremos por Φ′(u)v al siguiente límite
+Φ′(u)v = l´ım
+s→0
+Φ(u + sv) −Φ(u)
+s
+.
+(2.22)
+Veamos que dicho límite existe. Sean t, s ∈R,
+l´ım
+s→0
+F(t, u + sv) −F(t, u)
+s
+= d
+ds (F(t, u + sv)) |s=0 = f(t, u)v.
+Como F es uniformemente continua por el Lema 2.13 y [a, b] es compacto, entonces para
+u, v ∈H1
+0[a, b],
+l´ım
+s→0
+1
+s
+ Z b
+a
+F(t, u + sv) −F(t, u)
+
+=
+Z b
+a
+
+l´ım
+s→0
+F(t, u + sv) −F(t, u)
+s
+
+=
+Z b
+a
+f(t, u)v. (2.23)
+Así,
+Φ′(u)v =
+Z b
+a
+pu′v′ +
+Z b
+a
+quv −
+Z b
+a
+f(t, u)v.
+(2.24)
+De lo anterior se sigue Φ es Gˆateaux diferenciable.
+Ahora, mostraremos que la derivada de Gˆateaux es continua en u ∈H1
+0[a, b].
+Considere u ∈H1
+0[a, b], {un} ⊆H1
+0[a, b] tal que un −→u en H1
+0[a, b], cuando n −→∞.
+Veamos que Φ(un)v −→Φ(u)v, cuando n −→∞.
+De la desigualdad de Wirtinger (Observación 1.12) se sigue
+∥vn −v∥L2 ≤
+1
+√
+C
+∥vn −v∥H1.
+De lo anterior se sigue que vn −→v en L2[a, b], cuando n −→∞.
+Para v ∈H1
+0[a, b]  jo, tenemos
+i) Φ′(un)v =
+Z b
+a
+pu′
+nv′ +
+Z b
+a
+qunv −
+Z b
+a
+f(t, un)v.
+ii) Φ′(u)v =
+Z b
+a
+pu′v′ +
+Z b
+a
+quv −
+Z b
+a
+f(t, u)v.
+Por lo mostrado en el Lema 2.7 se tiene que
+
+Z b
+a
+pu′
+nv′ −
+Z b
+a
+pu′v′
+     ≤ˆp ∥un −u∥
+H1 ∥v∥
+H1 −−−→
+n→∞0,
+donde, ˆp = m´ax {p(t) : t ∈[a.b]}.
+
+Z b
+a
+qunv −
+Z b
+a
+quv
+     ≤ˆq ∥un −u∥
+L2 ∥v∥
+L2 −−−→
+n→∞0,

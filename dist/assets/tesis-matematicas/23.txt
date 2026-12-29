@@ -1,0 +1,91 @@
+1.2. Sucesiones
+13
+Luego,
+d(xk, x) = x −xk = x −x
+
+1 + 1
+k
+
+= x −x −x
+k = −x
+k .
+De donde se sigue que
+l´ım
+k→∞d(xk, x) = l´ım
+k→∞
+
+−x
+k
+
+= 0.
+Por lo tanto, xk
+b→x. Pero, xk
+f↛x, ya que d(x, xk) = 1.
+En este momento, es importante resaltar el hecho de que la topología asociada con
+la distancia asimétrica, en general, no es Haussdorff. Una condición suficiente bajo la
+cual se cumple esta propiedad se presenta en la siguiente proposición.
+Proposición 1.4 (Collins, J. and Zimmer, J. [4]). Sea (X, d) un espacio asimétrico.
+Si la f-convergencia implica la b-convergencia, entonces el espacio topológico (X, τ +)
+es Hausdorff.
+Demostración. Sean x, y ∈X con x ̸= y. Debemos mostrar que existen U, V ∈τ + tal
+que U ∩V = ∅, con x ∈U, y ∈V .
+Se puede afirmar que existe n ∈N tal que B+
+
+x, 1
+n
+
+∩B+
+
+y, 1
+n
+
+= ∅. Supo-
+niendo lo contrario, podemos encontrar una sucesión {xn} tal que xn
+f→x y xn
+f→y.
+Luego, por el Lema 1.1, se tiene que x = y, lo cual es una contradicción.
+Por la Proposición 1.1 B+
+
+x, 1
+n
+
+y B+
+
+y, 1
+n
+
+son τ +-abietas. Por lo tanto,
+(X, τ +) es Hausdorff.
+También podemos usar la hipótesis de que la b-convergencia implica la f-convergencia,
+para obtener el siguiente resultado.
+Proposición 1.5. Sea (X, d) un espacio asimétrico. Si la b-convergencia implica la
+f-convergencia, entonces el espacio topológico (X, τ +) es Hausdorff.
+Demostración. Sean x, y ∈X con x ̸= y. Debemos mostrara que existen U, V ∈τ +
+tal que U ∩V = ∅, con x ∈U, y ∈V .
+Se puede afirmar que existe n ∈N tal que B+
+
+x, 1
+n
+
+∩B+
+
+y, 1
+n
+
+= ∅. Supo-
+niendo lo contrario, podemos encontrar una sucesión {xn} tal que xn
+b→x y xn
+b→y.
+Luego, del Lema 1.2, se tiene que x = y, lo cual es una contradicción.
+Por la Proposición 1.1, se tiene que B+
+
+x, 1
+n
+
+y B+
+
+y, 1
+n
+
+son τ +-abietos. Por
+lo tanto, (X, τ +) es Hausdorff.

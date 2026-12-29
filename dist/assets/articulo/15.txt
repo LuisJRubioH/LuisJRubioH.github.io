@@ -1,0 +1,70 @@
+Proof. We know that Np3 = ∅. To prove that Np2 = ∅, it remains to prove that jp ∈Ap2 if
+0 < j < p. In fact, if 0 < j < p, then, by Lemma 19, there are integers w1, w2 and w such that
+w2
+1+w2
+2 = j+wp. Since p ≡1 (mod 4), by Theorem 1, the product p(w2
+1+w2
+2) is a sum of two
+squares, say p(w2
+1+w2
+2) = m2
+1+m2
+2. Therefore, m2
+1+m2
+2 = p(w2
+1+w2
+2) = p(j+wp) = jp+wp2.
+Thus, we have shown Ap2 = Ip2 and therefore, Np2 = ∅.
+By Proposition 13, the following recurrence formula holds
+α(pn) =
+(
+p,
+if n = 1;
+pα(pn−1),
+if n > 1.
+This implies that α(pn) = pn for all n ≥1.
+3.2
+The polynomial x2 + y2 + z2
+In this section we consider the polynomial f(x, y, z) = x2+y2+z2 and its associated function
+α.
+By Lemma 11 we have 2 is an exponent of the prime 2 in x2 + y2 + z2.
+By direct
+computations, we check easily that A2 = {0, 1}, A4 = {0, 1, 2, 3}, A8 = {0, 1, 2, 3, 4, 5, 6},
+and we see that N4 = ∅and N8 = {7}. From Proposition 13, it follows that
+α(2n) =
+
+
+
+
+
+2,
+if n = 1;
+2α(2n−1),
+if n is even;
+2α(2n−1) −1,
+if n > 2 is odd.
+The corresponding explicit formula is
+α(2n) =
+(
+1
+3(5 · 2n−1 + 1),
+if n is odd;
+2
+3(5 · 2n−2 + 1),
+if n is even.
+We now describe explicitly the sets A2n. It is not diﬃcult to show that
+N2n =
+(
+∅,
+if n is even;
+{7 · 2n−3},
+if n ≥2 is odd.
+For n ≥2 odd, we have N2n = {2n−3 + 2n−2 + 2n−1}. So the set A2n consists of all integers
+a0 + a12 + · · · + an−12n−1 that are not of the form 2i + 2i+1 + 2i+2 + ai+32i+3 + · · · + an−12n−1
+for some odd i with 0 ≤i ≤n −3.
+Now, we consider the case where p is an odd prime. We cannot apply Proposition 13
+because there is no exponent of p in x2 + y2 + z2, so we treat this case in a slightly diﬀerent
+way using Lemma 10. In order to do this, we take into account that odd primes are divided
+into 4 families depending on their residue modulo 8. The multiplication table of {1, 3, 5, 7}
+modulo 8 is shown in Table 1.
+15

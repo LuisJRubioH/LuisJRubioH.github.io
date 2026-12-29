@@ -1,0 +1,94 @@
+2.2
+The multiplicative family associated with c1xk
+1 +c2xk
+2 +· · ·+ctxk
+t
+We now study the multiplicative function α and the sets Apn associated with a polynomial
+of the form f(x1, x2, . . . , xt) = c1xk
+1 + c2xk
+2 + · · · + ctxk
+t , where c1, c2, . . . , ct ∈Z, k ≥1. To
+determine the value of α at prime powers, we need to understand the sets Apn and Npn. The
+following lemmas give useful properties of these sets.
+Lemma 9. Let {An}n be the family associated with the polynomial c1xk
+1 + c2xk
+2 + · · · + ctxk
+t .
+Let p be a prime number that does not divide c1, c2, . . . , ct and let s be the highest nonnegative
+integer such that ps divides k. Suppose a ∈Apn and
+c1mk
+1 + c2mk
+2 + · · · + ctmk
+t ≡a (mod pn),
+where m1, m2 . . . , mt ∈Z, and suppose that at least one mi is not divisible by p. If n ≥2s+1,
+then a + jpn ∈Apn+1 for all j such that 0 ≤j < p.
+Proof. Suppose that c1mk
+1 + c2mk
+2 + · · · + ctmk
+t ≡a (mod pn). Then, there is some integer w
+such that c1mk
+1 + c2mk
+2 + · · · + ctmk
+t = a + wpn. Assume that p does not divide m1. Write
+k = psk0, where s ≥0 and p does not divide k0. Let 0 ≤j < p. Since p does not divide
+c1mk−1
+1
+k0, the congruence c1mk−1
+1
+k0x + w ≡j (mod p) has solution for x in Z; so, there are
+integers d and e such that c1mk−1
+1
+k0d + w = j + ep. By the binomial theorem,
+(m1 + dpn−s)k = mk
+1 + kmk−1
+1
+dpn−s +
+X
+2≤t≤k
+ k
+t
+
+mk−t
+1
+dtpt(n−s)
+= mk
+1 + mk−1
+1
+k0dpn +
+X
+2≤t≤k
+ k
+t
+
+mk−t
+1
+dtpt(n−s).
+Since n ≥2s + 1, for t ≥2 we have t(n −s) ≥2(n −s) = n + (n −2s) ≥n + 1. Then
+(m1 + dpn−s)k ≡(mk
+1 + mk−1
+1
+k0dpn) (mod pn+1).
+Therefore, modulo pn+1, we have
+c1(m1 + dpn−s)k + · · · + ctmk
+t ≡(c1mk
+1 + · · · + ctmk
+t ) + c1mk−1
+1
+k0dpn
+≡a + wpn + c1mk−1
+1
+k0dpn
+≡a + (w + c1mk−1
+1
+k0d)pn
+≡a + jpn + epn+1
+≡a + jpn.
+Hence, a + jpn ∈Apn+1.
+Lemma 10. Let p be a prime number and consider the N-sets Npn associated with the
+polynomial c1xk
+1 + c2xk
+2 + · · · + ctxk
+t . If p does not divide c1, . . . , ct, then
+Npn ⊆{pka : a ∈Npn−k},
+for every n > k + 1.
+6

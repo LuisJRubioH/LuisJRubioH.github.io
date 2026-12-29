@@ -1,0 +1,38 @@
+14
+Capítulo 1. Espacios asimétricos
+En un espacio asimétrico (X, d), se tienen varias nociones de sucesiones de Cauchy,
+entre ellas se encuentra la siguiente definición, con la que usaremos de aquí en adelante.
+Definición 1.3 (Kelly, J. C. [12]). Sea (X.d) un espacio asimétrico. Una sucesión
+{xn} de X se dirá de f-Cauchy, (respectivamente de b-Cauchy), si para todo ϵ > 0,
+existe N ∈N tal que para m ≥n ≥N,
+d(xn, xm) < ϵ,
+(respectivamente
+d(xm, xn) < ϵ) .
+(1.9)
+Note que se debe tener en cuenta el orden de los subindices n y m al momento
+de trabajar con sucesiones de Cauchy en espacios asimétricos. Por tal razón, es útil,
+guiarse con un diagrama como se muestra en la Figura 1.1.
+Figura 1.1: Orden para los subíndices de sucesiones de f-Cauchy y
+b-Cauchy, respectivemente.
+También podemos hablar de subsucesiones y establecer un resultado análogo al
+caso simétrico
+Proposición 1.6. Sea (X, d) un espacio asimétrico y {xn} una sucesión en X.
+i) Si xn
+f→x0, entonces toda subsucesión de {xn} es f-convergente a x0.
+ii) Si xn
+b→y0, entonces toda subsucesión de {xn} es b-convergente a y0.
+Demostración.
+i) Suponga que xn
+f→x0, entonces para ϵ > 0, existe N ∈N tal
+que
+d(x0, xn) < ϵ
+2,
+para todo
+n ≥N.
+Sea {xnk} una subsucesión de {xn}. Luego, si k ≥N, dado que nk ≥k, se tiene
+d(x0, xnk) < ϵ
+2.
+Por lo tanto, xnk
+f→x0.
+ii) Suponga que xn
+b→y0, entonces para ϵ > 0, existe N ∈N tal que

@@ -1,0 +1,26 @@
+41
+Capítulo 3
+Resultados de punto fijo
+En este capítulo se presentan los resultados de punto fijo para aplicaciones no-
+expansivas en espacios asimétricos que han sido obtenido por el autor, partiendo desde
+las definiciones básicas de contracción, aplicaciones contractivas y aplicaciones no-
+expansivas, así como la relación entre estás.
+Los resultados aquí presentados fueron motivados en gran parte por la importan-
+cia que tiene el estudio de puntos fijos en la teoría clásica de espacios métricos y del
+análisis funcional, además de contar con la extensión a espacios asimétricos y espa-
+cios normados asimétricos de muchos teoremas importantes dados por [3], y también
+de poder contar con la versión asimétrica del Principio de Contracción de Banach
+presentada por [13].
+3.1.
+Punto fijo de aplicaciones no-expansivas en espacios
+asimétricos
+Empezaremos con las definiciones básicas relacionadas con las aplicaciones no-
+expansivas, las cuales constituyen parte fundamental de este trabajo.
+Definición 3.1. Sea (X, d) un espacio asimétrico. Una aplicación T : X →X se dice
+ser Lipschitz hacia adelante si existe un número real no negativo k, tal que
+d(Tx, Ty) ≤kd(x, y),
+para todo
+x, y ∈X.
+(3.1)
+El valor más pequeño de k en (3,1) será llamado la f-constante de Lipschitz de T
+y la denotaremos por kf.
